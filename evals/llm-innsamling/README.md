@@ -22,6 +22,10 @@ Etter Sol-kjøringen kom to oppfølgingssaker: `mellom-2026-09-avklart` og `midt
 De bruker de samme pristabellene og fasitene, med eksplisitt **simulerte** svar på spørsmålene Sol stilte.
 Begge forventer KOMPLETT. De er ikke en del av de ni målte sakene.
 
+Etter Astra-kjøringen kom `lysna-2026-08-avklart` (#468, #469). Den har samme fasit som `lysna-2026-08`,
+men utdraget har også metodesetningene fra Lysnas sider og Lysnas **ekte** e-postsvar om at trinn 7
+gjelder også ved 50 kW og over. Den forventer KOMPLETT og er heller ikke en del av de ni målte sakene.
+
 Sakene er valgt for å dekke ulike situasjoner, og alle KOMPLETT-sakene bygger på en gjennomgått PR
 (`eksisterende.yml` er filen før, `forventet.yml` filen etter). Kildeteksten er hentet på nytt fra
 netteierens side, og `verifiser_kilde.py` bekrefter at hver pris i fasiten har belegg i den.
