@@ -2,7 +2,7 @@
 netteier: 'BKK AS '
 gln:
   - '7080005051378'
-sist_oppdatert: '2025-12-12'
+sist_oppdatert: '2026-12-01'
 kilder:
   - 'https://www.bkk.no/alt-om-nettleie/nettleiepriser'
   - 'https://www.bkk.no/nettleiepriser/priser-privatkunder'
@@ -117,3 +117,40 @@ tariffer:
           pris: 28.77
           dager: [virkedag]
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 1920
+        - terskel: 2
+          pris: 3120
+        - terskel: 5
+          pris: 5280
+        - terskel: 10
+          pris: 9600
+        - terskel: 15
+          pris: 12960
+        - terskel: 20
+          pris: 16320
+        - terskel: 25
+          pris: 19680
+        - terskel: 50
+          pris: 38160
+        - terskel: 75
+          pris: 57120
+        - terskel: 100
+          pris: 86400
+    energiledd:
+      grunnpris: 15.68
+      unntak:
+        - navn: 'Høylast virkedag'
+          timer: 8-19
+          pris: 39.68
+          dager: [virkedag]
+    gyldig_fra: '2027-01-01'
