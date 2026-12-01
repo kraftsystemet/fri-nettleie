@@ -58,8 +58,10 @@ Kapasitetsleddets trinn beregnes per måned fra gjennomsnittet av 3 døgnmaks ti
 
 (Seksjonene for forbruk over 100.000 kWh er utelatt fra dette utdraget.)
 
+Kilde 3: Svar fra Mellom kundeservice på e-post om virkningsdato (gjengitt i issue #407, 2026-08-25)
+
+«De nye nettleieprisene trer i kraft nå den 01.09»
+
 ### Simulert avklaring for denne testoppgaven (ikke et sitat fra netteieren)
 
-Begge pristabellene gjelder fra 1. september 2026. «Sist oppdatert» viser kun når
-sidene ble redigert. Privattabellen gjelder også fritidsboliger. Trinngrensene er
-nedre grenser: topptrinnet starter ved nøyaktig 200 kW, selv om det står «Over 200».
+Privattabellen gjelder også fritidsboliger.

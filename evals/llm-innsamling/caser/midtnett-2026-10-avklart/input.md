@@ -58,12 +58,50 @@ Prisene inkluderer følgende avgifter: forbruksavgift 7,13 øre/kWh, Enovaavgift
 
 Vedr. ny pris fra 01.10.2026: økte kostnader til nettap. For en husholdning med forbruk på 16 000 kWh pr år blir økningen ca 120 kr pr mnd inkl. avgifter.
 
-### Simulert avklaring for denne testoppgaven (ikke et sitat fra netteieren)
+Kilde 2: https://midtnett.no/wp-content/uploads/2026/09/Pris-fra-1.okt-2026.pdf (prisark lenket fra samme side, hentet 2026-12-01), side 1
 
-For fritid gjelder tabellraden på 2 096 kr/mnd inkl. mva fra 1. oktober. «Uendret»
-gjelder ikke dette trinnet. Tidligere perioder skal stå slik de var registrert.
+Nettleie (HN22) - Priser for: Husholdningskunder og Næringskunder med forbruk under 100 000 kWh/år. Fra 01.10.2026
+Offentlige avgifter* | Ekskl. mva | Inkl. mva
+Forbruksavgift | 7,13 | 8,91 øre/kWh
+Avgift Energifondet (Enova) (Privat) | 1,00 | 1,25 øre/kWh
+Avgift Energifondet (Enova) (Næring) | 800 | 1000 kr/år
+Energiledd | Ekskl. mva | Inkl. mva
+Energiledd dag (kl. 06-22) | 31,00 | 38,75 øre/kWh
+Energiledd natt (kl. 22-06) | 26,00 | 32,50 øre/kWh
+Energiledd husholdningskunder inkl. Forbr.avg. og Enova | Ekskl. mva | Inkl. mva
+Energiledd dag inkl. alle avgifter | 39,13 | 48,91 øre/kWh
+Energiledd natt inkl. alle avgifter | 34,13 | 42,66 øre/kWh
+Kapasitetsledd** | Ekskl. mva | Inkl. mva
+0,00 - 4,99 kW | 220 | 275 kr/mnd
+5,00 - 9,99 kW | 330 | 413 kr/mnd
+10,00 - 14,99 kW | 500 | 625 kr/mnd
+15,00 - 19,99 kW | 750 | 938 kr/mnd
+20,00 - 24,99 kW | 1000 | 1250 kr/mnd
+25,00 - 49,99 kW | 1397 | 1746 kr/mnd
+50,00 - 74,99 kW | 2096 | 2620 kr/mnd
+75,00 - 99,99 kW | 2600 | 3250 kr/mnd
+100,00 - kW | 3000 | 3750 kr/mnd
 
-For mindre næringskunder er selve nettariffen, både energi og kapasitet, den samme
-som for husholdninger før offentlige avgifter. Energieksemplene i næringstabellen
-viser husholdningens avgiftsgrunnlag, ikke egne rene næringspriser. Næringskundens
-elavgift og Enova faktureres separat; fastleddene ekskl. mva inneholder ikke Enova.
+Nettleie (FB22) - Priser for: Fritidsboliger med forbruk under 100 000 kWh/år. Fra 01.10.2026
+Offentlige avgifter* | Ekskl. mva | Inkl. mva
+Forbruksavgift | 7,13 | 8,91 øre/kWh
+Avgift Energifondet (Enova) (Privat) | 1,00 | 1,25 øre/kWh
+Energiledd | Ekskl. mva | Inkl. mva
+Energiledd dag (kl. 06-22) | 31,00 | 38,75 øre/kWh
+Energiledd natt (kl. 22-06) | 26,00 | 32,50 øre/kWh
+Energiledd fritidsboliger inkl. Forbr.avg. og Enova | Ekskl. mva | Inkl. mva
+Energiledd dag inkl. alle avgifter | 39,13 | 48,91 øre/kWh
+Energiledd natt inkl. alle avgifter | 34,13 | 42,66 øre/kWh
+Kapasitetsledd** | Ekskl. mva | Inkl. mva
+0,00 - 4,99 kW | 264 | 330 kr/mnd
+5,00 - 9,99 kW | 396 | 495 kr/mnd
+10,00 - 14,99 kW | 600 | 750 kr/mnd
+15,00 - 19,99 kW | 900 | 1125 kr/mnd
+20,00 - 24,99 kW | 1200 | 1500 kr/mnd
+25,00 - 49,99 kW | 1676 | 2096 kr/mnd
+50,00 - 74,99 kW | 2515 | 3144 kr/mnd
+75,00 - 99,99 kW | 3120 | 3900 kr/mnd
+100,00 - kW | 3600 | 4500 kr/mnd
+
+* Kunder med næringskode i spennet 05.xxx til 33.xxx kan ha rett til redusert forbruksavgift på 0,60 øre/kWh (0,75 inkl. mva)
+**Kapasitetsleddet vil avhenge av snittet av de tre høyeste døgnmaksene du har hatt i måneden. Døgnmaks er den timen i døgnet du har høyest forbruk. Det er altså tre forskjellige dager som gir grunnlaget for kapasitetsleddet.

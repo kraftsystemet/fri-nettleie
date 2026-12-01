@@ -74,6 +74,8 @@ prisen for trinnet den befinner seg på, ikke en sum.
 **`terskel_inkludert`** sier om en kunde som havner nøyaktig på terskelverdien får det høyere trinnet:
 
 - `true` når netteier oppgir trinn som «2 til 5» eller «2 til 4,99». Nøyaktig 5 havner på neste trinn.
+  Det samme gjelder et siste trinn skrevet som «Over 200» etter «150 – 200»: det blir `terskel: 200`,
+  og nøyaktig 200 havner på topptrinnet. Det er ikke en motsigelse som krever avklaring.
 - `false` når netteier oppgir «2,01 til 5». Nøyaktig 5 hører til trinnet under.
 
 (`null` brukes i én fil (`tinfos.yml`) for ukjent. Bruk den ikke, spør i stedet.)

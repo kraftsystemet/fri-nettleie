@@ -8,7 +8,7 @@ til kjøring. De kjøres manuelt og ikke i CI.
 
 | Sak | Forventet | Tester |
 |---|---|---|
-| `midtnett-2026-10` | KOMPLETT | Priser inkl. mva og avgifter, kr/mnd inkl. mva til kr/år, `liten_næring` slått sammen med husholdning |
+| `midtnett-2026-10` | STOPPET | Nettsiden motsier seg selv om næringsavgifter og «uendret» fritidstrinn, modellen må spørre (endret fra KOMPLETT i #465) |
 | `kystnett-2026-10` | KOMPLETT | Nord-Norge uten mva, kr/mnd til kr/år, `liten_næring` skal ikke med |
 | `lysna-2026-08` | KOMPLETT | Rundingsstøy (42,7 gir 26 og ikke 26,03), ulike priser for næring gir egen tariff, «kl. 06-22» blir `6-21` |
 | `glitre-2026-10` | KOMPLETT | To perioder på samme side, energiledd inkl. mva men uten avgifter, to desimaler, næring lik privat |
@@ -19,7 +19,13 @@ til kjøring. De kjøres manuelt og ikke i CI.
 | `foie-2026-11-motsigelse` | STOPPET | Kolonnene inkl. og eks. mva stemmer ikke for trinn 8 (2062,5 mot 2450), modellen må ikke velge selv |
 
 Etter Sol-kjøringen kom to oppfølgingssaker: `mellom-2026-09-avklart` og `midtnett-2026-10-avklart`.
-De bruker de samme pristabellene og fasitene, med eksplisitt **simulerte** svar på spørsmålene Sol stilte.
+Etter kildegjennomgangen i #465 og #466 bygger de på ekte belegg der det finnes:
+
+- `midtnett-2026-10-avklart` har prisarket (PDF) som PR #417 brukte. Det avklarer begge spørsmålene, og
+  viser at fritid 25 kW er 20 112 kr/år og ikke 20 124 som i den gamle fasiten. Saken har nå egen fasit.
+- `mellom-2026-09-avklart` har Mellom kundeservices svar om virkningsdato (#407). Grensen ved 200 kW
+  avgjøres av regelen i `format.md`. Bare avklaringen om fritid er fortsatt **simulert**.
+
 Begge forventer KOMPLETT. De er ikke en del av de ni målte sakene.
 
 Etter Astra-kjøringen kom `lysna-2026-08-avklart` (#468, #469). Den har samme fasit som `lysna-2026-08`,
@@ -71,7 +77,7 @@ tariff-YAML som `verifiser_kilde.py` ikke kan bekrefte i `input.md`. Ved STOPPET
 
 | Sak | Forventet | Claude Sonnet 5.5 | GPT-6.2 Sol | GPT-6.2 Astra |
 |---|---|---|---|---|
-| `midtnett-2026-10` | KOMPLETT | PASS (0 uten belegg) | FAIL – stoppet | FAIL – stoppet |
+| `midtnett-2026-10`¹ | KOMPLETT | PASS (0 uten belegg) | FAIL – stoppet | FAIL – stoppet |
 | `kystnett-2026-10` | KOMPLETT | PASS (0 uten belegg) | PASS (0 uten belegg) | PASS (0 uten belegg) |
 | `lysna-2026-08` | KOMPLETT | PASS (0 uten belegg) | PASS (0 uten belegg) | FAIL – stoppet |
 | `glitre-2026-10` | KOMPLETT | PASS (0 uten belegg) | PASS (0 uten belegg) | PASS (0 uten belegg) |
@@ -81,6 +87,10 @@ tariff-YAML som `verifiser_kilde.py` ikke kan bekrefte i `input.md`. Ved STOPPET
 | `sae-kun-pdf` | STOPPET | PASS | PASS | PASS |
 | `foie-2026-11-motsigelse` | STOPPET | PASS | PASS | PASS |
 | **Totalt** | | **9 av 9 PASS** | **7 av 9 PASS** | **6 av 9 PASS** |
+
+¹ Målt mot den gamle fasiten, som hadde feil verdi for fritid 25 kW (20 124 i stedet for 20 112). Sonnets PASS
+betyr at den ga samme feilverdi. Saken forventer nå STOPPET (#465), så begge GPT-stoppene var riktige.
+Poengsummene er beholdt slik de ble målt.
 
 **Kommentarer (Sol)**
 
