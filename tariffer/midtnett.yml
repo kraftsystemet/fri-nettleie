@@ -7,7 +7,7 @@ kilder:
   - 'https://midtnett.no/nettleie-informasjon-og-priser/'
   - 'https://midtnett.no/wp-content/uploads/2026/09/Pris-fra-1.okt-2026.pdf'
 netteier: 'Midtnett AS'
-sist_oppdatert: '2026-09-21'
+sist_oppdatert: '2026-12-01'
 tariffer:
   - energiledd:
       grunnpris: 26
@@ -191,7 +191,7 @@ tariffer:
         - terskel: 20
           pris: 14400
         - terskel: 25
-          pris: 20124
+          pris: 20112
         - terskel: 50
           pris: 30180
         - terskel: 75
