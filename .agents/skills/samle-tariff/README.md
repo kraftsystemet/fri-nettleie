@@ -1,8 +1,9 @@
-# Innsamlingsskill v2 (utkast til review)
+# Innsamlingsskill v2
 
-Dette er et forslag til en ny versjon av LLM-hjelpen for innsamling av nettleietariffer.
-Den skal på sikt erstatte [`docs/llm/innsamling-prompt.txt`](../../../docs/llm/innsamling-prompt.txt). Den
-gamle prompten og `llms.txt` er ikke endret.
+Dette er versjon 2 av LLM-hjelpen for innsamling av nettleietariffer. Den er testet med tre modeller
+mot evalsakene i [`evals/llm-innsamling/`](../../../evals/llm-innsamling/) og er klar til bruk.
+Hva som skjer med v1 ([`docs/llm/innsamling-prompt.txt`](../../../docs/llm/innsamling-prompt.txt)),
+avgjøres i #454. Den gamle prompten og `llms.txt` er ikke endret.
 
 ## Hva er nytt sammenlignet med v1
 
@@ -92,7 +93,7 @@ bilder, og den sjekker ikke terskler og datoer. Se over disse selv.
 Fra repoets rot, med repoets Python-miljø (`make venv`) og `cue` installert:
 
 ```bash
-# Kjør alle sjekkene av skriptene og evalskriptet (42 stk, tar noen sekunder)
+# Kjør sjekkene av skriptene og evalskriptet (tar noen sekunder)
 venv/bin/python evals/llm-innsamling/selvtest.py
 
 # Valider en fasit fra evalene med alle kontrollene
@@ -111,9 +112,11 @@ vurderes.
 
 ## Kjente svakheter og det som mangler
 
-- **Testet med én modell.** Claude Sonnet 5.5 besto alle ni evalsakene (2026-11-23, én kjøring per sak),
-  se [`evals/llm-innsamling/README.md`](../../../evals/llm-innsamling/README.md). Ikke testet med andre
-  modeller (GPT mangler), og ikke gjentatt for å måle variasjon.
+- **Ett forsøk per sak og modell.** Claude Sonnet 5.5, GPT-6.2 Sol og GPT-6.2 Astra stoppet riktig på
+  alle fire STOPPET-sakene, og ingen leverte priser uten belegg i kilden. Stoppene GPT ble trukket for,
+  viste seg ved kildegjennomgang å være rimelige: Midtnett-utdraget var selvmotsigende og fasiten hadde
+  feil (#465), og Lysnas prisliste manglet svar fra 50 kW (#469). Variasjon mellom kjøringer er ikke målt.
+  Se [svar og metode](../../../evals/llm-innsamling/README.md#resultater).
 - Sperren i `verifiser_kilde.py` fanger oppdiktede tall, men ikke feil i selve transkriberingen av
   et bilde, og den sjekker ikke terskler og datoer.
 - `sammenlign_forrige.py` bruker en fast grense på 30 %. Høsten 2026 gir flere netteiere økninger
@@ -122,10 +125,3 @@ vurderes.
 - Bare en skive er laget. Mangler: `index.html`, en chat-variant (én fil) og peker fra
   `docs/llm/innsamling-prompt.txt`. Skriptene har en selvtest, men ikke egne enhetstester.
 - Enova-satsene (1 øre/kWh og 800 kr/år) er ikke kontrollert mot Forskrift om Energifondet.
-
-## Hva jeg ønsker tilbakemelding på
-
-1. Er reglene i `kundegrupper.md` og `usikkerhet.md` slik dere vil ha dem?
-2. Er «stopp og spør» riktig standard, eller er det steder der det blir for strengt?
-3. Bør evalene ligge på toppnivå (`evals/`), eller et annet sted?
-4. Skal norsk være språk for hele skillen?

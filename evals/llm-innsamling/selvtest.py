@@ -77,7 +77,7 @@ with tempfile.TemporaryDirectory() as tmp:
     dikta.write_text((kyst / "forventet.yml").read_text(encoding="utf-8").replace("pris: 10992", "pris: 11111"), encoding="utf-8")
     r = kjør(v, dikta, "--kilde", kyst / "input.md", "--fra", "2026-10-01", "--sone", "nord_norge")
     sjekk("oppdiktet pris avvises", r.returncode == 1 and "MANGLER  fastledd.terskel[5] = 11111" in r.stdout, r.stdout)
-midt = CASER / "midtnett-2026-10"
+midt = CASER / "midtnett-2026-10-avklart"  # fasiten ligger i avklart-saken (#465)
 r = kjør(v, midt / "forventet.yml", "--kilde", midt / "input.md", "--fra", "2026-10-01", "--sone", "sor")
 sjekk("Midtnett-fasit har belegg i kilden for alle priser", r.returncode == 0 and "22 av 22" in r.stdout, r.stdout)
 
