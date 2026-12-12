@@ -2,11 +2,13 @@
 netteier: 'Elvia AS'
 gln:
   - '7080005046220'
-sist_oppdatert: '2026-06-05'
+sist_oppdatert: '2026-12-12'
 kilder:
   - 'https://www.elvia.no/nettleie/alt-om-nettleiepriser/'
   - 'https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleie-pris/'
   - 'https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/'
+  - 'https://www.elvia.no/nettleie/alt-om-nettleiepriser/ny-pris-for-privatkunder-fra-1.-januar-2027'
+  - 'https://www.elvia.no/nettleie/alt-om-nettleiepriser/ny-pris-for-bedriftskunder-fra-1.-januar-2027'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -153,3 +155,73 @@ tariffer:
           dager: [virkedag]
           pris: 28.99
     gyldig_fra: '2026-07-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 1680
+        - terskel: 2
+          pris: 2784
+        - terskel: 5
+          pris: 4608
+        - terskel: 10
+          pris: 6432
+        - terskel: 15
+          pris: 8304
+        - terskel: 20
+          pris: 10176
+        - terskel: 25
+          pris: 19296
+        - terskel: 50
+          pris: 28560
+        - terskel: 75
+          pris: 37824
+        - terskel: 100
+          pris: 74784
+    energiledd:
+      grunnpris: 19.63
+      unntak:
+        - navn: Virkedag
+          timer: 6-21
+          dager: [virkedag]
+          pris: 33.07
+    gyldig_fra: '2027-01-01'
+  - kundegrupper:
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 1680
+        - terskel: 2
+          pris: 2784
+        - terskel: 5
+          pris: 4608
+        - terskel: 10
+          pris: 6432
+        - terskel: 15
+          pris: 8304
+        - terskel: 20
+          pris: 10176
+        - terskel: 25
+          pris: 19296
+        - terskel: 50
+          pris: 28560
+        - terskel: 75
+          pris: 37824
+        - terskel: 100
+          pris: 74784
+    energiledd:
+      grunnpris: 19.44
+      unntak:
+        - navn: Virkedag
+          timer: 6-21
+          dager: [virkedag]
+          pris: 32.88
+    gyldig_fra: '2027-01-01'
