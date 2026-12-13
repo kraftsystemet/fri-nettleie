@@ -3,7 +3,7 @@ netteier: 'Glitre Nett AS'
 gln:
   - '7080005056069'
   - '7080011182691'
-sist_oppdatert: '2026-09-17'
+sist_oppdatert: '2026-12-12'
 kilder:
   - 'https://www.glitrenett.no/kunde/nettleie-og-priser/nettleiepriser-privatkunde'
   - 'https://www.glitrenett.no/kunde/nettleie-og-priser/nettleiepriser-mindre-bedriftskunder'
@@ -150,3 +150,39 @@ tariffer:
           timer: 6-21
           pris: 27.87
     gyldig_fra: '2026-10-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 1776
+        - terskel: 2
+          pris: 3000
+        - terskel: 5
+          pris: 5040
+        - terskel: 10
+          pris: 8544
+        - terskel: 15
+          pris: 11424
+        - terskel: 20
+          pris: 14160
+        - terskel: 25
+          pris: 22848
+        - terskel: 50
+          pris: 34080
+        - terskel: 75
+          pris: 45408
+        - terskel: 100
+          pris: 79584
+    energiledd:
+      grunnpris: 18.08
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 30.08
+    gyldig_fra: '2027-01-01'
