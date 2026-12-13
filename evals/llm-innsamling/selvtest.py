@@ -123,6 +123,7 @@ satser = yaml.safe_load((SKILL / "references" / "satser.yml").read_text(encoding
 sjekk("har sist_verifisert, soner, mva, forbruksavgift og enova",
       all(k in satser for k in ("sist_verifisert", "soner", "mva", "forbruksavgift", "enova")), str(sorted(satser)))
 sjekk("elavgift 2026 er 7,13", any(str(x["fra"]) == "2026-01-01" and float(x["ore_per_kwh"]) == 7.13 for x in satser["forbruksavgift"]["satser"]))
+sjekk("elavgift 2027 er 7,32", any(str(x["fra"]) == "2027-01-01" and float(x["ore_per_kwh"]) == 7.32 for x in satser["forbruksavgift"]["satser"]))
 
 print("kjor.py (kunstige svar)")
 with tempfile.TemporaryDirectory() as tmp:

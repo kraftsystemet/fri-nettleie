@@ -6,10 +6,12 @@
 # sist_verifisert: dato satsene sist ble kontrollert. Er den mer enn 90 dager gammel,
 # skal du be brukeren bekrefte elavgiften mot Skatteetaten før du bruker den.
 
-sist_verifisert: "2026-09-21"
+sist_verifisert: "2026-12-13"
 verifisert_mot: >
   Forbruksavgift (alminnelig og redusert sats) for 2025 og 2026: Skatteetaten,
   https://www.skatteetaten.no/satser/elektrisk-kraft/ (2026-09-21).
+  Forbruksavgift 2027 (7,32 øre/kWh): Regjeringen, avgiftssatser 2027,
+  https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/skatte-og-avgiftssatser/avgiftssatser-2027/id3173439/ (2026-12-13).
   Mva 25 % og Enova (1 øre/kWh husholdning, 800 kr/år næring): netteiernes prislister
   (Midtnett, Kystnett) og README. Ikke kontrollert mot Forskrift om Energifondet.
 
@@ -28,6 +30,8 @@ forbruksavgift:
       ore_per_kwh: 12.53
     - fra: "2026-01-01"
       ore_per_kwh: 7.13
+    - fra: "2027-01-01"
+      ore_per_kwh: 7.32
   # Redusert sats for enkelte næringskoder (05.xxx til 33.xxx). Ikke en del av tariffen.
   redusert_ore_per_kwh: 0.6
 

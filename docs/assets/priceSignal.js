@@ -77,7 +77,7 @@ for (const u of unntakInput){
 };
 console.log(unntakList);
 
-const elFee = 9.79 // 2025
+const elFee = 7.32 // 2027
 
 const localeStartOfDat = moment().startOf('day')
 const timeSeriesLabels = [];
