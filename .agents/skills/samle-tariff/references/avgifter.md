@@ -93,4 +93,4 @@ hånd, selv når du «bare» skal gange en kjent kr/mnd-verdi med 12.
   fastleddet (66,67 kr/mnd). Bruk `--trekk-enova-naring` når det gjelder næringspriser.
 - **Redusert elavgift** (0,6 øre) for enkelte næringskoder hører ikke hjemme i tariffen.
 - **Elavgiften har endret seg flere ganger i året** (2025: 9,79, 16,93, 12,53, og 7,13
-  fra 2026). Bruk satsen som gjelder på periodens startdato, ikke dagens.
+  fra 2026, 7,32 fra 2027). Bruk satsen som gjelder på periodens startdato, ikke dagens.

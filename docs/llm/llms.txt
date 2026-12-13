@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-10T06:26:10 | Gyldige tariffer per: 2026-12-10
+> Generert: 2026-12-13T06:02:46 | Gyldige tariffer per: 2026-12-13
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -787,9 +787,9 @@ Energiledd unntak:
 ---
 
 ## Glitre Nett AS
-GLN: 7080005056069, 7080011182691 | Sist oppdatert: 2026-09-17
+GLN: 7080005056069, 7080011182691 | Sist oppdatert: 2026-12-12
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-10-01
+Gyldig fra: 2026-10-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 1584 kr/år
