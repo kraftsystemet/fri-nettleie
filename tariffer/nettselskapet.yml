@@ -5,7 +5,7 @@ gln:
 kilder:
   - 'https://nettselskapet.as/strompris'
   - 'https://nettselskapet.as/strompris-2'
-sist_oppdatert: '2026-05-25'
+sist_oppdatert: '2026-12-14'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -202,3 +202,58 @@ tariffer:
           måneder: [januar, februar, mars, april, november, desember]
           pris: 2.7
     gyldig_fra: '2026-07-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2040
+        - terskel: 2
+          pris: 3600
+        - terskel: 5
+          pris: 6120
+        - terskel: 10
+          pris: 9000
+        - terskel: 15
+          pris: 11760
+        - terskel: 20
+          pris: 14880
+        - terskel: 25
+          pris: 25320
+        - terskel: 50
+          pris: 39840
+        - terskel: 75
+          pris: 54240
+        - terskel: 100
+          pris: 78360
+        - terskel: 150
+          pris: 107280
+        - terskel: 200
+          pris: 155400
+        - terskel: 300
+          pris: 213120
+        - terskel: 400
+          pris: 270960
+        - terskel: 500
+          pris: 328680
+    energiledd:
+      grunnpris: 2
+      unntak:
+        - navn: 'Høylast sommer'
+          timer: 6-21
+          pris: 12
+          måneder: [mai, juni, juli, august, september, oktober]
+        - navn: 'Høylast vinter'
+          timer: 6-21
+          måneder: [januar, februar, mars, april, november, desember]
+          pris: 14.5
+        - navn: 'Lavlast vinter'
+          timer: 22-5
+          måneder: [januar, februar, mars, april, november, desember]
+          pris: 4.5
+    gyldig_fra: '2027-01-01'
