@@ -78,10 +78,11 @@ def kilde_kandidater_energi(pris: Decimal, avgiftssett: list[Decimal], faktorer:
     for a in avgiftssett:
         for f in faktorer:
             beskrivelse = f"({pris} + {a}) x {f}"
-            # Øre/kWh oppgis med 1-2 desimaler. Heltall aksepteres bare hvis verdien er et heltall,
-            # ellers ville "25" i en kilde godkjent enhver pris rundt 25.
+            # Øre/kWh oppgis med 1-3 desimaler (Arva: 24,024). Heltall aksepteres bare hvis verdien
+            # er et heltall, ellers ville "25" i en kilde godkjent enhver pris rundt 25. Tre
+            # desimaler er så spesifikke at de ikke gir tilfeldige treff.
             x = (pris + a) * f
-            for v in avrundet(x, (1, 2)):
+            for v in avrundet(x, (1, 2, 3)):
                 ut.setdefault(v, beskrivelse)
     return ut
 
@@ -93,7 +94,7 @@ def kilde_kandidater_tillegg(pris: Decimal, grunnpris: Decimal, faktorer: list[D
     if diff == 0:
         return ut
     for f in faktorer:
-        for v in avrundet(diff * f, (1, 2)):
+        for v in avrundet(diff * f, (1, 2, 3)):
             ut.setdefault(v, f"tillegg |{pris} - {grunnpris}| = {diff} x {f}")
     return ut
 
