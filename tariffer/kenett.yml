@@ -2,7 +2,7 @@
 netteier: 'KE Nett AS'
 gln:
   - '7080005046060'
-sist_oppdatert: '2026-11-11'
+sist_oppdatert: '2026-12-14'
 kilder:
   - 'https://ke-nett.no/kunde-og-nettleie/priser-og-vilkar/nettleiepriser/'
   - 'https://ke-nett.no/wp-content/uploads/KE-Nett-Nettleiepriser-2026_0110.pdf'
@@ -210,3 +210,38 @@ tariffer:
           pris: 24
           dager: [ukedag]
     gyldig_fra: '2026-10-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2580
+        - terskel: 5
+          pris: 4200
+        - terskel: 10
+          pris: 6240
+        - terskel: 15
+          pris: 9240
+        - terskel: 20
+          pris: 11160
+        - terskel: 25
+          pris: 22320
+        - terskel: 50
+          pris: 28440
+        - terskel: 75
+          pris: 37800
+        - terskel: 100
+          pris: 71880
+    energiledd:
+      grunnpris: 15
+      unntak:
+        - navn: Ukedag
+          timer: 6-21
+          pris: 26
+          dager: [ukedag]
+    gyldig_fra: '2027-01-01'
