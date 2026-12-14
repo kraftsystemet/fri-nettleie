@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-14T18:48:45 | Gyldige tariffer per: 2026-12-14
+> Generert: 2026-12-14T18:51:59 | Gyldige tariffer per: 2026-12-14
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -1648,9 +1648,9 @@ Energiledd grunnpris: 18.304 øre/kWh (eks. avgifter)
 ---
 
 ## Straumnett AS
-GLN: 7080004053632 | Sist oppdatert: 2026-04-15
+GLN: 7080004053632 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 4200 kr/år
