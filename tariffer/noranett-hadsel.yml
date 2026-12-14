@@ -2,11 +2,12 @@
 netteier: 'Noranett Hadsel AS'
 gln:
   - '7080003857989'
-sist_oppdatert: '2025-12-20'
+sist_oppdatert: '2026-12-14'
 kilder:
   - 'https://www.noranett.no/nettleiepriser/category2415.html'
   - 'https://www.noranett.no/nettleiepriser/nettleiepriser-hadsel-fra-1-1-2026-article4141-2415.html'
   - 'https://www.noranett.no/getfile.php/1330162-1765880236/Noranett/Filer/Nettleie%202026%20-%20Hadsel.pdf'
+  - 'https://www.noranett.no/nettleiepriser/nettleiepriser-hadsel-fra-1-1-2027-article4239-2415.html'
 tariffer:
   - kundegrupper:
       - liten_næring
@@ -119,3 +120,59 @@ tariffer:
           timer: 6-21
           pris: 14
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - liten_næring
+      - husholdning
+      - fritid
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - pris: 3480
+          terskel: 0
+        - pris: 4440
+          terskel: 2
+        - pris: 5400
+          terskel: 4
+        - pris: 6360
+          terskel: 6
+        - pris: 7200
+          terskel: 8
+        - pris: 8400
+          terskel: 10
+        - pris: 10560
+          terskel: 15
+        - pris: 12600
+          terskel: 20
+        - pris: 15000
+          terskel: 25
+        - pris: 17160
+          terskel: 30
+        - pris: 19200
+          terskel: 35
+        - pris: 21240
+          terskel: 40
+        - pris: 23400
+          terskel: 45
+        - pris: 29400
+          terskel: 50
+        - pris: 39840
+          terskel: 75
+        - pris: 50760
+          terskel: 100
+        - pris: 62040
+          terskel: 125
+        - pris: 73200
+          terskel: 150
+        - pris: 84480
+          terskel: 175
+        - pris: 95760
+          terskel: 200
+    energiledd:
+      grunnpris: 9
+      unntak:
+        - navn: Dag
+          timer: 6-21
+          pris: 14
+    gyldig_fra: '2027-01-01'
