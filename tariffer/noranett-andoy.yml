@@ -2,11 +2,12 @@
 netteier: 'Noranett Andøy AS'
 gln:
   - '7080010002433'
-sist_oppdatert: '2025-12-20'
+sist_oppdatert: '2026-12-14'
 kilder:
   - 'https://www.noranett.no/nettleiepriser/category2415.html'
   - 'https://www.noranett.no/nettleiepriser/nettleiepriser-andoy-fra-1-1-2026-article4140-2415.html'
   - 'https://www.noranett.no/getfile.php/1330159-1765880234/Noranett/Filer/Nettleie%202026%20-%20And%C3%B8y.pdf'
+  - 'https://www.noranett.no/nettleiepriser/nettleiepriser-andoy-fra-1-1-2027-article4240-2415.html'
 tariffer:
   - kundegrupper:
       - liten_næring
