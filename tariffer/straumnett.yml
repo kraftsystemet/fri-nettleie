@@ -4,7 +4,8 @@ gln:
   - '7080004053632'
 kilder:
   - 'https://straumnett.no/prisar-for-nettleige'
-sist_oppdatert: '2026-04-15'
+  - 'https://straumnett.no/prisar-for-nettleige-1'
+sist_oppdatert: '2026-12-14'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -112,3 +113,40 @@ tariffer:
           pris: 20.96
           dager: [alle]
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 4296
+        - terskel: 2
+          pris: 5160
+        - terskel: 5
+          pris: 5592
+        - terskel: 10
+          pris: 6024
+        - terskel: 15
+          pris: 6444
+        - terskel: 20
+          pris: 7524
+        - terskel: 25
+          pris: 8172
+        - terskel: 50
+          pris: 9024
+        - terskel: 75
+          pris: 9888
+        - terskel: 100
+          pris: 10752
+    energiledd:
+      grunnpris: 15.96
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 20.96
+          dager: [alle]
+    gyldig_fra: '2027-01-01'
