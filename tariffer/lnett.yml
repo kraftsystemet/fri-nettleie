@@ -2,11 +2,12 @@
 netteier: 'Lnett AS'
 gln:
   - '7080005046053'
-sist_oppdatert: '2025-12-08'
+sist_oppdatert: '2026-12-13'
 kilder:
   - 'https://www.l-nett.no/nettleie/priser-og-vilkar-privat/'
   - 'https://www.l-nett.no/nettleie/priser-og-vilkar-bedrift/'
   - 'https://www.l-nett.no/getfile.php/131569206-1764934863/Tariffhefte%20fra%201.%20januar%202026.pdf'
+  - 'https://www.l-nett.no/getfile.php/131580868-1796104684/Tariffhefte%20fra%201.%20januar%202027.pdf'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -151,3 +152,50 @@ tariffer:
           pris: 25.6
           dager: [virkedag]
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 1584
+        - terskel: 2
+          pris: 2640
+        - terskel: 5
+          pris: 4224
+        - terskel: 10
+          pris: 6864
+        - terskel: 15
+          pris: 9504
+        - terskel: 20
+          pris: 12144
+        - terskel: 25
+          pris: 22704
+        - terskel: 50
+          pris: 33264
+        - terskel: 75
+          pris: 43824
+        - terskel: 100
+          pris: 75504
+        - terskel: 150
+          pris: 107184
+        - terskel: 200
+          pris: 148368
+        - terskel: 300
+          pris: 189552
+        - terskel: 400
+          pris: 230736
+        - terskel: 500
+          pris: 302832
+    energiledd:
+      grunnpris: 15.6
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 27.6
+          dager: [virkedag]
+    gyldig_fra: '2027-01-01'
