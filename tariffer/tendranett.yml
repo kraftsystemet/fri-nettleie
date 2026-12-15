@@ -151,6 +151,7 @@ tariffer:
   - kundegrupper:
       - husholdning
       - fritid
+      - liten_næring
     fastledd:
       metode: TRE_DØGNMAX_MND
       terskel_inkludert: true
@@ -175,39 +176,6 @@ tariffer:
           pris: 14734.4
         - terskel: 100
           pris: 15242.4
-    energiledd:
-      grunnpris: 23.4
-      unntak:
-        - navn: Dag
-          timer: 6-21
-          pris: 29.76
-    gyldig_fra: '2027-01-01'
-  - kundegrupper:
-      - liten_næring
-    fastledd:
-      metode: TRE_DØGNMAX_MND
-      terskel_inkludert: true
-      terskler:
-        - terskel: 0
-          pris: 2540
-        - terskel: 2
-          pris: 3303
-        - terskel: 5
-          pris: 4065
-        - terskel: 10
-          pris: 5589
-        - terskel: 15
-          pris: 7113
-        - terskel: 20
-          pris: 8637
-        - terskel: 25
-          pris: 10670
-        - terskel: 50
-          pris: 12702
-        - terskel: 75
-          pris: 14734
-        - terskel: 100
-          pris: 15242
     energiledd:
       grunnpris: 23.5
       unntak:
