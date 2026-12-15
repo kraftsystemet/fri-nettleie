@@ -3,8 +3,9 @@ gln:
   - '7080004045743'
 kilder:
   - https://www.vissi.no/priser-og-vilkar/nettleie-privat/
+  - 'https://www.vissi.no/priser-og-vilkar/nettleie-naering/'
 netteier: Vissi AS
-sist_oppdatert: '2024-11-06'
+sist_oppdatert: '2026-12-15'
 tariffer:
   - energiledd:
       grunnpris: 12
@@ -44,6 +45,7 @@ tariffer:
       - husholdning
       - fritid
   - gyldig_fra: '2025-01-01'
+    gyldig_til: '2027-01-01'
     kundegrupper:
       - husholdning
       - fritid
@@ -79,3 +81,40 @@ tariffer:
         - navn: Dag
           timer: 6-21
           pris: 29
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 3600
+        - terskel: 5
+          pris: 6000
+        - terskel: 10
+          pris: 8400
+        - terskel: 15
+          pris: 10800
+        - terskel: 20
+          pris: 13200
+        - terskel: 25
+          pris: 19200
+        - terskel: 50
+          pris: 25200
+        - terskel: 75
+          pris: 31200
+        - terskel: 100
+          pris: 37200
+        - terskel: 150
+          pris: 43200
+        - terskel: 200
+          pris: 49200
+    energiledd:
+      grunnpris: 15
+      unntak:
+        - navn: Dag
+          timer: 6-21
+          pris: 31
+    gyldig_fra: '2027-01-01'
