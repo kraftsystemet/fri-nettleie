@@ -152,25 +152,25 @@ tariffer:
       terskel_inkludert: true
       terskler:
         - terskel: 0
-          pris: 3336
+          pris: 3340
         - terskel: 2
-          pris: 4176
+          pris: 4180
         - terskel: 5
-          pris: 5016
+          pris: 5020
         - terskel: 10
-          pris: 8352
+          pris: 8356
         - terskel: 15
-          pris: 10020
+          pris: 10024
         - terskel: 20
-          pris: 11700
+          pris: 11704
         - terskel: 25
-          pris: 16704
+          pris: 16708
         - terskel: 50
-          pris: 18384
+          pris: 18388
         - terskel: 75
-          pris: 20052
+          pris: 20056
         - terskel: 100
-          pris: 25068
+          pris: 25072
     energiledd:
       grunnpris: 17.37
       unntak:
