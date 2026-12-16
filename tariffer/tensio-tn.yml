@@ -5,7 +5,7 @@ kilder:
   - 'https://www.tensio.no/no/kunde/nettleie/nettleiepriser-for-privat'
   - 'https://www.tensio.no/no/kunde/nettleie/nettleiepriser-for-bedrift'
 netteier: 'Tensio TN AS'
-sist_oppdatert: '2026-06-19'
+sist_oppdatert: '2026-12-16'
 tariffer:
   - energiledd:
       grunnpris: 14.304
@@ -239,3 +239,50 @@ tariffer:
           pris: 27.198
           dager: [alle]
     gyldig_fra: '2026-07-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 1622.4
+        - terskel: 2
+          pris: 3273.6
+        - terskel: 5
+          pris: 5894.4
+        - terskel: 10
+          pris: 8937.6
+        - terskel: 15
+          pris: 11990.4
+        - terskel: 20
+          pris: 15033.6
+        - terskel: 25
+          pris: 26198.4
+        - terskel: 50
+          pris: 41452.8
+        - terskel: 75
+          pris: 56688
+        - terskel: 100
+          pris: 82060.8
+        - terskel: 150
+          pris: 112550.4
+        - terskel: 200
+          pris: 163296
+        - terskel: 300
+          pris: 224256
+        - terskel: 400
+          pris: 285225.6
+        - terskel: 500
+          pris: 346128
+    energiledd:
+      grunnpris: 15.9
+      unntak:
+        - navn: Dag
+          timer: 6-21
+          pris: 31.6
+          dager: [alle]
+    gyldig_fra: '2027-01-01'
