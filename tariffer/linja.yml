@@ -4,7 +4,7 @@ gln:
 kilder:
   - 'https://www.linja.no/nettleige'
 netteier: 'Linja AS'
-sist_oppdatert: '2026-06-19'
+sist_oppdatert: '2026-12-15'
 tariffer:
   - kundegrupper:
       - liten_næring
@@ -76,6 +76,7 @@ tariffer:
           timer: 6-21
           pris: 22.808
     gyldig_fra: '2026-07-01'
+    gyldig_til: '2027-01-01'
   - kundegrupper:
       - liten_næring
     fastledd:
@@ -109,3 +110,71 @@ tariffer:
           timer: 6-21
           pris: 21.81
     gyldig_fra: '2026-07-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 3336
+        - terskel: 2
+          pris: 4176
+        - terskel: 5
+          pris: 5010
+        - terskel: 10
+          pris: 8364
+        - terskel: 15
+          pris: 10032
+        - terskel: 20
+          pris: 11700
+        - terskel: 25
+          pris: 16716
+        - terskel: 50
+          pris: 18384
+        - terskel: 75
+          pris: 20052
+        - terskel: 100
+          pris: 25074
+    energiledd:
+      grunnpris: 17.37
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 25.37
+    gyldig_fra: '2027-01-01'
+  - kundegrupper:
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 3340
+        - terskel: 2
+          pris: 4180
+        - terskel: 5
+          pris: 5020
+        - terskel: 10
+          pris: 8356
+        - terskel: 15
+          pris: 10024
+        - terskel: 20
+          pris: 11704
+        - terskel: 25
+          pris: 16708
+        - terskel: 50
+          pris: 18388
+        - terskel: 75
+          pris: 20056
+        - terskel: 100
+          pris: 25072
+    energiledd:
+      grunnpris: 17.37
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 25.37
+    gyldig_fra: '2027-01-01'
