@@ -17,7 +17,8 @@ Satsene leses fra references/satser.yml. Dette skriptet gjentar dem ikke.
 
 Utfallet for hver verdi er ett av:
   REN        Et rundt tall (heltall eller .5) gir nøyaktig samme publiserte pris tilbake.
-  UAVRUNDET  Bare en verdi med 1-2 desimaler gir samme pris tilbake. Bruk den, og si fra.
+  UAVRUNDET  Bare en verdi med 1-3 desimaler gir samme pris tilbake. Bruk den, og si fra.
+             (Tre desimaler gjelder bare energiledd, for eksempel Arvas 24,024 øre/kWh.)
   INGEN      Ingen verdi gir samme pris tilbake. STOPP, ikke gjett.
 """
 
@@ -102,12 +103,16 @@ def utled_energiledd(args, satser: dict) -> list[dict]:
         pris = d(publisert)
         rå = pris / faktor - avgifter
 
-        # Prøv de grovest mulige verdiene først: heltall, halve, en desimal, to desimaler.
+        # Prøv de grovest mulige verdiene først: heltall, halve, en, to og tre desimaler.
+        # Tre desimaler finnes i praksis (Arva: 24,024 øre/kWh). Tilbakesjekken under krever at
+        # kandidaten gir kildens tall tilbake med kildens antall desimaler, så en grovere verdi
+        # vinner alltid når den holder.
         kandidater = [
             (rund(rå, 0), "REN"),
             (rund(rå * 2, 0) / 2, "REN"),
             (rund(rå, 1), "UAVRUNDET"),
             (rund(rå, 2), "UAVRUNDET"),
+            (rund(rå, 3), "UAVRUNDET"),
         ]
         valgt, utfall = None, "INGEN"
         for kandidat, klasse in kandidater:
