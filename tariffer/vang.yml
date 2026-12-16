@@ -3,8 +3,9 @@ gln:
   - '7080010002297'
 kilder:
   - 'https://vangenergi.no/forbrukarkundar'
+  - 'https://vangenergi.no/nettleie-2027'
 netteier: 'Vang Energiverk AS'
-sist_oppdatert: '2024-11-09'
+sist_oppdatert: '2026-12-16'
 tariffer:
   - energiledd:
       grunnpris: 8
@@ -123,3 +124,29 @@ tariffer:
     energiledd:
       grunnpris: 13
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 6000
+        - terskel: 2
+          pris: 7320
+        - terskel: 5
+          pris: 8712
+        - terskel: 8
+          pris: 10092
+        - terskel: 12
+          pris: 11748
+        - terskel: 18
+          pris: 13464
+        - terskel: 25
+          pris: 15444
+    energiledd:
+      grunnpris: 16
+    gyldig_fra: '2027-01-01'
