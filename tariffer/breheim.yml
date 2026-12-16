@@ -2,10 +2,12 @@
 netteier: 'Breheim Nett'
 gln:
   - '7080010010919'
-sist_oppdatert: '2025-12-20'
+sist_oppdatert: '2026-12-16'
 kilder:
   - 'https://www.breheimnett.no/nettleige-for-kundar-under-100-000-kwh-i-arsforbruk2025-2'
   - 'https://www.breheimnett.no/nettleige-for-kundar-under-100-000-kwh-i-arsforbruk2026'
+  - 'https://www.breheimnett.no/vare-tariffar2027'
+  - 'https://www.breheimnett.no/nettleige-for-kundar-under-100-000-kwh-i-arsforbruk2027'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -82,3 +84,41 @@ tariffer:
           timer: 6-21
           pris: 14.502
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2160
+        - terskel: 5
+          pris: 4320
+        - terskel: 10
+          pris: 6480
+        - terskel: 15
+          pris: 8640
+        - terskel: 20
+          pris: 10920
+        - terskel: 25
+          pris: 21720
+        - terskel: 50
+          pris: 32640
+        - terskel: 75
+          pris: 43560
+        - terskel: 100
+          pris: 65280
+        - terskel: 150
+          pris: 87120
+        - terskel: 200
+          pris: 130680
+    energiledd:
+      grunnpris: 6.5
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 14.5
+    gyldig_fra: '2027-01-01'
