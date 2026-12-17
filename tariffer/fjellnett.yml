@@ -5,7 +5,7 @@ kilder:
   - 'https://www.fjellnett.no/nettleie/avtaler-og-vilkar/fellesbestemmelser/'
   - 'https://www.fjellnett.no/nettleie/nettleiepriser/'
 netteier: 'Fjellnett AS'
-sist_oppdatert: '2026-08-18'
+sist_oppdatert: '2026-12-16'
 tariffer:
   - energiledd:
       grunnpris: 10.61
@@ -277,3 +277,58 @@ tariffer:
     energiledd:
       grunnpris: 14.8
     gyldig_fra: '2026-07-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+    fastledd:
+      metode: FEM_VEKTET_ÅR
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2000
+        - terskel: 1
+          pris: 2645
+        - terskel: 2
+          pris: 3290
+        - terskel: 3
+          pris: 3935
+        - terskel: 4
+          pris: 4580
+        - terskel: 5
+          pris: 5225
+        - terskel: 6
+          pris: 5870
+        - terskel: 7
+          pris: 6515
+        - terskel: 8
+          pris: 7160
+        - terskel: 9
+          pris: 7805
+        - terskel: 10
+          pris: 8450
+        - terskel: 11
+          pris: 9095
+        - terskel: 12
+          pris: 9740
+        - terskel: 13
+          pris: 10385
+        - terskel: 14
+          pris: 11030
+        - terskel: 15
+          pris: 11675
+        - terskel: 16
+          pris: 12320
+        - terskel: 17
+          pris: 12965
+        - terskel: 18
+          pris: 13610
+        - terskel: 19
+          pris: 14255
+        - terskel: 20
+          pris: 14900
+        - terskel: 25
+          pris: 18125
+    energiledd:
+      grunnpris: 17.18
+    gyldig_fra: '2027-01-01'

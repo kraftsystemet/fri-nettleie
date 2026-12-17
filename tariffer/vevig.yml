@@ -3,8 +3,9 @@ gln:
   - '7080003807946'
 kilder:
   - 'https://vevig.no/nettleie-og-vilkar/nettleie-privat/'
+  - 'https://vevig.no/nettleie-og-vilkar/nettleie-nering'
 netteier: 'Vevig AS'
-sist_oppdatert: '2025-11-12'
+sist_oppdatert: '2026-12-16'
 tariffer:
   - energiledd:
       grunnpris: 13.4
@@ -154,3 +155,54 @@ tariffer:
           pris: 25.21
           dager: [alle]
     gyldig_fra: '2025-07-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: false
+      terskler:
+        - terskel: 0
+          pris: 2796
+        - terskel: 2
+          pris: 3636
+        - terskel: 5
+          pris: 5052
+        - terskel: 10
+          pris: 6468
+        - terskel: 15
+          pris: 7908
+        - terskel: 20
+          pris: 9300
+        - terskel: 25
+          pris: 10716
+        - terskel: 30
+          pris: 13560
+        - terskel: 40
+          pris: 17328
+        - terskel: 50
+          pris: 23424
+        - terskel: 75
+          pris: 30504
+        - terskel: 100
+          pris: 37548
+        - terskel: 125
+          pris: 44628
+        - terskel: 150
+          pris: 58740
+        - terskel: 200
+          pris: 81312
+        - terskel: 300
+          pris: 113652
+        - terskel: 400
+          pris: 228144
+    energiledd:
+      grunnpris: 18.3
+      unntak:
+        - navn: Dag
+          timer: 6-21
+          pris: 29.2
+          dager: [alle]
+    gyldig_fra: '2027-01-01'

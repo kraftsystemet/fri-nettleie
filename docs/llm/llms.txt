@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-14T19:05:23 | Gyldige tariffer per: 2026-12-14
+> Generert: 2026-12-17T19:29:33 | Gyldige tariffer per: 2026-12-17
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -374,9 +374,9 @@ Energiledd unntak:
 ---
 
 ## Barents Nett AS
-GLN: 7080005051934 | Sist oppdatert: 2026-10-08
+GLN: 7080005051934 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-10-01
+Gyldig fra: 2026-10-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 5892 kr/år
@@ -460,9 +460,9 @@ Energiledd unntak:
 ---
 
 ## Breheim Nett
-GLN: 7080010010919 | Sist oppdatert: 2025-12-20
+GLN: 7080010010919 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2160 kr/år
@@ -709,9 +709,9 @@ Energiledd unntak:
 ---
 
 ## Fjellnett AS
-GLN: 7080010000316 | Sist oppdatert: 2026-08-18
+GLN: 7080010000316 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-07-01
+Gyldig fra: 2026-07-01 til 2027-01-01
 Fastledd metode: FEM_VEKTET_ÅR | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2000 kr/år
@@ -742,9 +742,9 @@ Energiledd grunnpris: 14.8 øre/kWh (eks. avgifter)
 ---
 
 ## Føre AS
-GLN: 7080010003836 | Sist oppdatert: 2025-10-22
+GLN: 7080010003836 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2025-01-01
+Gyldig fra: 2025-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: False
 Fastledd terskler (kr/år):
   - Fra 0 kW: 3156 kr/år
@@ -914,9 +914,9 @@ Energiledd grunnpris: 29.0 øre/kWh (eks. avgifter)
 ---
 
 ## Jæren Everk AS
-GLN: 7080010002419 | Sist oppdatert: 2025-09-01
+GLN: 7080010002419 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-09-01
+Gyldig fra: 2025-09-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 1896 kr/år
@@ -1056,9 +1056,9 @@ Energiledd unntak:
 ---
 
 ## Linja AS
-GLN: 7080001319830 | Sist oppdatert: 2026-06-19
+GLN: 7080001319830 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-07-01
+Gyldig fra: 2026-07-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2870.4 kr/år
@@ -1076,7 +1076,7 @@ Energiledd unntak:
   - Høylast: 22.808 øre/kWh | timer 6-21
 
 Kundegrupper: liten_næring
-Gyldig fra: 2026-07-01
+Gyldig fra: 2026-07-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 3672 kr/år
@@ -1120,9 +1120,9 @@ Energiledd unntak:
 ---
 
 ## Lucerna AS
-GLN: 7080005050661 | Sist oppdatert: 2026-10-09
+GLN: 7080005050661 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 3108 kr/år
@@ -1699,9 +1699,9 @@ Energiledd grunnpris: 22.05 øre/kWh (eks. avgifter)
 ---
 
 ## Tendranett AS
-GLN: 7080003897855 | Sist oppdatert: 2025-12-20
+GLN: 7080003897855 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2208 kr/år
@@ -1722,9 +1722,9 @@ Energiledd unntak:
 ---
 
 ## Tensio TN AS
-GLN: 7080005052627 | Sist oppdatert: 2026-06-19
+GLN: 7080005052627 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-07-01
+Gyldig fra: 2026-07-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 1353.6 kr/år
@@ -1750,9 +1750,9 @@ Energiledd unntak:
 ---
 
 ## Tensio TS AS
-GLN: 7080005051880 | Sist oppdatert: 2026-06-19
+GLN: 7080005051880 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-07-01
+Gyldig fra: 2026-07-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 1257.6 kr/år
@@ -1837,9 +1837,9 @@ Energiledd unntak:
 ---
 
 ## Vang Energiverk AS
-GLN: 7080010002297 | Sist oppdatert: 2024-11-09
+GLN: 7080010002297 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 5400 kr/år
@@ -1900,9 +1900,9 @@ Energiledd grunnpris: 17.1 øre/kWh (eks. avgifter)
 ---
 
 ## Vevig AS
-GLN: 7080003807946 | Sist oppdatert: 2025-11-12
+GLN: 7080003807946 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2025-07-01
+Gyldig fra: 2025-07-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2412 kr/år
@@ -1952,9 +1952,9 @@ Energiledd unntak:
 ---
 
 ## Vissi AS
-GLN: 7080004045743 | Sist oppdatert: 2024-11-06
+GLN: 7080004045743 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-01-01
+Gyldig fra: 2025-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 3360 kr/år

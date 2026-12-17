@@ -73,7 +73,7 @@ og ikke kopier dem inn i andre filer.
 
 ## Hvorfor avrundingssjekken
 
-Kilder oppgir priser med 1–2 desimaler. Å dele på 1,25 og trekke fra avgifter
+Kilder oppgir priser med 1–3 desimaler (energiledd kan ha tre, for eksempel Arvas 24,024 øre). Å dele på 1,25 og trekke fra avgifter
 forsterker avrundingen til støy: en riktig pris på 26 kan bli 26,03. Ekte tariffer
 settes nesten alltid i runde øre eller kroner. Skriptet prøver derfor de groveste
 verdiene først og sjekker at de gir kildens tall tilbake.
