@@ -23,7 +23,6 @@ Utfallet for hver verdi er ett av:
 """
 
 import argparse
-import json
 import sys
 from datetime import date
 from decimal import ROUND_HALF_UP, Decimal
@@ -80,6 +79,18 @@ def avvik_sjekk(satser: dict, maks_alder_dager: int = 90):
         )
 
 
+def velg_kandidat(
+    rå: Decimal, mål: Decimal, n: int, fremover, maks_desimaler: int = 2
+) -> tuple[Decimal | None, str]:
+    """Prøv de grovest mulige verdiene først: heltall, halve, deretter 1..maks_desimaler."""
+    kandidater = [(rund(rå, 0), "REN"), (rund(rå * 2, 0) / 2, "REN")]
+    kandidater.extend((rund(rå, dec), "UAVRUNDET") for dec in range(1, maks_desimaler + 1))
+    for kandidat, klasse in kandidater:
+        if rund(fremover(kandidat), n) == rund(mål, n):
+            return kandidat, klasse
+    return None, "INGEN"
+
+
 def utled_energiledd(args, satser: dict) -> list[dict]:
     dato = date.fromisoformat(args.dato)
     sone = args.sone
@@ -102,24 +113,8 @@ def utled_energiledd(args, satser: dict) -> list[dict]:
         n = desimaler(publisert)
         pris = d(publisert)
         rå = pris / faktor - avgifter
-
-        # Prøv de grovest mulige verdiene først: heltall, halve, en, to og tre desimaler.
-        # Tre desimaler finnes i praksis (Arva: 24,024 øre/kWh). Tilbakesjekken under krever at
-        # kandidaten gir kildens tall tilbake med kildens antall desimaler, så en grovere verdi
-        # vinner alltid når den holder.
-        kandidater = [
-            (rund(rå, 0), "REN"),
-            (rund(rå * 2, 0) / 2, "REN"),
-            (rund(rå, 1), "UAVRUNDET"),
-            (rund(rå, 2), "UAVRUNDET"),
-            (rund(rå, 3), "UAVRUNDET"),
-        ]
-        valgt, utfall = None, "INGEN"
-        for kandidat, klasse in kandidater:
-            tilbake = rund((kandidat + avgifter) * faktor, n)
-            if tilbake == rund(pris, n):
-                valgt, utfall = kandidat, klasse
-                break
+        # Energiledd kan ha opptil tre desimaler når kilden selv oppgir tre desimaler (f.eks. Arva: 24,024).
+        valgt, utfall = velg_kandidat(rå, pris, n, lambda k: (k + avgifter) * faktor, maks_desimaler=3 if n >= 3 else 2)
 
         resultater.append({
             "publisert": publisert,
@@ -147,23 +142,9 @@ def utled_fastledd(args, satser: dict) -> list[dict]:
     for publisert in args.pris:
         n = desimaler(publisert)
         pris = d(publisert)
-        # Kilden oppgir kr/mnd, filene lagrer kr/år (× 12). Avrundingssjekken kjøres i kr/mnd,
-        # samme presisjon som kilden — ellers velges en støyete verdi som i PR #417 (1676,8 i
-        # stedet for det hele kronebeløpet 1677) selv om begge reverserer til samme kildetall.
+        # Avrundingssjekken kjøres i kr/mnd (kildens enhet) før × 12, for å unngå avrundingsstøy.
         ra_mnd = pris / faktor - enova_per_ar / 12
-
-        kandidater = [
-            (rund(ra_mnd, 0), "REN"),
-            (rund(ra_mnd * 2, 0) / 2, "REN"),
-            (rund(ra_mnd, 1), "UAVRUNDET"),
-            (rund(ra_mnd, 2), "UAVRUNDET"),
-        ]
-        valgt, utfall = None, "INGEN"
-        for kand_mnd, klasse in kandidater:
-            tilbake = rund((kand_mnd + enova_per_ar / 12) * faktor, n)
-            if tilbake == rund(pris, n):
-                valgt, utfall = kand_mnd, klasse
-                break
+        valgt, utfall = velg_kandidat(ra_mnd, pris, n, lambda k: (k + enova_per_ar / 12) * faktor)
 
         resultater.append({
             "publisert_kr_mnd": publisert,
@@ -181,7 +162,6 @@ def utled_fastledd(args, satser: dict) -> list[dict]:
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--satser", type=Path, default=SATSER, help="Sti til satser.yml")
-    p.add_argument("--json", action="store_true", help="Skriv resultatet som JSON")
     sub = p.add_subparsers(dest="kommando", required=True)
 
     e = sub.add_parser("energiledd", help="øre/kWh med avgifter -> uten avgifter")
@@ -208,11 +188,8 @@ def main():
     satser = last_satser(args.satser)
     resultater = utled_energiledd(args, satser) if args.kommando == "energiledd" else utled_fastledd(args, satser)
 
-    if args.json:
-        print(json.dumps(resultater, ensure_ascii=False, indent=2))
-    else:
-        for r in resultater:
-            print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+    for r in resultater:
+        print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
 
     if any(r["utfall"] == "INGEN" for r in resultater):
         print("\nSTOPP: minst én verdi lot seg ikke utlede rent. Ikke gjett en verdi.", file=sys.stderr)

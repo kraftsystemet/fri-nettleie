@@ -78,8 +78,9 @@ def main():
             advarsler += 1
             print(f"  ADVARSEL annen fastleddmetode: {forrige['fastledd']['metode']} -> {ny['fastledd']['metode']}")
 
+        gamle_priser = pris_liste(forrige)
         for navn, ny_pris in pris_liste(ny).items():
-            gammel = pris_liste(forrige).get(navn)
+            gammel = gamle_priser.get(navn)
             if gammel is None:
                 advarsler += 1
                 print(f"  ADVARSEL {navn} finnes ikke i forrige periode (ny: {ny_pris})")

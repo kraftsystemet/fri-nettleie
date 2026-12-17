@@ -27,19 +27,16 @@ import argparse
 import re
 import sys
 from datetime import date
-from decimal import ROUND_HALF_UP, Decimal
+from decimal import Decimal
 from pathlib import Path
 
 import yaml
 
-SATSER = Path(__file__).resolve().parent.parent / "references" / "satser.yml"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from utled_avgifter import SATSER, forbruksavgift, last_satser, rund  # noqa: E402
 
 # Norske og engelske tall: "1 324", "1.324,50", "1324", "48,91", "48.91".
 TALL = re.compile(r"\d{1,3}(?:[  .]\d{3})+(?:,\d+)?|\d+(?:[.,]\d+)?")
-
-
-def rund(x: Decimal, n: int) -> Decimal:
-    return x.quantize(Decimal(1).scaleb(-n), rounding=ROUND_HALF_UP)
 
 
 def tall_i_tekst(tekst: str) -> set[Decimal]:
@@ -58,13 +55,6 @@ def tall_i_tekst(tekst: str) -> set[Decimal]:
             except Exception:
                 pass
     return funnet
-
-
-def forbruksavgift(satser: dict, dato: date) -> Decimal:
-    gyldige = [r for r in satser["forbruksavgift"]["satser"] if date.fromisoformat(r["fra"]) <= dato]
-    if not gyldige:
-        sys.exit(f"STOPP: ingen forbruksavgift i satser.yml for {dato}.")
-    return Decimal(str(max(gyldige, key=lambda r: r["fra"])["ore_per_kwh"]))
 
 
 def avrundet(x: Decimal, desimaler: tuple[int, ...]) -> set[Decimal]:
@@ -121,7 +111,7 @@ def main():
     p.add_argument("--satser", type=Path, default=SATSER)
     args = p.parse_args()
 
-    satser = yaml.safe_load(args.satser.read_text(encoding="utf-8"))
+    satser = last_satser(args.satser)
     if args.sone not in satser["soner"]:
         sys.exit(f"Ukjent sone {args.sone}. Gyldige: {', '.join(satser['soner'])}")
     sone = satser["soner"][args.sone]
