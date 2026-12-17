@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-17T19:08:59 | Gyldige tariffer per: 2026-12-17
+> Generert: 2026-12-17T19:11:13 | Gyldige tariffer per: 2026-12-17
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -1900,9 +1900,9 @@ Energiledd grunnpris: 17.1 øre/kWh (eks. avgifter)
 ---
 
 ## Vevig AS
-GLN: 7080003807946 | Sist oppdatert: 2025-11-12
+GLN: 7080003807946 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2025-07-01
+Gyldig fra: 2025-07-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2412 kr/år
