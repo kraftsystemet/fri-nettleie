@@ -31,12 +31,16 @@ tariffer:
         - terskel: 25
           pris: 17180
     energiledd:
-      grunnpris: 26.89
+      grunnpris: 24.89
       unntak:
-        - navn: 'Lavlast sommer'
-          timer: 22-5
-          pris: 24.89
+        - navn: 'Høylast sommer'
+          timer: 6-21
+          pris: 26.89
           måneder: [april, mai, juni, juli, august, september, oktober, november, desember]
+        - navn: 'Lavlast vinter'
+          timer: 22-5
+          pris: 26.89
+          måneder: [januar, februar, mars]
         - navn: 'Høylast vinter'
           timer: 6-21
           måneder: [januar, februar, mars]
@@ -65,12 +69,16 @@ tariffer:
         - terskel: 25
           pris: 16380
     energiledd:
-      grunnpris: 26.89
+      grunnpris: 24.89
       unntak:
-        - navn: 'Lavlast sommer'
-          timer: 22-5
-          pris: 24.89
+        - navn: 'Høylast sommer'
+          timer: 6-21
+          pris: 26.89
           måneder: [april, mai, juni, juli, august, september, oktober, november, desember]
+        - navn: 'Lavlast vinter'
+          timer: 22-5
+          pris: 26.89
+          måneder: [januar, februar, mars]
         - navn: 'Høylast vinter'
           timer: 6-21
           måneder: [januar, februar, mars]
