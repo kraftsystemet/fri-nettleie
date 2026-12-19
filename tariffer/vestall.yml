@@ -5,8 +5,9 @@ kilder:
   - 'https://vestall.no/nettleie/'
   - 'https://vestall.no/nettleiepriser-fra-01-07-2025/'
   - 'https://vestall.no/nettleiepriser-fra-01-01-2026/'
+  - 'https://vestall.no/nettleiepriser-fra-01-01-2027/'
 netteier: 'Vestall AS'
-sist_oppdatert: '2025-12-20'
+sist_oppdatert: '2026-12-19'
 tariffer:
   - energiledd:
       grunnpris: 4.3
@@ -141,3 +142,39 @@ tariffer:
           timer: 6-21
           pris: 6
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 4260
+        - terskel: 2
+          pris: 6360
+        - terskel: 5
+          pris: 10632
+        - terskel: 10
+          pris: 15012
+        - terskel: 15
+          pris: 19416
+        - terskel: 20
+          pris: 23616
+        - terskel: 25
+          pris: 36624
+        - terskel: 50
+          pris: 41364
+        - terskel: 75
+          pris: 56580
+        - terskel: 100
+          pris: 81840
+    energiledd:
+      grunnpris: 3.5
+      unntak:
+        - navn: Dag
+          timer: 6-21
+          pris: 7
+    gyldig_fra: '2027-01-01'
