@@ -2,12 +2,14 @@
 netteier: 'Asker Nett'
 gln:
   - '7080003858825'
-sist_oppdatert: '2026-09-30'
+sist_oppdatert: '2026-12-19'
 kilder:
   - 'https://askernett.no/nettleie-og-priser/'
   - 'https://askernett.no/prisliste-for-naeringskunder-i-2025/'
   - 'https://askernett.no/prisliste-for-privatkunder-okt-2026/'
   - 'https://askernett.no/prisliste-for-naeringskunder-okt-2026/'
+  - 'https://askernett.no/prisliste-privatkunder-2027/'
+  - 'https://askernett.no/prisliste-naeringskunder-2027/'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -115,6 +117,7 @@ tariffer:
           timer: 6-21
           pris: 29.87
     gyldig_fra: '2026-10-01'
+    gyldig_til: '2027-01-01'
   - kundegrupper:
       - liten_næring
     fastledd:
@@ -148,3 +151,71 @@ tariffer:
           timer: 6-21
           pris: 27.87
     gyldig_fra: '2026-10-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2400
+        - terskel: 2
+          pris: 3552
+        - terskel: 5
+          pris: 5472
+        - terskel: 10
+          pris: 9120
+        - terskel: 15
+          pris: 12000
+        - terskel: 20
+          pris: 14880
+        - terskel: 25
+          pris: 23520
+        - terskel: 50
+          pris: 33600
+        - terskel: 75
+          pris: 46368
+        - terskel: 100
+          pris: 80640
+    energiledd:
+      grunnpris: 21.28
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 32.48
+    gyldig_fra: '2027-01-01'
+  - kundegrupper:
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2400
+        - terskel: 2
+          pris: 3552
+        - terskel: 5
+          pris: 5520
+        - terskel: 10
+          pris: 9120
+        - terskel: 15
+          pris: 12000
+        - terskel: 20
+          pris: 14880
+        - terskel: 25
+          pris: 23520
+        - terskel: 50
+          pris: 33600
+        - terskel: 75
+          pris: 46368
+        - terskel: 100
+          pris: 80640
+    energiledd:
+      grunnpris: 18.08
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 28.08
+    gyldig_fra: '2027-01-01'
