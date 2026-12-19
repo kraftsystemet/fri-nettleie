@@ -161,13 +161,13 @@ tariffer:
       terskel_inkludert: true
       terskler:
         - terskel: 0
-          pris: 2520
+          pris: 2524.8
         - terskel: 2
-          pris: 3480
+          pris: 3484.8
         - terskel: 5
-          pris: 5304
+          pris: 5308.8
         - terskel: 10
-          pris: 7026
+          pris: 7027.2
         - terskel: 15
           pris: 8640
         - terskel: 20
