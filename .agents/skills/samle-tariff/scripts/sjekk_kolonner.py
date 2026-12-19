@@ -32,6 +32,7 @@ def main():
     p.add_argument("--sone", required=True)
     p.add_argument("--inkl-avgifter", action="store_true", help="«Inkl.» har også elavgift og Enova (øre/kWh)")
     p.add_argument("--dato", help="Første gyldighetsdato, kreves med --inkl-avgifter")
+    p.add_argument("--gruppe", choices=["husholdning", "liten_naring"], default="husholdning")
     p.add_argument("--satser", type=Path, default=SATSER)
     args = p.parse_args()
 
@@ -45,7 +46,8 @@ def main():
             sys.exit("--inkl-avgifter krever --dato")
         if satser["soner"][args.sone]["forbruksavgift"]:
             avgifter += forbruksavgift(satser, date.fromisoformat(args.dato))
-        avgifter += d(satser["enova"]["husholdning_ore_per_kwh"])
+        if args.gruppe == "husholdning":
+            avgifter += d(satser["enova"]["husholdning_ore_per_kwh"])
 
     feil = 0
     for par in args.par:

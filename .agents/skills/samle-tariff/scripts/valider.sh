@@ -7,7 +7,7 @@
 # Kilde, dato og sone er påkrevd for å levere KOMPLETT. Uten dem kjøres bare de
 # strukturelle kontrollene, og resultatet skal ikke rapporteres som KOMPLETT.
 #
-# Avslutter med kode 1 ved første feil.
+# Kjører alle kontrollene og avslutter med kode 1 hvis minst én feiler.
 
 set -uo pipefail
 
@@ -18,17 +18,22 @@ shift
 kilde="" fra="" sone=""
 while [ $# -gt 0 ]; do
   case "$1" in
-    --kilde) kilde="$2"; shift 2 ;;
-    --fra) fra="$2"; shift 2 ;;
-    --sone) sone="$2"; shift 2 ;;
+    --kilde) [ $# -ge 2 ] || { echo "Mangler verdi for $1"; exit 2; }; kilde="$2"; shift 2 ;;
+    --fra)   [ $# -ge 2 ] || { echo "Mangler verdi for $1"; exit 2; }; fra="$2"; shift 2 ;;
+    --sone)  [ $# -ge 2 ] || { echo "Mangler verdi for $1"; exit 2; }; sone="$2"; shift 2 ;;
     *) echo "Ukjent argument: $1"; exit 2 ;;
   esac
 done
 
 cd "$(git rev-parse --show-toplevel)"
 skill=".agents/skills/samle-tariff/scripts"
-py="${PYTHON:-python3}"
-[ -x venv/bin/python ] && py="venv/bin/python"
+if [ -n "${PYTHON:-}" ]; then
+  py="$PYTHON"
+elif [ -x venv/bin/python ]; then
+  py="venv/bin/python"
+else
+  py="python3"
+fi
 navn="$(basename "$fil")"
 feil=0
 
@@ -36,16 +41,29 @@ echo "1/5 cue vet (schema)"
 if cue vet --schema "#Selskap" tariff.cue "$fil"; then echo "    OK"; else feil=1; fi
 
 echo "2/5 økende terskler og priser"
-ut="$($py scripts/check_increasing_levels.py 2>&1 | grep -F "$navn" || true)"
-if [ -z "$ut" ]; then echo "    OK"; else echo "$ut"; feil=1; fi
+if ! out="$($py scripts/check_increasing_levels.py 2>&1)"; then
+  echo "$out"; feil=1
+else
+  ut="$(printf '%s\n' "$out" | grep -F " $navn " || true)"
+  if [ -z "$ut" ]; then echo "    OK"; else echo "$ut"; feil=1; fi
+fi
 
 echo "3/5 overlapp og hull i perioder"
-ut="$($py scripts/check_overlap_and_gap.py 2>&1 | grep -F "$navn" || true)"
-if [ -z "$ut" ]; then echo "    OK"; else echo "$ut"; feil=1; fi
+if ! out="$($py scripts/check_overlap_and_gap.py 2>&1)"; then
+  echo "$out"; feil=1
+else
+  ut="$(printf '%s\n' "$out" | grep -F " $navn " || true)"
+  if [ -z "$ut" ]; then echo "    OK"; else echo "$ut"; feil=1; fi
+fi
 
 echo "4/5 belegg i kilden"
 if [ -n "$kilde" ] && [ -n "$fra" ] && [ -n "$sone" ]; then
-  if $py "$skill/verifiser_kilde.py" "$fil" --kilde "$kilde" --fra "$fra" --sone "$sone" | tail -3; then :; else feil=1; fi
+  if out="$($py "$skill/verifiser_kilde.py" "$fil" --kilde "$kilde" --fra "$fra" --sone "$sone" 2>&1)"; then
+    printf '%s\n' "$out" | tail -1 | sed 's/^/    /'
+  else
+    printf '%s\n' "$out" | sed 's/^/    /'
+    feil=1
+  fi
 else
   echo "    HOPPET OVER (mangler --kilde, --fra eller --sone). Kan ikke rapporteres som KOMPLETT."
   feil=1
