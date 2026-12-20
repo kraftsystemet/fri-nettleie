@@ -43,7 +43,8 @@ Gå gjennom stegene i rekkefølge. Hopp aldri over validering.
      tariffer/<selskap>.yml --kilde kilde-utdrag.md --fra <YYYY-MM-DD> --sone <sone>
    ```
    Retter du noe, kjør på nytt. Feiler den fortsatt uten at du kan begrunne det: **STOPPET**.
-   Advarsler fra sammenligningen med forrige periode må forklares i rapporten.
+   Advarsler fra sammenligningen med forrige periode må forklares i rapporten, **ut fra kilden**.
+   En pris som synker, kan ikke forklares med at forrige periode ser feil ut: **STOPPET**.
 9. **Lever** i svarformatet i [usikkerhet.md](references/usikkerhet.md).
 
 ## Format (kort)

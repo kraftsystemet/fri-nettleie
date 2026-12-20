@@ -51,6 +51,9 @@ Stopp, og lever ingen YAML, hvis noe av dette gjelder:
 - Enheten (kr/mnd eller kr/år) eller trinngrensene er uklare og lar seg ikke bekrefte mot forrige periode.
 - Tallene motsier hverandre to steder i kilden (eller `sjekk_kolonner.py` melder AVVIK).
 - Tabellen har færre trinn enn forrige periode, eller ser avkuttet ut.
+- Tolkningen av avgifter avviker fra forrige periodes, eller et energiledd synker mens fastleddet
+  stiger. Begge er tegn på at avgifter er trukket fra to ganger eller ikke skulle vært trukket fra.
+  Forklar ikke avviket bort med at forrige periode «ser feil ut».
 - Prisene gjelder en annen dato enn oppgaven.
 - Fastleddmetoden mangler eller er ny (finnes ikke i `tariff.cue`). Ikke sett `UKJENT` selv.
 - Et tillegg lar seg ikke summere til en erstatningspris (grunnprisen er uklar).
