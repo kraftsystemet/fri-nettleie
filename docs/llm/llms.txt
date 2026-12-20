@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-20T09:42:23 | Gyldige tariffer per: 2026-12-20
+> Generert: 2026-12-20T09:48:43 | Gyldige tariffer per: 2026-12-20
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -870,9 +870,9 @@ Energiledd grunnpris: 29.72 øre/kWh (eks. avgifter)
 ---
 
 ## Høland og Setskog Elverk AS
-GLN: 7080004320253 | Sist oppdatert: 2026-08-18
+GLN: 7080004320253 | Sist oppdatert: 2026-12-19
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-08-01
+Gyldig fra: 2026-08-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2544 kr/år
