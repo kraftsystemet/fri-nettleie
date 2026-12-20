@@ -2,10 +2,11 @@
 netteier: 'DE Nett AS'
 gln:
   - '7080010003614'
-sist_oppdatert: '2025-12-25'
+sist_oppdatert: '2026-12-19'
 kilder:
   - 'https://denett.no/priser-tariffer'
   - 'https://denett.no/uploads/Nettleietariffer-fra-01.01.2026.pdf'
+  - 'https://denett.no/uploads/Nettleietariffer-fra-01.01.2027.pdf'
 tariffer:
   - kundegrupper:
       - husholdning
