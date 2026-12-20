@@ -5,6 +5,7 @@ gln:
 sist_oppdatert: '2026-12-20'
 kilder:
   - 'https://www.haringnett.no/nettleigeprisar2026-1'
+  - 'https://www.haringnett.no/nettleigeprisar'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -180,3 +181,40 @@ tariffer:
           pris: 30
           dager: [ukedag]
     gyldig_fra: '2026-08-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2640
+        - terskel: 2
+          pris: 3600
+        - terskel: 5
+          pris: 5520
+        - terskel: 10
+          pris: 8400
+        - terskel: 15
+          pris: 10080
+        - terskel: 20
+          pris: 12000
+        - terskel: 25
+          pris: 24000
+        - terskel: 50
+          pris: 36000
+        - terskel: 75
+          pris: 48000
+        - terskel: 100
+          pris: 72000
+    energiledd:
+      grunnpris: 26
+      unntak:
+        - navn: Ukedag
+          timer: 6-21
+          pris: 34
+          dager: [ukedag]
+    gyldig_fra: '2027-01-01'
