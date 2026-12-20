@@ -118,10 +118,10 @@ tariffer:
         - terskel: 200
           pris: 113160
     energiledd:
-      grunnpris: 16.78
+      grunnpris: 25.1
       unntak:
         - navn: Dag
           timer: 6-21
-          pris: 21.78
+          pris: 30.1
           dager: [alle]
     gyldig_fra: '2027-01-01'
