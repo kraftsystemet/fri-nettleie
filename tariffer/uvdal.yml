@@ -2,12 +2,13 @@
 netteier: 'Uvdal Kraftforsyning'
 gln:
   - '7080005050500'
-sist_oppdatert: '2025-12-20'
+sist_oppdatert: '2026-12-20'
 kilder:
   - 'http://www.uvdalkraft.no/contact/nett/'
   - 'http://www.uvdalkraft.no/pdf/Tariffhefte01052024.pdf'
   - 'http://www.uvdalkraft.no/pdf/Tariffhefte01012025.pdf'
   - 'https://uvdalkraft.no/pdf/Tariffhefte01012026.pdf'
+  - 'https://uvdalkraft.no/pdf/Tariffhefte20270101.pdf'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -140,3 +141,37 @@ tariffer:
           timer: 6-21
           pris: 23.12
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: false
+      terskler:
+        - terskel: 0
+          pris: 3436.8
+        - terskel: 5
+          pris: 5155.2
+        - terskel: 10
+          pris: 7564.8
+        - terskel: 15
+          pris: 14438.4
+        - terskel: 20
+          pris: 21312
+        - terskel: 25
+          pris: 31622.4
+        - terskel: 50
+          pris: 48806.4
+        - terskel: 75
+          pris: 69427.2
+        - terskel: 100
+          pris: 96931.2
+    energiledd:
+      grunnpris: 16.69
+      unntak:
+        - navn: Dag
+          timer: 6-21
+          pris: 24.69
+    gyldig_fra: '2027-01-01'
