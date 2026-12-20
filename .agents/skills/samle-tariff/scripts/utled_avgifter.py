@@ -15,11 +15,20 @@ Bruk (kjør fra repoets rot):
 
 Satsene leses fra references/satser.yml. Dette skriptet gjentar dem ikke.
 
+  # Fastledd der samme trinn også står ekskl. mva (næring, Enova 800 kr/år inkludert) i en annen tabell:
+  python3 .../utled_avgifter.py fastledd --pris 348 435 --inkl-mva --sone sor \\
+      --mot-eks 345 415 --mot-eks-enova
+
 Utfallet for hver verdi er ett av:
   REN        Et rundt tall (heltall eller .5) gir nøyaktig samme publiserte pris tilbake.
   UAVRUNDET  Bare en verdi med 1-3 desimaler gir samme pris tilbake. Bruk den, og si fra.
              (Tre desimaler gjelder bare energiledd, for eksempel Arvas 24,024 øre/kWh.)
   INGEN      Ingen verdi gir samme pris tilbake. STOPP, ikke gjett.
+  FELLES     (bare med --mot-eks) Verdien ligger i vinduet der begge kildekolonnene stemmer. Vinduet
+             skrives ut som felles=[fra, til) i kr/år.
+Er en verdi merket ADVARSEL=KANT, ligger den nøyaktig på avrundingskanten (f.eks. 278 kr/mnd × 1,25
+= 347,5 som rundes opp til 348). Den virkelige verdien er da sannsynligvis nærmere den rå (278,4).
+Sjekk mot en annen kolonne (--mot-eks) før du bruker den.
 """
 
 import argparse
@@ -91,6 +100,13 @@ def velg_kandidat(
     return None, "INGEN"
 
 
+def paa_kanten(kandidat: Decimal, mål: Decimal, n: int, fremover) -> bool:
+    """True hvis kandidaten gir prisen tilbake bare fordi fremoverregningen havner nøyaktig
+    på avrundingskanten (±0,5 i siste publiserte desimal)."""
+    halv = Decimal(1).scaleb(-n) / 2
+    return abs(fremover(kandidat) - mål) == halv
+
+
 def utled_energiledd(args, satser: dict) -> list[dict]:
     dato = date.fromisoformat(args.dato)
     sone = args.sone
@@ -131,31 +147,78 @@ def utled_energiledd(args, satser: dict) -> list[dict]:
     return resultater
 
 
+def felles_vindu(pris: str, eks: str, faktor: Decimal, enova_mnd: Decimal) -> tuple[Decimal, Decimal]:
+    """Vinduet (kr/år, [fra, til)) der både pris (inkl. mva) og eks (ekskl. mva, med Enova)
+    stemmer innenfor kildens avrunding. Begge kolonner er avrundet til siste publiserte desimal."""
+    halv_a = Decimal(1).scaleb(-desimaler(pris)) / 2
+    halv_b = Decimal(1).scaleb(-desimaler(eks)) / 2
+    fra = max((d(pris) - halv_a) / faktor, d(eks) - halv_b - enova_mnd)
+    til = min((d(pris) + halv_a) / faktor, d(eks) + halv_b - enova_mnd)
+    return fra * 12, til * 12
+
+
+def rundeste_i_vindu(fra: Decimal, til: Decimal) -> Decimal | None:
+    """Den runde årsverdien i [fra, til): først hele 10, så hele 5, så hele kroner (nærmest midten),
+    så én desimal (nærmest midten)."""
+    midt = (fra + til) / 2
+    for steg in (Decimal(10), Decimal(5), Decimal(1), Decimal("0.1")):
+        første = (fra / steg).to_integral_value(rounding="ROUND_CEILING") * steg
+        kandidater = []
+        k = første
+        while k < til:
+            kandidater.append(k)
+            k += steg
+        if kandidater:
+            return min(kandidater, key=lambda x: abs(x - midt))
+    return None
+
+
 def utled_fastledd(args, satser: dict) -> list[dict]:
     sone = args.sone
     if sone not in satser["soner"]:
         sys.exit(f"Ukjent sone {sone}. Gyldige: {', '.join(satser['soner'])}")
     faktor = mva_faktor(satser, sone, args.inkl_mva)
     enova_per_ar = d(satser["enova"]["naring_kr_per_ar"]) if args.trekk_enova_naring else Decimal(0)
+    mot_eks = args.mot_eks or []
+    if mot_eks and len(mot_eks) != len(args.pris):
+        sys.exit("--mot-eks må ha like mange verdier som --pris (samme trinn, samme rekkefølge).")
+    mot_enova_mnd = d(satser["enova"]["naring_kr_per_ar"]) / 12 if args.mot_eks_enova else Decimal(0)
 
     resultater = []
-    for publisert in args.pris:
+    for i, publisert in enumerate(args.pris):
         n = desimaler(publisert)
         pris = d(publisert)
         # Avrundingssjekken kjøres i kr/mnd (kildens enhet) før × 12, for å unngå avrundingsstøy.
         ra_mnd = pris / faktor - enova_per_ar / 12
-        valgt, utfall = velg_kandidat(ra_mnd, pris, n, lambda k: (k + enova_per_ar / 12) * faktor)
+        fremover = lambda k: (k + enova_per_ar / 12) * faktor  # noqa: E731
+        valgt, utfall = velg_kandidat(ra_mnd, pris, n, fremover)
+        kant = valgt is not None and paa_kanten(valgt, pris, n, fremover)
 
-        resultater.append({
+        res = {
             "publisert_kr_mnd": publisert,
             "verdi_kr_ar": None if valgt is None else float(valgt * 12),
             "utfall": utfall,
             "kontroll": (
                 None if valgt is None
                 else f"(({valgt} kr/mnd) + {enova_per_ar}/12) x {faktor} = "
-                     f"{rund((valgt + enova_per_ar / 12) * faktor, n)} kr/mnd"
+                     f"{rund(fremover(valgt), n)} kr/mnd"
             ),
-        })
+            "ADVARSEL": "KANT: verdien ligger på avrundingskanten, rå verdi er "
+                        f"{rund(ra_mnd, 3)} kr/mnd. Sjekk med --mot-eks" if kant else None,
+        }
+
+        if mot_eks:
+            fra, til = felles_vindu(publisert, mot_eks[i], faktor, mot_enova_mnd)
+            res["mot_eks"] = mot_eks[i]
+            if fra >= til:
+                res.update(utfall="INGEN", felles=f"tomt vindu [{rund(fra, 2)}, {rund(til, 2)})",
+                           verdi_kr_ar=None, kontroll=None, ADVARSEL=None)
+            else:
+                felles = rundeste_i_vindu(fra, til)
+                res.update(utfall="FELLES", felles=f"[{rund(fra, 2)}, {rund(til, 2)})",
+                           verdi_kr_ar=float(felles), ADVARSEL=None,
+                           kontroll=f"privat {publisert} og eks {mot_eks[i]} stemmer begge med {felles} kr/år")
+        resultater.append(res)
     return resultater
 
 
@@ -182,6 +245,16 @@ def main():
     f.add_argument(
         "--trekk-enova-naring", action="store_true",
         help="Næringens Enova (kr/år) ligger inne i fastleddet. Trekk den fra.",
+    )
+
+    f.add_argument(
+        "--mot-eks", nargs="+",
+        help="Samme trinn ekskl. mva fra en annen kolonne (f.eks. næring), i samme rekkefølge som --pris. "
+             "Gir et felles vindu og en verdi som stemmer med begge.",
+    )
+    f.add_argument(
+        "--mot-eks-enova", action="store_true",
+        help="--mot-eks-tallene inkluderer næringens Enova (800 kr/år) i fastleddet.",
     )
 
     args = p.parse_args()

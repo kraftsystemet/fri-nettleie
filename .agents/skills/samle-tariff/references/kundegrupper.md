@@ -28,8 +28,11 @@ Vanlige falske forskjeller (satser i [satser.yml](satser.yml)):
 - **Mva:** Næringspriser oppgis ofte eks. mva og privatpriser i Nord-Norge har ikke mva. Regn begge
   til uten avgifter.
 - **Redusert elavgift** for enkelte næringskoder hører ikke hjemme i tariffen.
-- **Avrunding i kilden:** Avvik på inntil ±0,5 kr/mnd (±6 kr/år) i fastleddet regnes som avrunding,
-  ikke reell forskjell. Bruk verdiene fra husholdning i den sammenslåtte tariffen.
+- **Avrunding i kilden:** Avvik på inntil ±0,5 kr/mnd (±6 kr/år) per kildekolonne regnes som avrunding,
+  ikke reell forskjell. Kjør begge kolonnene sammen med `utled_avgifter.py fastledd --mot-eks`
+  ([avgifter.md](avgifter.md)) og bruk `FELLES`-verdien i den sammenslåtte tariffen. Stemmer ikke
+  kolonnene med én felles verdi (`INGEN`), eller går det ikke an å bruke `--mot-eks`, og avviket er
+  over 6 kr/år: lag egne tariffer per kundegruppe.
 
 ## Når prisene er like
 
