@@ -2,10 +2,11 @@
 netteier: 'Area Nett AS - Alle områder'
 gln:
   - '7080004087071'
-sist_oppdatert: '2025-12-20'
+sist_oppdatert: '2026-12-16'
 kilder:
   - 'https://www.area.no/kunde-og-nettleie/priser-og-nettleie/'
   - 'https://www.area.no/getfile.php/132156-1766066155/Filer/20251218_Tariffer%202026.pdf'
+  - 'https://www.area.no/getfile.php/133651-1797406645/Dokumenter/2027%20Prisliste%20inkl%20enovaavgift-V3.pdf'
 tariffer:
   - kundegrupper:
       - fritid
@@ -28,14 +29,57 @@ tariffer:
         - terskel: 25
           pris: 13716
     energiledd:
-      grunnpris: 26.89
+      grunnpris: 24.89
       unntak:
-        - navn: 'Lavlast sommer'
-          timer: 22-5
-          pris: 24.89
+        - navn: 'Høylast sommer'
+          timer: 6-21
+          pris: 26.89
           måneder: [april, mai, juni, juli, august, september, oktober, november, desember]
+        - navn: 'Lavlast vinter'
+          timer: 22-5
+          pris: 26.89
+          måneder: [januar, februar, mars]
         - navn: 'Høylast vinter'
           timer: 6-21
           måneder: [januar, februar, mars]
           pris: 29.89
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 5028
+        - terskel: 2
+          pris: 7164
+        - terskel: 5
+          pris: 8688
+        - terskel: 10
+          pris: 10908
+        - terskel: 15
+          pris: 12264
+        - terskel: 20
+          pris: 14328
+        - terskel: 25
+          pris: 17724
+    energiledd:
+      grunnpris: 25
+      unntak:
+        - navn: 'Dag sommer'
+          timer: 6-21
+          måneder: [mai, juni, juli, august, september]
+          pris: 28
+        - navn: 'Natt vinter'
+          timer: 22-5
+          måneder: [januar, februar, mars, april, oktober, november, desember]
+          pris: 28
+        - navn: 'Dag vinter'
+          timer: 6-21
+          måneder: [januar, februar, mars, april, oktober, november, desember]
+          pris: 31
+    gyldig_fra: '2027-01-01'
