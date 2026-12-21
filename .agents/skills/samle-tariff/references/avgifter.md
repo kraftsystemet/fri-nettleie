@@ -28,6 +28,17 @@ Gjeldende satser står bare i [satser.yml](satser.yml) — bruk skriptene, aldri
    **STOPPET**. Tabelloverskrifter («eks. avgifter») kan noen ganger avvike fra tallene — kontroller
    mot en pris som er oppgitt begge veier.
 
+   **Står avgiftene som egen tabell eller egne linjer** («Offentlige avgifter», «Forbruksavgift»,
+   «Energifondet»), og energileddet har kolonnene «inkl. mva / ekskl. mva»? Da er energileddet
+   **ekskl. mva og avgifter**, og tallet i eks.-kolonnen brukes direkte, uten fradrag. Gå ikke ut
+   fra at avgiftene er med bare fordi de står på samme side. Står det ikke uttrykkelig at de er
+   inkludert, er de ikke det.
+
+   **Forrige periode er fasit for hvordan netteieren oppgir prisene.** Er forrige periodes
+   energiledd lik kildens eks.-tall direkte, gjelder samme tolkning nå. Kommer du til en annen
+   tolkning enn forrige periode, er det **STOPPET**. Forklar det aldri med at forrige periode
+   «ser feil ut»; det er ikke din jobb å avgjøre i denne saken.
+
    **Oppgir kilden både inkl. og eks. avgifter for samme kundegruppe:** bruk eks.-tallet direkte,
    og kjør `sjekk_kolonner.py` på alle parene (`INKL:EKS`). Ved avvik motsier kilden seg selv → **STOPPET**:
 

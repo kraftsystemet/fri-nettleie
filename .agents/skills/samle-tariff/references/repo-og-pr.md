@@ -30,6 +30,8 @@ venv/bin/python scripts/prissignal.py --fra <dato> --til <dato+1> --tariff-fil t
 ## PR-mal
 
 Hold beskrivelsen kort. Avledninger og antakelser hører hjemme i svaret til brukeren, ikke i PR-en.
+Er det noe du er usikker på som gjelder tolkningen av kilden (avgifter, kundegrupper, enheter),
+er det **STOPPET**, ikke et punkt «til review» i PR-en. Reviewer skal kontrollere, ikke avgjøre.
 
 ```
 ## Summary
