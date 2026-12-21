@@ -66,13 +66,33 @@ Gjeldende satser står bare i [satser.yml](satser.yml) — bruk skriptene, aldri
      fastledd --pris 508 916 1324 --sone nord_norge
    ```
 
+   **Står samme fastleddstrinn både inkl. mva (privat) og ekskl. mva (næring)?** Kjør begge kolonnene
+   sammen, så får du verdien som stemmer med begge, ikke en verdi som bare stemmer med den ene:
+
+   ```bash
+   # Næringskolonnen er ekskl. mva og har Enova (800 kr/år) inne i fastleddet
+   venv/bin/python .agents/skills/samle-tariff/scripts/utled_avgifter.py \
+     fastledd --pris 348 435 522 --inkl-mva --sone sor --mot-eks 345 415 485 --mot-eks-enova
+   ```
+
+   Tallene i kilden er avrundet, så hver kolonne gir bare et vindu (±0,5 i siste desimal). Utfallet
+   `FELLES` betyr at begge kolonnene stemmer med verdien. Er vinduet tomt (`INGEN`), motsier
+   kolonnene hverandre: **STOPPET**.
+
 4. **Les utfallet:**
    - `REN`: et rundt tall reproduserer kildens pris eksakt. Bruk det.
    - `UAVRUNDET`: bare en verdi med desimaler gir prisen tilbake. Bruk den og nevn den under «Justerte verdier».
    - `INGEN`: ingen verdi gir prisen tilbake → **STOPPET**.
+   - `FELLES`: (bare med `--mot-eks`) verdien stemmer med begge kolonnene.
+   - `ADVARSEL=KANT`: verdien gir prisen tilbake bare fordi regnestykket havner nøyaktig på
+     avrundingskanten (278 kr/mnd × 1,25 = 347,5 → 348, mens den rå verdien er 278,4). Bruk den ikke
+     uten å ha kjørt `--mot-eks` eller forklart valget.
 
 ## Fallgruver
 
+- **Rundeste verdi er ikke alltid riktig verdi.** Skriptet prøver de rundeste kr/mnd-verdiene først. Det
+  gir pene tall, men verdien kan ligge helt ytterst i avrundingsvinduet (±0,5 kr/mnd, ±6 kr/år) og da
+  gi ulike verdier for privat og næring av samme trinn (Linja 2027, PR #523: 3336 mot 3340).
 - **Avrundingsstøy:** Kilder avrunder til 1–3 desimaler. Skriptet sjekker de groveste verdiene først
   i kildens enhet (kr/mnd for fastledd, før × 12) så du unngår støy som `26,03` i stedet for `26`.
 - **Enova for næring** er et fast årsbeløp (se `satser.yml`), ikke øre/kWh. Noen netteiere legger
