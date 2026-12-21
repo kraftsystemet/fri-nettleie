@@ -4,7 +4,7 @@ gln:
   - '7080010002327'
 kilder:
   - 'https://bomlo-kraftnett.no/nettleige'
-sist_oppdatert: '2025-12-20'
+sist_oppdatert: '2026-12-20'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -77,3 +77,39 @@ tariffer:
           timer: 6-21
           pris: 35.5
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2208
+        - terskel: 2
+          pris: 3456
+        - terskel: 5
+          pris: 4944
+        - terskel: 10
+          pris: 7200
+        - terskel: 15
+          pris: 9408
+        - terskel: 20
+          pris: 12000
+        - terskel: 25
+          pris: 19200
+        - terskel: 50
+          pris: 31200
+        - terskel: 75
+          pris: 42000
+        - terskel: 100
+          pris: 60000
+    energiledd:
+      grunnpris: 25.9
+      unntak:
+        - navn: Høylast
+          timer: 6-21
+          pris: 30.6
+    gyldig_fra: '2027-01-01'
