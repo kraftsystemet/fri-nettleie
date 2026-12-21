@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-20T09:48:43 | Gyldige tariffer per: 2026-12-20
+> Generert: 2026-12-21T06:32:29 | Gyldige tariffer per: 2026-12-21
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -226,9 +226,9 @@ Energiledd grunnpris: 12.1 øre/kWh (eks. avgifter)
 ---
 
 ## Area Nett AS - Alle områder
-GLN: 7080004087071 | Sist oppdatert: 2025-12-20
+GLN: 7080004087071 | Sist oppdatert: 2026-12-16
 Kundegrupper: fritid
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 6936 kr/år
@@ -238,18 +238,19 @@ Fastledd terskler (kr/år):
   - Fra 15 kW: 13716 kr/år
   - Fra 20 kW: 13716 kr/år
   - Fra 25 kW: 13716 kr/år
-Energiledd grunnpris: 26.89 øre/kWh (eks. avgifter)
+Energiledd grunnpris: 24.89 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Lavlast sommer: 24.89 øre/kWh | timer 22-5 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
+  - Høylast sommer: 26.89 øre/kWh | timer 6-21 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
+  - Lavlast vinter: 26.89 øre/kWh | timer 22-5 | måneder: januar, februar, mars
   - Høylast vinter: 29.89 øre/kWh | timer 6-21 | måneder: januar, februar, mars
 
 
 ---
 
 ## Area Nett AS - Område 3 - Lega
-GLN: 7080004087071 | Sist oppdatert: 2025-12-20
+GLN: 7080004087071 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, liten_næring
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 4296 kr/år
@@ -259,18 +260,19 @@ Fastledd terskler (kr/år):
   - Fra 15 kW: 11340 kr/år
   - Fra 20 kW: 13224 kr/år
   - Fra 25 kW: 16380 kr/år
-Energiledd grunnpris: 23.9 øre/kWh (eks. avgifter)
+Energiledd grunnpris: 21.9 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Lavlast - sommer: 21.9 øre/kWh | timer 22-5 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
+  - Høylast - sommer: 23.9 øre/kWh | timer 6-21 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
+  - Lavlast - vinter: 23.9 øre/kWh | timer 22-5 | måneder: januar, februar, mars
   - Høylast - vinter: 26.9 øre/kWh | timer 6-21 | måneder: januar, februar, mars
 
 
 ---
 
 ## Area Nett AS - Område 2 - Luostejok
-GLN: 7080004087071 | Sist oppdatert: 2025-12-20
+GLN: 7080004087071 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, liten_næring
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 4680 kr/år
@@ -280,18 +282,19 @@ Fastledd terskler (kr/år):
   - Fra 15 kW: 11340 kr/år
   - Fra 20 kW: 13224 kr/år
   - Fra 25 kW: 16380 kr/år
-Energiledd grunnpris: 26.89 øre/kWh (eks. avgifter)
+Energiledd grunnpris: 24.89 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Lavlast - sommer: 24.89 øre/kWh | timer 22-5 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
+  - Høylast - sommer: 26.89 øre/kWh | timer 6-21 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
+  - Lavlast - vinter: 26.89 øre/kWh | timer 22-5 | måneder: januar, februar, mars
   - Høylast - vinter: 29.89 øre/kWh | timer 6-21 | måneder: januar, februar, mars
 
 
 ---
 
 ## Area Nett AS - Område 1- NettiNord
-GLN: 7080004087071 | Sist oppdatert: 2025-12-20
+GLN: 7080004087071 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, liten_næring
-Gyldig fra: 2026-01-01
+Gyldig fra: 2026-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 6300 kr/år
@@ -301,9 +304,10 @@ Fastledd terskler (kr/år):
   - Fra 15 kW: 11340 kr/år
   - Fra 20 kW: 13230 kr/år
   - Fra 25 kW: 16380 kr/år
-Energiledd grunnpris: 26.89 øre/kWh (eks. avgifter)
+Energiledd grunnpris: 24.89 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Lavlast sommer: 24.89 øre/kWh | timer 22-5 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
+  - Høylast sommer: 26.89 øre/kWh | timer 6-21 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
+  - Lavlast vinter: 26.89 øre/kWh | timer 22-5 | måneder: januar, februar, mars
   - Høylast vinter: 29.89 øre/kWh | timer 6-21 | måneder: januar, februar, mars
 
 
