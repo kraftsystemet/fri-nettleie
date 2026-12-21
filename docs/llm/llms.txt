@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-21T06:32:29 | Gyldige tariffer per: 2026-12-21
+> Generert: 2026-12-21T06:34:39 | Gyldige tariffer per: 2026-12-21
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -1545,9 +1545,9 @@ Energiledd unntak:
 ---
 
 ## S-NETT AS
-GLN: 7080010002464 | Sist oppdatert: 2025-09-19
+GLN: 7080010002464 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-01-01
+Gyldig fra: 2025-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2520 kr/år
