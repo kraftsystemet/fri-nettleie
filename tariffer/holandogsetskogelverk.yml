@@ -5,8 +5,9 @@ gln:
 sist_oppdatert: '2026-12-19'
 kilder:
   - 'https://hsev.no/nettleie'
-  - 'https://hsev.no/uploads/HSEV-nettleie-privatkunder-1.-juli-2025.pdf'
-  - 'https://hsev.no/uploads/2026-07-06-HSEV-nettleie-privatkunder-2026-08-01-1.pdf'
+  - 'https://hsev.no/historiske-priser'
+  - 'https://hsev.no/uploads/2027-01-01-HSEV-nettleie-privatkunder_2026-12-18-063215_twpd.pdf'
+  - 'https://hsev.no/uploads/2027-01-01-HSEV-nettleie-n%C3%A6ring-med-forbruk-mindre-enn-100-000-kWh_2026-12-18-063246_uzfx.pdf'
 tariffer:
   - kundegrupper:
       - husholdning

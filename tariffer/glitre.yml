@@ -7,6 +7,8 @@ sist_oppdatert: '2026-12-12'
 kilder:
   - 'https://www.glitrenett.no/kunde/nettleie-og-priser/nettleiepriser-privatkunde'
   - 'https://www.glitrenett.no/kunde/nettleie-og-priser/nettleiepriser-mindre-bedriftskunder'
+  - 'https://www.glitrenett.no/kunde/nettleie-og-priser/historiske-priser-for-privatkunder'
+  - 'https://www.glitrenett.no/kunde/nettleie-og-priser/historiske-priser-for-bedriftskunder'
 tariffer:
   - kundegrupper:
       - husholdning

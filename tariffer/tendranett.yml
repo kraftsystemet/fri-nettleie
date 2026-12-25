@@ -5,6 +5,8 @@ gln:
 sist_oppdatert: '2026-12-15'
 kilder:
   - 'https://www.tendranett.no/prisar-og-vilkar-for-nettleige'
+  - 'https://www.tendranett.no/filer/Privat.png'
+  - 'https://www.tendranett.no/filer/N%C3%A6ring-prisar-riktig.JPG'
 tariffer:
   - kundegrupper:
       - husholdning

@@ -5,6 +5,7 @@ gln:
 sist_oppdatert: '2026-12-14'
 kilder:
   - 'https://arva.no/ny-nettleie/Priser'
+  - 'https://arva.no/ny-nettleie/?Article=1365'
 tariffer:
   - kundegrupper:
       - husholdning

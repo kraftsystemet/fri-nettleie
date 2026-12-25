@@ -5,9 +5,7 @@ gln:
 sist_oppdatert: '2026-11-23'
 kilder:
   - 'https://r-nett.no/overforingspriser/'
-  - 'https://r-nett.no/wp-content/uploads/application/pdf/Nettleietariffer_fra_01012024.pdf'
-  - 'https://r-nett.no/wp-content/uploads/application/pdf/Overforingspriser-fra-01.01.2026.pdf'
-  - 'https://r-nett.no/wp-content/uploads/application/pdf/Nettleiepriser-fra-01.06.2026.pdf'
+  - 'https://r-nett.no/historiske-nettleiepriser/'
   - 'https://r-nett.no/wp-content/uploads/application/pdf/Nettleiepriser-fra-01.12.2026.pdf'
 tariffer:
   - kundegrupper:

@@ -3,7 +3,9 @@ netteier: 'Mellom AS'
 gln:
   - '7080010004369'
 kilder:
-  - 'https://mellom.no/nettleie/nettleiepriser/'
+  - 'https://mellom.no/nettleie/nettleiepriser-privat/'
+  - 'https://mellom.no/nettleie/nettleiepriser-for-bedrift-og-naering/'
+  - 'https://mellom.no/mellom-justerer-nettleien/'
 sist_oppdatert: '2026-08-29'
 tariffer:
   - kundegrupper:
