@@ -5,7 +5,6 @@ gln:
 sist_oppdatert: '2026-11-23'
 kilder:
   - 'https://www.linea.no/no/kunde/nettleie/nettleiepriser'
-  - 'https://cdn.sanity.io/files/fqnowpz5/open-prod/aaec4fe54a6d5ddd8fe31807ae33542bcd482ca3.pdf'
   - 'https://cdn.sanity.io/files/fqnowpz5/open-prod/271d149f9e282e39c3836c510c8eb4feffe4c9bd.pdf'
 tariffer:
   - kundegrupper:

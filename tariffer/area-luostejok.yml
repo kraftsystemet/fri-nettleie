@@ -5,8 +5,8 @@ gln:
 sist_oppdatert: '2026-12-16'
 kilder:
   - 'https://www.area.no/kunde-og-nettleie/priser-og-nettleie/'
-  - 'https://www.area.no/getfile.php/131319-1734525121/Filer/PRISBLAD%20TARIFFER%202025.pdf'
-  - 'https://www.area.no/getfile.php/132156-1766066155/Filer/20251218_Tariffer%202026.pdf'
+  - 'https://www.area.no/kunde-og-nettleie/priser-og-nettleie/historiske-priser-kategori/'
+  - 'https://www.area.no/getfile.php/133651-1797406645/Dokumenter/2027%20Prisliste%20inkl%20enovaavgift-V3.pdf'
 tariffer:
   - kundegrupper:
       - husholdning
