@@ -6,7 +6,9 @@ kilder:
   - 'https://www.straumen-nett.no/nettleige/'
   - 'https://www.straumen-nett.no/nettleige/nettleige-private-2024/'
   - 'https://www.straumen-nett.no/nettleige/nettleige-private-2025/'
-sist_oppdatert: '2024-12-28'
+  - 'https://www.straumen-nett.no/nettleige/nettleige-private-2027/'
+  - 'https://www.straumen-nett.no/nettleige/nettleige-naering-2027/'
+sist_oppdatert: '2026-12-21'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -53,3 +55,27 @@ tariffer:
     energiledd:
       grunnpris: 18.304
     gyldig_fra: '2025-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 3588
+        - terskel: 5
+          pris: 4128
+        - terskel: 10
+          pris: 6096
+        - terskel: 15
+          pris: 7170
+        - terskel: 20
+          pris: 9864
+        - terskel: 25
+          pris: 12732
+    energiledd:
+      grunnpris: 25.81
+    gyldig_fra: '2027-01-01'
