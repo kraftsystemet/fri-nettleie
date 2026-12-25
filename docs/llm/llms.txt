@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-25T15:58:58 | Gyldige tariffer per: 2026-12-25
+> Generert: 2026-12-25T16:00:40 | Gyldige tariffer per: 2026-12-25
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -608,16 +608,16 @@ Energiledd unntak:
 ---
 
 ## Enida AS
-GLN: 7080003871534 | Sist oppdatert: 2025-10-22
+GLN: 7080003871534 | Sist oppdatert: 2026-12-23
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2025-08-01
+Gyldig fra: 2026-11-11
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2784 kr/år
   - Fra 2 kW: 3360 kr/år
   - Fra 5 kW: 4560 kr/år
-  - Fra 10 kW: 5462.4 kr/år
-  - Fra 15 kW: 6518.4 kr/år
+  - Fra 10 kW: 5460 kr/år
+  - Fra 15 kW: 6516 kr/år
   - Fra 20 kW: 7584 kr/år
   - Fra 25 kW: 12000 kr/år
   - Fra 50 kW: 18000 kr/år
@@ -625,7 +625,7 @@ Fastledd terskler (kr/år):
   - Fra 100 kW: 48000 kr/år
 Energiledd grunnpris: 21 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 27 øre/kWh | timer 6-21 | dager: ukedag
+  - Høylast: 27 øre/kWh | timer 6-21 | dager: virkedag
 
 
 ---
