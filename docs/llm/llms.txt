@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-21T06:55:15 | Gyldige tariffer per: 2026-12-21
+> Generert: 2026-12-25T15:52:51 | Gyldige tariffer per: 2026-12-25
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -1635,9 +1635,9 @@ Energiledd unntak:
 ---
 
 ## Straumen Nett AS
-GLN: 7080010003720 | Sist oppdatert: 2024-12-28
+GLN: 7080010003720 | Sist oppdatert: 2026-12-21
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-01-01
+Gyldig fra: 2025-01-01 til 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2784 kr/år
