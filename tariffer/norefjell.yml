@@ -2,13 +2,14 @@
 netteier: 'Norefjell Nett AS'
 gln:
   - '7080010003911'
-sist_oppdatert: '2026-08-18'
+sist_oppdatert: '2026-12-26'
 kilder:
-  - 'https://norefjell-nett.no/strompris'
+  - 'https://norefjell-nett.no/nettleiepriser'
   - 'https://norefjell-nett.no/uploads/Dok/Nettleiepriser/Nettleiepriser-01.01.2024.pdf'
   - 'https://norefjell-nett.no/uploads/Dok/Nettleiepriser/Nettleiepriser-fra-01.01.2025.pdf'
   - 'https://norefjell-nett.no/uploads/Nettleiepriser-01.01.2026_2025-12-12-102717_wqzu.pdf'
   - 'https://norefjell-nett.no/uploads/Nettleiepriser-01.08.2026.pdf'
+  - 'https://norefjell-nett.no/uploads/Nettleiepriser-01.01.2027.pdf'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -154,3 +155,40 @@ tariffer:
           pris: 23.53
           dager: [alle]
     gyldig_fra: '2026-08-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2556
+        - terskel: 2
+          pris: 3324
+        - terskel: 5
+          pris: 5280
+        - terskel: 10
+          pris: 8280
+        - terskel: 15
+          pris: 11616
+        - terskel: 20
+          pris: 14280
+        - terskel: 25
+          pris: 23244
+        - terskel: 50
+          pris: 34860
+        - terskel: 75
+          pris: 46488
+        - terskel: 100
+          pris: 66408
+    energiledd:
+      grunnpris: 26
+      unntak:
+        - navn: Dag
+          timer: 6-21
+          pris: 33
+          dager: [alle]
+    gyldig_fra: '2027-01-01'
