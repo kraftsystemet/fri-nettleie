@@ -5,7 +5,7 @@ gln:
 kilder:
   - 'https://netera.no/nettleie/avtaler/bedrift/'
   - 'https://netera.no/nettleie/avtaler/privat/'
-sist_oppdatert: '2026-03-07'
+sist_oppdatert: '2026-12-26'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -67,3 +67,21 @@ tariffer:
     energiledd:
       grunnpris: 20
     gyldig_fra: '2026-01-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: OV_TREFASE
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 2200
+        - terskel: 10
+          pris: 4400
+        - terskel: 63
+          pris: 8800
+    energiledd:
+      grunnpris: 24.1
+    gyldig_fra: '2027-01-01'
