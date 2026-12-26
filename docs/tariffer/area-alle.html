@@ -48,7 +48,7 @@
         <dd>Oslo, Oslo</dd>
         -->
         <dt>Sist oppdatert</dt>
-        <dd>2025-12-20</dd>
+        <dd>2026-12-16</dd>
       </dl>
       <article>
         <header>❕Innsamlet på dugnad</header>
@@ -62,10 +62,10 @@
       </article>
       <h2>Tariff</h2>
       Area Nett AS - Alle områder sin nåværende tariff for private husholdninger
-      er gyldig fra 2026-01-01.
+      er gyldig fra 2026-01-01 til 2027-01-01.
       <p></p>
 
-      <p>Tariffen har vi samlet inn fra 2 kilder:</p>
+      <p>Tariffen har vi samlet inn fra 3 kilder:</p>
       <ul>
         <li>
           <a href="https://www.area.no/kunde-og-nettleie/priser-og-nettleie/"
@@ -79,6 +79,13 @@
             >https://www.area.no/getfile.php/132156-1766066155/Filer/20251218_Tariffer%202026.pdf</a
           >
         </li>
+
+        <li>
+          <a
+            href="https://www.area.no/getfile.php/133651-1797406645/Dokumenter/2027%20Prisliste%20inkl%20enovaavgift-V3.pdf"
+            >https://www.area.no/getfile.php/133651-1797406645/Dokumenter/2027%20Prisliste%20inkl%20enovaavgift-V3.pdf</a
+          >
+        </li>
       </ul>
 
       <details open>
@@ -88,7 +95,7 @@
           <dt>Gyldig fra</dt>
           <dd>2026-01-01</dd>
           <dt>Gyldig til</dt>
-          <dd>-</dd>
+          <dd>2027-01-01</dd>
         </dl>
         <!-- TODO
         <p>
@@ -212,21 +219,21 @@
             standard (sommer) avgift.
           </p>
           <dl>
-            26.89
+            24.89
             <span data-tooltip="Prisen uten enova-, el- eller merverdiavgift."
               >øre u/ alle avgifter</span
             ><br />
-            27.89
+            25.89
             <span
               data-tooltip="Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enovaavgift</span
             ><br />
-            35.02
+            33.21
             <span
               data-tooltip="Relevant for sluttkunder i Troms utenfor tiltakssonen i Nord-Norge."
               >øre m/ enova og elavgift</span
             ><br />
-            43.78
+            41.51
             <span data-tooltip="Relevant for sluttkunder sør for Troms."
               >øre m/ alle avgifter</span
             ><br />
@@ -237,7 +244,7 @@
             høylastperider som midt på dagen på en virkedag.
           </p>
 
-          <h6>Lavlast sommer</h6>
+          <h6>Høylast sommer</h6>
           <p>Denne prisen gjelder for:</p>
           <dl>
             <dt>Måneder</dt>
@@ -247,26 +254,59 @@
             </dd>
 
             <dt>Timer</dt>
+            <dd>6-21</dd>
+          </dl>
+          <p>Du betaler</p>
+
+          <dl>
+            26.89
+            <span data-tooltip="Prisen uten enova-, el- eller merverdiavgift."
+              >øre u/ alle avgifter</span
+            ><br />
+            27.89
+            <span
+              data-tooltip="Prisen med enovaavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
+              >øre m/ enovaavgift</span
+            ><br />
+            35.21
+            <span
+              data-tooltip="Prisen med enova- og elavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
+              >øre m/ enova og elavgift</span
+            ><br />
+            44.01
+            <span
+              data-tooltip="Prisen med enova-, el- og merverdiavgift. Relevant for sluttkunder sør for Troms."
+              >øre m/ alle avgifter</span
+            ><br />
+          </dl>
+
+          <h6>Lavlast vinter</h6>
+          <p>Denne prisen gjelder for:</p>
+          <dl>
+            <dt>Måneder</dt>
+            <dd>januar, februar, mars</dd>
+
+            <dt>Timer</dt>
             <dd>22-5</dd>
           </dl>
           <p>Du betaler</p>
 
           <dl>
-            24.89
+            26.89
             <span data-tooltip="Prisen uten enova-, el- eller merverdiavgift."
               >øre u/ alle avgifter</span
             ><br />
-            25.89
+            27.89
             <span
               data-tooltip="Prisen med enovaavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enovaavgift</span
             ><br />
-            33.02
+            35.21
             <span
               data-tooltip="Prisen med enova- og elavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enova og elavgift</span
             ><br />
-            41.28
+            44.01
             <span
               data-tooltip="Prisen med enova-, el- og merverdiavgift. Relevant for sluttkunder sør for Troms."
               >øre m/ alle avgifter</span
@@ -294,12 +334,12 @@
               data-tooltip="Prisen med enovaavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enovaavgift</span
             ><br />
-            38.02
+            38.21
             <span
               data-tooltip="Prisen med enova- og elavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enova og elavgift</span
             ><br />
-            47.53
+            47.76
             <span
               data-tooltip="Prisen med enova-, el- og merverdiavgift. Relevant for sluttkunder sør for Troms."
               >øre m/ alle avgifter</span
@@ -317,7 +357,7 @@
   <!-- TODO norway bundle -->
   <script>
     const energiLedd = {
-      grunnpris: 26.89,
+      grunnpris: 24.89,
       unntak: [
         {
           måneder: [
@@ -331,8 +371,14 @@
             "november",
             "desember",
           ],
-          navn: "Lavlast sommer",
-          pris: 24.89,
+          navn: "Høylast sommer",
+          pris: 26.89,
+          timer: "6-21",
+        },
+        {
+          måneder: ["januar", "februar", "mars"],
+          navn: "Lavlast vinter",
+          pris: 26.89,
           timer: "22-5",
         },
         {

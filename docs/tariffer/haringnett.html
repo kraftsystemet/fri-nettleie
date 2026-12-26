@@ -48,7 +48,7 @@
         <dd>Oslo, Oslo</dd>
         -->
         <dt>Sist oppdatert</dt>
-        <dd>2026-03-07</dd>
+        <dd>2026-12-20</dd>
       </dl>
       <article>
         <header>❕Innsamlet på dugnad</header>
@@ -62,14 +62,20 @@
       </article>
       <h2>Tariff</h2>
       Haringnett AS sin nåværende tariff for private husholdninger er gyldig fra
-      2026-01-01.
+      2026-08-01 til 2027-01-01.
       <p></p>
 
-      <p>Tariffen har vi samlet inn fra 1 kilde:</p>
+      <p>Tariffen har vi samlet inn fra 2 kilder:</p>
       <ul>
         <li>
-          <a href="https://www.haringnett.no/nettleigeprisar2026"
-            >https://www.haringnett.no/nettleigeprisar2026</a
+          <a href="https://www.haringnett.no/nettleigeprisar2026-1"
+            >https://www.haringnett.no/nettleigeprisar2026-1</a
+          >
+        </li>
+
+        <li>
+          <a href="https://www.haringnett.no/nettleigeprisar"
+            >https://www.haringnett.no/nettleigeprisar</a
           >
         </li>
       </ul>
@@ -79,9 +85,9 @@
 
         <dl>
           <dt>Gyldig fra</dt>
-          <dd>2026-01-01</dd>
+          <dd>2026-08-01</dd>
           <dt>Gyldig til</dt>
-          <dd>-</dd>
+          <dd>2027-01-01</dd>
         </dl>
         <!-- TODO
         <p>
@@ -223,21 +229,21 @@
             standard (sommer) avgift.
           </p>
           <dl>
-            16.5
+            22
             <span data-tooltip="Prisen uten enova-, el- eller merverdiavgift."
               >øre u/ alle avgifter</span
             ><br />
-            17.5
+            23
             <span
               data-tooltip="Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enovaavgift</span
             ><br />
-            24.63
+            30.32
             <span
               data-tooltip="Relevant for sluttkunder i Troms utenfor tiltakssonen i Nord-Norge."
               >øre m/ enova og elavgift</span
             ><br />
-            30.79
+            37.9
             <span data-tooltip="Relevant for sluttkunder sør for Troms."
               >øre m/ alle avgifter</span
             ><br />
@@ -260,21 +266,21 @@
           <p>Du betaler</p>
 
           <dl>
-            24.5
+            30
             <span data-tooltip="Prisen uten enova-, el- eller merverdiavgift."
               >øre u/ alle avgifter</span
             ><br />
-            25.5
+            31
             <span
               data-tooltip="Prisen med enovaavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enovaavgift</span
             ><br />
-            32.63
+            38.32
             <span
               data-tooltip="Prisen med enova- og elavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enova og elavgift</span
             ><br />
-            40.79
+            47.9
             <span
               data-tooltip="Prisen med enova-, el- og merverdiavgift. Relevant for sluttkunder sør for Troms."
               >øre m/ alle avgifter</span
@@ -292,10 +298,8 @@
   <!-- TODO norway bundle -->
   <script>
     const energiLedd = {
-      grunnpris: 16.5,
-      unntak: [
-        { dager: ["ukedag"], navn: "Ukedag", pris: 24.5, timer: "6-21" },
-      ],
+      grunnpris: 22,
+      unntak: [{ dager: ["ukedag"], navn: "Ukedag", pris: 30, timer: "6-21" }],
     };
   </script>
   <script src="../assets/priceSignal.js"></script>

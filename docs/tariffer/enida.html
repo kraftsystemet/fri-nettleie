@@ -48,7 +48,7 @@
         <dd>Oslo, Oslo</dd>
         -->
         <dt>Sist oppdatert</dt>
-        <dd>2025-10-22</dd>
+        <dd>2026-12-23</dd>
       </dl>
       <article>
         <header>❕Innsamlet på dugnad</header>
@@ -62,10 +62,10 @@
       </article>
       <h2>Tariff</h2>
       Enida AS sin nåværende tariff for private husholdninger er gyldig fra
-      2025-08-01.
+      2026-11-11.
       <p></p>
 
-      <p>Tariffen har vi samlet inn fra 2 kilder:</p>
+      <p>Tariffen har vi samlet inn fra 3 kilder:</p>
       <ul>
         <li>
           <a href="https://enida.no/strompris">https://enida.no/strompris</a>
@@ -76,6 +76,12 @@
             >https://enida.no/uploads/Tariffer-fra-1.-okt-2025.pdf</a
           >
         </li>
+
+        <li>
+          <a href="https://enida.no/uploads/Tariffhefte-2026-11.11.2026.pdf"
+            >https://enida.no/uploads/Tariffhefte-2026-11.11.2026.pdf</a
+          >
+        </li>
       </ul>
 
       <details open>
@@ -83,7 +89,7 @@
 
         <dl>
           <dt>Gyldig fra</dt>
-          <dd>2025-08-01</dd>
+          <dd>2026-11-11</dd>
           <dt>Gyldig til</dt>
           <dd>-</dd>
         </dl>
@@ -148,14 +154,14 @@
 
             <tr>
               <td>10</td>
-              <td>5462.4</td>
-              <td>6828.0</td>
+              <td>5460</td>
+              <td>6825.0</td>
             </tr>
 
             <tr>
               <td>15</td>
-              <td>6518.4</td>
-              <td>8148.0</td>
+              <td>6516</td>
+              <td>8145.0</td>
             </tr>
 
             <tr>
@@ -236,12 +242,12 @@
               data-tooltip="Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enovaavgift</span
             ><br />
-            29.13
+            29.32
             <span
               data-tooltip="Relevant for sluttkunder i Troms utenfor tiltakssonen i Nord-Norge."
               >øre m/ enova og elavgift</span
             ><br />
-            36.41
+            36.65
             <span data-tooltip="Relevant for sluttkunder sør for Troms."
               >øre m/ alle avgifter</span
             ><br />
@@ -256,7 +262,7 @@
           <p>Denne prisen gjelder for:</p>
           <dl>
             <dt>Dager</dt>
-            <dd>ukedag</dd>
+            <dd>virkedag</dd>
 
             <dt>Timer</dt>
             <dd>6-21</dd>
@@ -273,12 +279,12 @@
               data-tooltip="Prisen med enovaavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enovaavgift</span
             ><br />
-            35.13
+            35.32
             <span
               data-tooltip="Prisen med enova- og elavgift. Relevant for sluttkunder i tiltakssonen i Nord-Norge."
               >øre m/ enova og elavgift</span
             ><br />
-            43.91
+            44.15
             <span
               data-tooltip="Prisen med enova-, el- og merverdiavgift. Relevant for sluttkunder sør for Troms."
               >øre m/ alle avgifter</span
@@ -297,7 +303,9 @@
   <script>
     const energiLedd = {
       grunnpris: 21,
-      unntak: [{ dager: ["ukedag"], navn: "Høylast", pris: 27, timer: "6-21" }],
+      unntak: [
+        { dager: ["virkedag"], navn: "Høylast", pris: 27, timer: "6-21" },
+      ],
     };
   </script>
   <script src="../assets/priceSignal.js"></script>
