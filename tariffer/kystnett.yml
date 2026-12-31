@@ -2,10 +2,12 @@
 netteier: 'Kystnett AS'
 gln:
   - '7080010000064'
-sist_oppdatert: '2026-09-21'
+sist_oppdatert: '2027-01-01'
 kilder:
   - 'https://kystnett.no/Nettleie'
   - 'https://kystnett.no/Nettleie/?Article=68'
+  - 'https://kystnett.no/Nettleie/?Article=66'
+  - 'https://kystnett.no/Nettleie/?Article=5825'
 tariffer:
   - kundegrupper:
       - husholdning
@@ -68,3 +70,35 @@ tariffer:
     energiledd:
       grunnpris: 17
     gyldig_fra: '2026-10-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 6100
+        - terskel: 5
+          pris: 10990
+        - terskel: 10
+          pris: 15890
+        - terskel: 15
+          pris: 20790
+        - terskel: 20
+          pris: 25690
+        - terskel: 25
+          pris: 40388
+        - terskel: 50
+          pris: 64885
+        - terskel: 75
+          pris: 89380
+        - terskel: 100
+          pris: 126120
+        - terskel: 150
+          pris: 175110
+    energiledd:
+      grunnpris: 17
+    gyldig_fra: '2027-01-01'
