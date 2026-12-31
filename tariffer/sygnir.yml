@@ -6,7 +6,7 @@ kilder:
   - 'https://www.sygnir.no/s/Nettleigeprisar-1-januar-2026.pdf'
   - 'https://www.sygnir.no/s/Nettleigeprisar-1-oktober-2026.pdf'
 netteier: 'Sygnir AS'
-sist_oppdatert: '2026-10-08'
+sist_oppdatert: '2027-01-01'
 tariffer:
   - energiledd:
       grunnpris: 18.78
@@ -101,6 +101,7 @@ tariffer:
   - kundegrupper:
       - husholdning
       - fritid
+      - liten_næring
     fastledd:
       metode: TRE_DØGNMAX_MND
       terskel_inkludert: true
@@ -139,6 +140,40 @@ tariffer:
           terskel: 20
         - pris: 37560
           terskel: 40
+        - pris: 49080
+          terskel: 60
+        - pris: 60600
+          terskel: 80
+        - pris: 106680
+          terskel: 100
+        - pris: 152580
+          terskel: 200
+        - pris: 198600
+          terskel: 300
+        - pris: 244620
+          terskel: 400
+        - pris: 290640
+          terskel: 500
+        - pris: 336660
+          terskel: 600
+        - pris: 382680
+          terskel: 700
+        - pris: 428700
+          terskel: 800
+        - pris: 474720
+          terskel: 900
+        - pris: 520800
+          terskel: 1000
+        - pris: 566760
+          terskel: 1100
+        - pris: 612840
+          terskel: 1200
+        - pris: 658800
+          terskel: 1300
+        - pris: 704880
+          terskel: 1400
+        - pris: 750840
+          terskel: 1500
     energiledd:
       grunnpris: 22.05
     gyldig_fra: '2026-01-01'
