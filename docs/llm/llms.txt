@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-12-26T19:02:26 | Gyldige tariffer per: 2026-12-26
+> Generert: 2027-01-01T05:13:09 | Gyldige tariffer per: 2027-01-01
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -208,130 +208,82 @@ Anta grunnpris energiledd = 20 øre/kWh og forbruksavgift = F øre/kWh (hent F f
 ## Alut AS
 GLN: 7080010004383 | Sist oppdatert: 2026-12-23
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: OV_TREFASE | Terskel inkludert: False
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3500 kr/år
-  - Fra 125 kW: 4500 kr/år
-Energiledd grunnpris: 12.1 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 3600 kr/år
+  - Fra 125 kW: 4600 kr/år
+Energiledd grunnpris: 15.1 øre/kWh (eks. avgifter)
 
 Kundegrupper: liten_næring
-Gyldig fra: 2025-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: OV_TREFASE | Terskel inkludert: False
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 7000 kr/år
-Energiledd grunnpris: 12.1 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 7100 kr/år
+Energiledd grunnpris: 15.1 øre/kWh (eks. avgifter)
 
 
 ---
 
 ## Area Nett AS - Alle områder
 GLN: 7080004087071 | Sist oppdatert: 2026-12-16
-Kundegrupper: fritid
-Gyldig fra: 2026-01-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 6936 kr/år
-  - Fra 2 kW: 8004 kr/år
-  - Fra 5 kW: 8772 kr/år
-  - Fra 10 kW: 12192 kr/år
-  - Fra 15 kW: 13716 kr/år
-  - Fra 20 kW: 13716 kr/år
-  - Fra 25 kW: 13716 kr/år
-Energiledd grunnpris: 24.89 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 5028 kr/år
+  - Fra 2 kW: 7164 kr/år
+  - Fra 5 kW: 8688 kr/år
+  - Fra 10 kW: 10908 kr/år
+  - Fra 15 kW: 12264 kr/år
+  - Fra 20 kW: 14328 kr/år
+  - Fra 25 kW: 17724 kr/år
+Energiledd grunnpris: 25 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast sommer: 26.89 øre/kWh | timer 6-21 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
-  - Lavlast vinter: 26.89 øre/kWh | timer 22-5 | måneder: januar, februar, mars
-  - Høylast vinter: 29.89 øre/kWh | timer 6-21 | måneder: januar, februar, mars
+  - Dag sommer: 28 øre/kWh | timer 6-21 | måneder: mai, juni, juli, august, september
+  - Natt vinter: 28 øre/kWh | timer 22-5 | måneder: januar, februar, mars, april, oktober, november, desember
+  - Dag vinter: 31 øre/kWh | timer 6-21 | måneder: januar, februar, mars, april, oktober, november, desember
 
 
 ---
 
 ## Area Nett AS - Område 3 - Lega
 GLN: 7080004087071 | Sist oppdatert: 2026-12-16
-Kundegrupper: husholdning, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
-Fastledd terskler (kr/år):
-  - Fra 0 kW: 4296 kr/år
-  - Fra 2 kW: 5580 kr/år
-  - Fra 5 kW: 6864 kr/år
-  - Fra 10 kW: 10080 kr/år
-  - Fra 15 kW: 11340 kr/år
-  - Fra 20 kW: 13224 kr/år
-  - Fra 25 kW: 16380 kr/år
-Energiledd grunnpris: 21.9 øre/kWh (eks. avgifter)
-Energiledd unntak:
-  - Høylast - sommer: 23.9 øre/kWh | timer 6-21 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
-  - Lavlast - vinter: 23.9 øre/kWh | timer 22-5 | måneder: januar, februar, mars
-  - Høylast - vinter: 26.9 øre/kWh | timer 6-21 | måneder: januar, februar, mars
-
+_Ingen aktiv tariff funnet for dagens dato._
 
 ---
 
 ## Area Nett AS - Område 2 - Luostejok
 GLN: 7080004087071 | Sist oppdatert: 2026-12-16
-Kundegrupper: husholdning, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
-Fastledd terskler (kr/år):
-  - Fra 0 kW: 4680 kr/år
-  - Fra 2 kW: 6324 kr/år
-  - Fra 5 kW: 7020 kr/år
-  - Fra 10 kW: 10080 kr/år
-  - Fra 15 kW: 11340 kr/år
-  - Fra 20 kW: 13224 kr/år
-  - Fra 25 kW: 16380 kr/år
-Energiledd grunnpris: 24.89 øre/kWh (eks. avgifter)
-Energiledd unntak:
-  - Høylast - sommer: 26.89 øre/kWh | timer 6-21 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
-  - Lavlast - vinter: 26.89 øre/kWh | timer 22-5 | måneder: januar, februar, mars
-  - Høylast - vinter: 29.89 øre/kWh | timer 6-21 | måneder: januar, februar, mars
-
+_Ingen aktiv tariff funnet for dagens dato._
 
 ---
 
 ## Area Nett AS - Område 1- NettiNord
 GLN: 7080004087071 | Sist oppdatert: 2026-12-16
-Kundegrupper: husholdning, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
-Fastledd terskler (kr/år):
-  - Fra 0 kW: 6300 kr/år
-  - Fra 2 kW: 6615 kr/år
-  - Fra 5 kW: 7245 kr/år
-  - Fra 10 kW: 10080 kr/år
-  - Fra 15 kW: 11340 kr/år
-  - Fra 20 kW: 13230 kr/år
-  - Fra 25 kW: 16380 kr/år
-Energiledd grunnpris: 24.89 øre/kWh (eks. avgifter)
-Energiledd unntak:
-  - Høylast sommer: 26.89 øre/kWh | timer 6-21 | måneder: april, mai, juni, juli, august, september, oktober, november, desember
-  - Lavlast vinter: 26.89 øre/kWh | timer 22-5 | måneder: januar, februar, mars
-  - Høylast vinter: 29.89 øre/kWh | timer 6-21 | måneder: januar, februar, mars
-
+_Ingen aktiv tariff funnet for dagens dato._
 
 ---
 
 ## Arva AS
 GLN: 7080005051859 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2024-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1020 kr/år
-  - Fra 2 kW: 2412 kr/år
-  - Fra 5 kW: 4776 kr/år
-  - Fra 10 kW: 7140 kr/år
-  - Fra 15 kW: 9504 kr/år
-  - Fra 20 kW: 11868 kr/år
-  - Fra 25 kW: 23664 kr/år
-  - Fra 50 kW: 35460 kr/år
-  - Fra 75 kW: 47256 kr/år
-  - Fra 100 kW: 71340 kr/år
-Energiledd grunnpris: 11.6 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 1056 kr/år
+  - Fra 2 kW: 2508 kr/år
+  - Fra 5 kW: 4968 kr/år
+  - Fra 10 kW: 7428 kr/år
+  - Fra 15 kW: 9888 kr/år
+  - Fra 20 kW: 12348 kr/år
+  - Fra 25 kW: 24612 kr/år
+  - Fra 50 kW: 36876 kr/år
+  - Fra 75 kW: 49152 kr/år
+  - Fra 100 kW: 74196 kr/år
+Energiledd grunnpris: 12.064 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 23.1 øre/kWh | timer 6-21
+  - Høylast: 24.024 øre/kWh | timer 6-21
 
 
 ---
@@ -339,40 +291,40 @@ Energiledd unntak:
 ## Asker Nett
 GLN: 7080003858825 | Sist oppdatert: 2026-12-19
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-10-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2160 kr/år
-  - Fra 2 kW: 3072 kr/år
-  - Fra 5 kW: 4800 kr/år
-  - Fra 10 kW: 8160 kr/år
-  - Fra 15 kW: 10464 kr/år
-  - Fra 20 kW: 12960 kr/år
-  - Fra 25 kW: 20448 kr/år
-  - Fra 50 kW: 30240 kr/år
-  - Fra 75 kW: 40320 kr/år
-  - Fra 100 kW: 70080 kr/år
-Energiledd grunnpris: 19.87 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2400 kr/år
+  - Fra 2 kW: 3552 kr/år
+  - Fra 5 kW: 5472 kr/år
+  - Fra 10 kW: 9120 kr/år
+  - Fra 15 kW: 12000 kr/år
+  - Fra 20 kW: 14880 kr/år
+  - Fra 25 kW: 23520 kr/år
+  - Fra 50 kW: 33600 kr/år
+  - Fra 75 kW: 46368 kr/år
+  - Fra 100 kW: 80640 kr/år
+Energiledd grunnpris: 21.28 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 29.87 øre/kWh | timer 6-21
+  - Høylast: 32.48 øre/kWh | timer 6-21
 
 Kundegrupper: liten_næring
-Gyldig fra: 2026-10-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2160 kr/år
-  - Fra 2 kW: 3072 kr/år
-  - Fra 5 kW: 4800 kr/år
-  - Fra 10 kW: 8160 kr/år
-  - Fra 15 kW: 10464 kr/år
-  - Fra 20 kW: 12960 kr/år
-  - Fra 25 kW: 20448 kr/år
-  - Fra 50 kW: 30240 kr/år
-  - Fra 75 kW: 40320 kr/år
-  - Fra 100 kW: 70080 kr/år
-Energiledd grunnpris: 17.87 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2400 kr/år
+  - Fra 2 kW: 3552 kr/år
+  - Fra 5 kW: 5520 kr/år
+  - Fra 10 kW: 9120 kr/år
+  - Fra 15 kW: 12000 kr/år
+  - Fra 20 kW: 14880 kr/år
+  - Fra 25 kW: 23520 kr/år
+  - Fra 50 kW: 33600 kr/år
+  - Fra 75 kW: 46368 kr/år
+  - Fra 100 kW: 80640 kr/år
+Energiledd grunnpris: 18.08 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 27.87 øre/kWh | timer 6-21
+  - Høylast: 28.08 øre/kWh | timer 6-21
 
 
 ---
@@ -380,16 +332,16 @@ Energiledd unntak:
 ## Barents Nett AS
 GLN: 7080005051934 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-10-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 5892 kr/år
-  - Fra 2 kW: 6492 kr/år
-  - Fra 5 kW: 7068 kr/år
-  - Fra 10 kW: 7668 kr/år
-  - Fra 15 kW: 8844 kr/år
-  - Fra 20 kW: 10608 kr/år
-Energiledd grunnpris: 10.75 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 6504 kr/år
+  - Fra 2 kW: 7176 kr/år
+  - Fra 5 kW: 7812 kr/år
+  - Fra 10 kW: 8472 kr/år
+  - Fra 15 kW: 9768 kr/år
+  - Fra 20 kW: 11724 kr/år
+Energiledd grunnpris: 11.88 øre/kWh (eks. avgifter)
 
 
 ---
@@ -420,22 +372,22 @@ Energiledd unntak:
 ## BKK AS
 GLN: 7080005051378 | Sist oppdatert: 2026-12-01
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1488 kr/år
-  - Fra 2 kW: 2400 kr/år
-  - Fra 5 kW: 3984 kr/år
-  - Fra 10 kW: 5760 kr/år
-  - Fra 15 kW: 7392 kr/år
-  - Fra 20 kW: 9024 kr/år
-  - Fra 25 kW: 17280 kr/år
-  - Fra 50 kW: 25440 kr/år
-  - Fra 75 kW: 33600 kr/år
-  - Fra 100 kW: 66240 kr/år
-Energiledd grunnpris: 10.5 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 1920 kr/år
+  - Fra 2 kW: 3120 kr/år
+  - Fra 5 kW: 5280 kr/år
+  - Fra 10 kW: 9600 kr/år
+  - Fra 15 kW: 12960 kr/år
+  - Fra 20 kW: 16320 kr/år
+  - Fra 25 kW: 19680 kr/år
+  - Fra 50 kW: 38160 kr/år
+  - Fra 75 kW: 57120 kr/år
+  - Fra 100 kW: 86400 kr/år
+Energiledd grunnpris: 15.68 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast virkedag: 28.77 øre/kWh | timer 6-21 | dager: virkedag
+  - Høylast virkedag: 39.68 øre/kWh | timer 8-19 | dager: virkedag
 
 
 ---
@@ -443,22 +395,22 @@ Energiledd unntak:
 ## Bømlo Kraftnett AS
 GLN: 7080010002327 | Sist oppdatert: 2026-12-20
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2016 kr/år
-  - Fra 2 kW: 2880 kr/år
-  - Fra 5 kW: 3840 kr/år
-  - Fra 10 kW: 5040 kr/år
-  - Fra 15 kW: 6720 kr/år
-  - Fra 20 kW: 8400 kr/år
+  - Fra 0 kW: 2208 kr/år
+  - Fra 2 kW: 3456 kr/år
+  - Fra 5 kW: 4944 kr/år
+  - Fra 10 kW: 7200 kr/år
+  - Fra 15 kW: 9408 kr/år
+  - Fra 20 kW: 12000 kr/år
   - Fra 25 kW: 19200 kr/år
-  - Fra 50 kW: 28800 kr/år
-  - Fra 75 kW: 38400 kr/år
-  - Fra 100 kW: 48000 kr/år
-Energiledd grunnpris: 29 øre/kWh (eks. avgifter)
+  - Fra 50 kW: 31200 kr/år
+  - Fra 75 kW: 42000 kr/år
+  - Fra 100 kW: 60000 kr/år
+Energiledd grunnpris: 25.9 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 35.5 øre/kWh | timer 6-21
+  - Høylast: 30.6 øre/kWh | timer 6-21
 
 
 ---
@@ -466,23 +418,23 @@ Energiledd unntak:
 ## Breheim Nett
 GLN: 7080010010919 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2160 kr/år
   - Fra 5 kW: 4320 kr/år
   - Fra 10 kW: 6480 kr/år
   - Fra 15 kW: 8640 kr/år
-  - Fra 20 kW: 10924.8 kr/år
-  - Fra 25 kW: 21724.8 kr/år
+  - Fra 20 kW: 10920 kr/år
+  - Fra 25 kW: 21720 kr/år
   - Fra 50 kW: 32640 kr/år
-  - Fra 75 kW: 43564.8 kr/år
+  - Fra 75 kW: 43560 kr/år
   - Fra 100 kW: 65280 kr/år
   - Fra 150 kW: 87120 kr/år
-  - Fra 200 kW: 130684.8 kr/år
-Energiledd grunnpris: 6.502 øre/kWh (eks. avgifter)
+  - Fra 200 kW: 130680 kr/år
+Energiledd grunnpris: 6.5 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 14.502 øre/kWh | timer 6-21
+  - Høylast: 14.5 øre/kWh | timer 6-21
 
 
 ---
@@ -540,23 +492,23 @@ Energiledd unntak:
 ## Elmea AS Nett
 GLN: 7080005046442 | Sist oppdatert: 2026-12-23
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2025-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3924 kr/år
-  - Fra 2 kW: 5868 kr/år
-  - Fra 5 kW: 8964 kr/år
-  - Fra 10 kW: 12840 kr/år
-  - Fra 15 kW: 16704 kr/år
-  - Fra 20 kW: 20580 kr/år
-  - Fra 25 kW: 32196 kr/år
-  - Fra 50 kW: 51564 kr/år
-  - Fra 75 kW: 70932 kr/år
-  - Fra 100 kW: 138696 kr/år
-  - Fra 200 kW: 293616 kr/år
-Energiledd grunnpris: 25.6 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 4236 kr/år
+  - Fra 2 kW: 6324 kr/år
+  - Fra 5 kW: 9660 kr/år
+  - Fra 10 kW: 13848 kr/år
+  - Fra 15 kW: 18012 kr/år
+  - Fra 20 kW: 22188 kr/år
+  - Fra 25 kW: 34716 kr/år
+  - Fra 50 kW: 55596 kr/år
+  - Fra 75 kW: 76476 kr/år
+  - Fra 100 kW: 149532 kr/år
+  - Fra 200 kW: 316560 kr/år
+Energiledd grunnpris: 27.6 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 37.9 øre/kWh | timer 6-21
+  - Dag: 40.9 øre/kWh | timer 6-21
 
 
 ---
@@ -587,22 +539,22 @@ Energiledd unntak:
 ## Elvia AS
 GLN: 7080005046220 | Sist oppdatert: 2026-12-13
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1440 kr/år
-  - Fra 2 kW: 2400 kr/år
-  - Fra 5 kW: 4032 kr/år
-  - Fra 10 kW: 5616 kr/år
-  - Fra 15 kW: 7248 kr/år
-  - Fra 20 kW: 8880 kr/år
-  - Fra 25 kW: 16896 kr/år
-  - Fra 50 kW: 24960 kr/år
-  - Fra 75 kW: 33024 kr/år
-  - Fra 100 kW: 65280 kr/år
-Energiledd grunnpris: 16.99 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 1680 kr/år
+  - Fra 2 kW: 2784 kr/år
+  - Fra 5 kW: 4608 kr/år
+  - Fra 10 kW: 6432 kr/år
+  - Fra 15 kW: 8304 kr/år
+  - Fra 20 kW: 10176 kr/år
+  - Fra 25 kW: 19296 kr/år
+  - Fra 50 kW: 28560 kr/år
+  - Fra 75 kW: 37824 kr/år
+  - Fra 100 kW: 74784 kr/år
+Energiledd grunnpris: 19.44 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Virkedag: 28.99 øre/kWh | timer 6-21 | dager: virkedag
+  - Virkedag: 32.88 øre/kWh | timer 6-21 | dager: virkedag
 
 
 ---
@@ -632,37 +584,23 @@ Energiledd unntak:
 
 ## Etna Nett AS
 GLN: 7080005046404 | Sist oppdatert: 2026-12-14
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-10-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3360 kr/år
-  - Fra 2 kW: 5040 kr/år
-  - Fra 5 kW: 5986.8 kr/år
-  - Fra 10 kW: 7380 kr/år
-  - Fra 15 kW: 9747.6 kr/år
-  - Fra 20 kW: 12184.8 kr/år
-Energiledd grunnpris: 20.59 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 4368 kr/år
+  - Fra 2 kW: 5220 kr/år
+  - Fra 5 kW: 6732 kr/år
+  - Fra 10 kW: 9180 kr/år
+  - Fra 15 kW: 12468 kr/år
+  - Fra 20 kW: 15120 kr/år
+  - Fra 25 kW: 23520 kr/år
+  - Fra 50 kW: 36204 kr/år
+  - Fra 75 kW: 45252 kr/år
+  - Fra 100 kW: 54312 kr/år
+Energiledd grunnpris: 24.96 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 27.55 øre/kWh | timer 6-21 | dager: virkedag
-
-Kundegrupper: liten_næring
-Gyldig fra: 2026-10-01 til 2027-01-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
-Fastledd terskler (kr/år):
-  - Fra 0 kW: 3360 kr/år
-  - Fra 2 kW: 5040 kr/år
-  - Fra 5 kW: 5986.8 kr/år
-  - Fra 10 kW: 7380 kr/år
-  - Fra 15 kW: 9747.6 kr/år
-  - Fra 20 kW: 12184.8 kr/år
-  - Fra 25 kW: 18102 kr/år
-  - Fra 50 kW: 27849.6 kr/år
-  - Fra 75 kW: 34812 kr/år
-  - Fra 100 kW: 41774.4 kr/år
-Energiledd grunnpris: 20.59 øre/kWh (eks. avgifter)
-Energiledd unntak:
-  - Dag: 27.55 øre/kWh | timer 6-21 | dager: virkedag
+  - Dag: 28.96 øre/kWh | timer 6-21 | dager: virkedag
 
 
 ---
@@ -670,7 +608,7 @@ Energiledd unntak:
 ## Everket AS
 GLN: 7080005052825 | Sist oppdatert: 2026-12-19
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-11-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2976 kr/år
@@ -685,7 +623,7 @@ Fastledd terskler (kr/år):
   - Fra 100 kW: 32640 kr/år
   - Fra 150 kW: 43200 kr/år
   - Fra 200 kW: 57600 kr/år
-Energiledd grunnpris: 25.2 øre/kWh (eks. avgifter)
+Energiledd grunnpris: 28.8 øre/kWh (eks. avgifter)
 
 
 ---
@@ -715,32 +653,32 @@ Energiledd unntak:
 ## Fjellnett AS
 GLN: 7080010000316 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: FEM_VEKTET_ÅR | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2000 kr/år
-  - Fra 1 kW: 2589 kr/år
-  - Fra 2 kW: 3178 kr/år
-  - Fra 3 kW: 3767 kr/år
-  - Fra 4 kW: 4356 kr/år
-  - Fra 5 kW: 4945 kr/år
-  - Fra 6 kW: 5534 kr/år
-  - Fra 7 kW: 6123 kr/år
-  - Fra 8 kW: 6712 kr/år
-  - Fra 9 kW: 7301 kr/år
-  - Fra 10 kW: 7890 kr/år
-  - Fra 11 kW: 8479 kr/år
-  - Fra 12 kW: 9068 kr/år
-  - Fra 13 kW: 9657 kr/år
-  - Fra 14 kW: 10246 kr/år
-  - Fra 15 kW: 10835 kr/år
-  - Fra 16 kW: 11424 kr/år
-  - Fra 17 kW: 12013 kr/år
-  - Fra 18 kW: 12602 kr/år
-  - Fra 19 kW: 13191 kr/år
-  - Fra 20 kW: 13780 kr/år
-  - Fra 25 kW: 16725 kr/år
-Energiledd grunnpris: 14.8 øre/kWh (eks. avgifter)
+  - Fra 1 kW: 2645 kr/år
+  - Fra 2 kW: 3290 kr/år
+  - Fra 3 kW: 3935 kr/år
+  - Fra 4 kW: 4580 kr/år
+  - Fra 5 kW: 5225 kr/år
+  - Fra 6 kW: 5870 kr/år
+  - Fra 7 kW: 6515 kr/år
+  - Fra 8 kW: 7160 kr/år
+  - Fra 9 kW: 7805 kr/år
+  - Fra 10 kW: 8450 kr/år
+  - Fra 11 kW: 9095 kr/år
+  - Fra 12 kW: 9740 kr/år
+  - Fra 13 kW: 10385 kr/år
+  - Fra 14 kW: 11030 kr/år
+  - Fra 15 kW: 11675 kr/år
+  - Fra 16 kW: 12320 kr/år
+  - Fra 17 kW: 12965 kr/år
+  - Fra 18 kW: 13610 kr/år
+  - Fra 19 kW: 14255 kr/år
+  - Fra 20 kW: 14900 kr/år
+  - Fra 25 kW: 18125 kr/år
+Energiledd grunnpris: 17.18 øre/kWh (eks. avgifter)
 
 
 ---
@@ -748,22 +686,22 @@ Energiledd grunnpris: 14.8 øre/kWh (eks. avgifter)
 ## Føre AS
 GLN: 7080010003836 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2025-01-01 til 2027-01-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: False
+Gyldig fra: 2027-01-01
+Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3156 kr/år
-  - Fra 2 kW: 4104 kr/år
-  - Fra 5 kW: 5052 kr/år
-  - Fra 10 kW: 6000 kr/år
-  - Fra 15 kW: 6948 kr/år
-  - Fra 20 kW: 13260 kr/år
-  - Fra 25 kW: 19572 kr/år
-  - Fra 50 kW: 25884 kr/år
-  - Fra 75 kW: 32196 kr/år
-  - Fra 100 kW: 38508 kr/år
-  - Fra 150 kW: 44820 kr/år
-  - Fra 200 kW: 51132 kr/år
-Energiledd grunnpris: 19.29 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 3576 kr/år
+  - Fra 2 kW: 4644 kr/år
+  - Fra 5 kW: 5712 kr/år
+  - Fra 10 kW: 6780 kr/år
+  - Fra 15 kW: 7860 kr/år
+  - Fra 20 kW: 15000 kr/år
+  - Fra 25 kW: 22140 kr/år
+  - Fra 50 kW: 29280 kr/år
+  - Fra 75 kW: 36432 kr/år
+  - Fra 100 kW: 43572 kr/år
+  - Fra 150 kW: 50724 kr/år
+  - Fra 200 kW: 57864 kr/år
+Energiledd grunnpris: 21.93 øre/kWh (eks. avgifter)
 
 
 ---
@@ -793,22 +731,22 @@ Energiledd unntak:
 ## Glitre Nett AS
 GLN: 7080005056069, 7080011182691 | Sist oppdatert: 2026-12-12
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-10-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1584 kr/år
-  - Fra 2 kW: 2592 kr/år
-  - Fra 5 kW: 4368 kr/år
-  - Fra 10 kW: 7344 kr/år
-  - Fra 15 kW: 9840 kr/år
-  - Fra 20 kW: 12240 kr/år
-  - Fra 25 kW: 19800 kr/år
-  - Fra 50 kW: 29520 kr/år
-  - Fra 75 kW: 39408 kr/år
-  - Fra 100 kW: 69024 kr/år
-Energiledd grunnpris: 15.87 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 1776 kr/år
+  - Fra 2 kW: 3000 kr/år
+  - Fra 5 kW: 5040 kr/år
+  - Fra 10 kW: 8544 kr/år
+  - Fra 15 kW: 11424 kr/år
+  - Fra 20 kW: 14160 kr/år
+  - Fra 25 kW: 22848 kr/år
+  - Fra 50 kW: 34080 kr/år
+  - Fra 75 kW: 45408 kr/år
+  - Fra 100 kW: 79584 kr/år
+Energiledd grunnpris: 18.08 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 27.87 øre/kWh | timer 6-21
+  - Høylast: 30.08 øre/kWh | timer 6-21
 
 
 ---
@@ -837,7 +775,7 @@ Energiledd grunnpris: 12.32 øre/kWh (eks. avgifter)
 ## Haringnett AS
 GLN: 7080010001276 | Sist oppdatert: 2026-12-20
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-08-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2640 kr/år
@@ -850,9 +788,9 @@ Fastledd terskler (kr/år):
   - Fra 50 kW: 36000 kr/år
   - Fra 75 kW: 48000 kr/år
   - Fra 100 kW: 72000 kr/år
-Energiledd grunnpris: 22 øre/kWh (eks. avgifter)
+Energiledd grunnpris: 26 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Ukedag: 30 øre/kWh | timer 6-21 | dager: ukedag
+  - Ukedag: 34 øre/kWh | timer 6-21 | dager: ukedag
 
 
 ---
@@ -875,23 +813,23 @@ Energiledd grunnpris: 29.72 øre/kWh (eks. avgifter)
 
 ## Høland og Setskog Elverk AS
 GLN: 7080004320253 | Sist oppdatert: 2026-12-19
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-08-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2544 kr/år
-  - Fra 2 kW: 2880 kr/år
-  - Fra 5 kW: 4512 kr/år
-  - Fra 10 kW: 5664 kr/år
-  - Fra 15 kW: 7296 kr/år
-  - Fra 20 kW: 8880 kr/år
-  - Fra 25 kW: 17280 kr/år
-  - Fra 50 kW: 25920 kr/år
-  - Fra 75 kW: 33600 kr/år
-  - Fra 100 kW: 67200 kr/år
-Energiledd grunnpris: 23.5 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2524.8 kr/år
+  - Fra 2 kW: 3484.8 kr/år
+  - Fra 5 kW: 5308.8 kr/år
+  - Fra 10 kW: 7027.2 kr/år
+  - Fra 15 kW: 8640 kr/år
+  - Fra 20 kW: 11520 kr/år
+  - Fra 25 kW: 20160 kr/år
+  - Fra 50 kW: 28800 kr/år
+  - Fra 75 kW: 38400 kr/år
+  - Fra 100 kW: 76800 kr/år
+Energiledd grunnpris: 23.82 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Virkedag: 27.5 øre/kWh | timer 6-21 | dager: virkedag
+  - Virkedag: 29.92 øre/kWh | timer 6-21 | dager: virkedag
 
 
 ---
@@ -919,8 +857,8 @@ Energiledd grunnpris: 29.0 øre/kWh (eks. avgifter)
 
 ## Jæren Everk AS
 GLN: 7080010002419 | Sist oppdatert: 2026-12-16
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-09-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 1896 kr/år
@@ -935,31 +873,31 @@ Fastledd terskler (kr/år):
   - Fra 100 kW: 59100 kr/år
   - Fra 150 kW: 82128 kr/år
   - Fra 200 kW: 105156 kr/år
-Energiledd grunnpris: 10 øre/kWh (eks. avgifter)
+Energiledd grunnpris: 15.4 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Ukedag: 16 øre/kWh | timer 6-21 | dager: ukedag
+  - Ukedag: 21.4 øre/kWh | timer 6-21 | dager: ukedag
 
 
 ---
 
 ## KE Nett AS
 GLN: 7080005046060 | Sist oppdatert: 2026-12-14
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-10-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2520 kr/år
-  - Fra 5 kW: 3720 kr/år
-  - Fra 10 kW: 5520 kr/år
-  - Fra 15 kW: 8160 kr/år
-  - Fra 20 kW: 9840 kr/år
-  - Fra 25 kW: 19920 kr/år
-  - Fra 50 kW: 25320 kr/år
-  - Fra 75 kW: 33720 kr/år
-  - Fra 100 kW: 64800 kr/år
-Energiledd grunnpris: 13 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2580 kr/år
+  - Fra 5 kW: 4200 kr/år
+  - Fra 10 kW: 6240 kr/år
+  - Fra 15 kW: 9240 kr/år
+  - Fra 20 kW: 11160 kr/år
+  - Fra 25 kW: 22320 kr/år
+  - Fra 50 kW: 28440 kr/år
+  - Fra 75 kW: 37800 kr/år
+  - Fra 100 kW: 71880 kr/år
+Energiledd grunnpris: 15 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Ukedag: 24 øre/kWh | timer 6-21 | dager: ukedag
+  - Ukedag: 26 øre/kWh | timer 6-21 | dager: ukedag
 
 
 ---
@@ -1062,40 +1000,40 @@ Energiledd unntak:
 ## Linja AS
 GLN: 7080001319830 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2870.4 kr/år
-  - Fra 2 kW: 3580.8 kr/år
-  - Fra 5 kW: 4300.8 kr/år
-  - Fra 10 kW: 7152 kr/år
-  - Fra 15 kW: 8592 kr/år
-  - Fra 20 kW: 10022.4 kr/år
-  - Fra 25 kW: 14313.6 kr/år
-  - Fra 50 kW: 15744 kr/år
-  - Fra 75 kW: 17184 kr/år
-  - Fra 100 kW: 21465.6 kr/år
-Energiledd grunnpris: 14.808 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 3336 kr/år
+  - Fra 2 kW: 4176 kr/år
+  - Fra 5 kW: 5010 kr/år
+  - Fra 10 kW: 8364 kr/år
+  - Fra 15 kW: 10032 kr/år
+  - Fra 20 kW: 11700 kr/år
+  - Fra 25 kW: 16716 kr/år
+  - Fra 50 kW: 18384 kr/år
+  - Fra 75 kW: 20052 kr/år
+  - Fra 100 kW: 25074 kr/år
+Energiledd grunnpris: 17.37 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 22.808 øre/kWh | timer 6-21
+  - Høylast: 25.37 øre/kWh | timer 6-21
 
 Kundegrupper: liten_næring
-Gyldig fra: 2026-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3672 kr/år
-  - Fra 2 kW: 4380 kr/år
-  - Fra 5 kW: 5100 kr/år
-  - Fra 10 kW: 7956 kr/år
-  - Fra 15 kW: 9396 kr/år
-  - Fra 20 kW: 10824 kr/år
-  - Fra 25 kW: 15120 kr/år
-  - Fra 50 kW: 16548 kr/år
-  - Fra 75 kW: 17988 kr/år
-  - Fra 100 kW: 22272 kr/år
-Energiledd grunnpris: 13.81 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 3340 kr/år
+  - Fra 2 kW: 4180 kr/år
+  - Fra 5 kW: 5020 kr/år
+  - Fra 10 kW: 8356 kr/år
+  - Fra 15 kW: 10024 kr/år
+  - Fra 20 kW: 11704 kr/år
+  - Fra 25 kW: 16708 kr/år
+  - Fra 50 kW: 18388 kr/år
+  - Fra 75 kW: 20056 kr/år
+  - Fra 100 kW: 25072 kr/år
+Energiledd grunnpris: 17.37 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 21.81 øre/kWh | timer 6-21
+  - Høylast: 25.37 øre/kWh | timer 6-21
 
 
 ---
@@ -1103,44 +1041,68 @@ Energiledd unntak:
 ## Lnett AS
 GLN: 7080005046053 | Sist oppdatert: 2026-12-13
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1440 kr/år
-  - Fra 2 kW: 2400 kr/år
-  - Fra 5 kW: 3840 kr/år
-  - Fra 10 kW: 6240 kr/år
-  - Fra 15 kW: 8640 kr/år
-  - Fra 20 kW: 11040 kr/år
-  - Fra 25 kW: 20640 kr/år
-  - Fra 50 kW: 30240 kr/år
-  - Fra 75 kW: 39840 kr/år
-  - Fra 100 kW: 67200 kr/år
-Energiledd grunnpris: 13.6 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 1584 kr/år
+  - Fra 2 kW: 2640 kr/år
+  - Fra 5 kW: 4224 kr/år
+  - Fra 10 kW: 6864 kr/år
+  - Fra 15 kW: 9504 kr/år
+  - Fra 20 kW: 12144 kr/år
+  - Fra 25 kW: 22704 kr/år
+  - Fra 50 kW: 33264 kr/år
+  - Fra 75 kW: 43824 kr/år
+  - Fra 100 kW: 75504 kr/år
+  - Fra 150 kW: 107184 kr/år
+  - Fra 200 kW: 148368 kr/år
+  - Fra 300 kW: 189552 kr/år
+  - Fra 400 kW: 230736 kr/år
+  - Fra 500 kW: 302832 kr/år
+Energiledd grunnpris: 15.6 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 25.6 øre/kWh | timer 6-21 | dager: virkedag
+  - Høylast: 27.6 øre/kWh | timer 6-21 | dager: virkedag
 
 
 ---
 
 ## Lucerna AS
 GLN: 7080005050661 | Sist oppdatert: 2026-12-14
-Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
+Kundegrupper: husholdning, fritid
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3108 kr/år
-  - Fra 2 kW: 3732 kr/år
-  - Fra 5 kW: 4512 kr/år
-  - Fra 10 kW: 4980 kr/år
-  - Fra 15 kW: 6228 kr/år
-  - Fra 20 kW: 7008 kr/år
-  - Fra 25 kW: 7788 kr/år
-  - Fra 50 kW: 8556 kr/år
-  - Fra 75 kW: 9336 kr/år
-Energiledd grunnpris: 13.32 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 3240 kr/år
+  - Fra 2 kW: 4200 kr/år
+  - Fra 5 kW: 5880 kr/år
+  - Fra 10 kW: 7680 kr/år
+  - Fra 15 kW: 10200 kr/år
+  - Fra 20 kW: 13080 kr/år
+  - Fra 25 kW: 19200 kr/år
+  - Fra 50 kW: 28800 kr/år
+  - Fra 75 kW: 36000 kr/år
+  - Fra 100 kW: 62400 kr/år
+Energiledd grunnpris: 14.5 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 19.32 øre/kWh | timer 6-21 | dager: virkedag
+  - Høylast: 21 øre/kWh | timer 6-21 | dager: virkedag
+
+Kundegrupper: liten_næring
+Gyldig fra: 2027-01-01
+Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
+Fastledd terskler (kr/år):
+  - Fra 0 kW: 4560 kr/år
+  - Fra 2 kW: 5520 kr/år
+  - Fra 5 kW: 7200 kr/år
+  - Fra 10 kW: 9000 kr/år
+  - Fra 15 kW: 11520 kr/år
+  - Fra 20 kW: 14400 kr/år
+  - Fra 25 kW: 20520 kr/år
+  - Fra 50 kW: 30120 kr/år
+  - Fra 75 kW: 37320 kr/år
+  - Fra 100 kW: 63720 kr/år
+Energiledd grunnpris: 14.5 øre/kWh (eks. avgifter)
+Energiledd unntak:
+  - Høylast: 21 øre/kWh | timer 6-21 | dager: virkedag
 
 
 ---
@@ -1234,38 +1196,38 @@ Energiledd unntak:
 ## Midtnett AS
 GLN: 7080003869012 | Sist oppdatert: 2026-12-19
 Kundegrupper: husholdning, liten_næring
-Gyldig fra: 2026-10-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2640 kr/år
-  - Fra 5 kW: 3960 kr/år
-  - Fra 10 kW: 6000 kr/år
-  - Fra 15 kW: 9000 kr/år
-  - Fra 20 kW: 12000 kr/år
-  - Fra 25 kW: 16764 kr/år
-  - Fra 50 kW: 25152 kr/år
-  - Fra 75 kW: 31200 kr/år
-  - Fra 100 kW: 36000 kr/år
-Energiledd grunnpris: 26 øre/kWh (eks. avgifter)
-Energiledd unntak:
-  - Høylast: 31 øre/kWh | timer 6-21 | dager: alle
-
-Kundegrupper: fritid
-Gyldig fra: 2026-10-01 til 2027-01-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
-Fastledd terskler (kr/år):
-  - Fra 0 kW: 3168 kr/år
-  - Fra 5 kW: 4752 kr/år
+  - Fra 0 kW: 3000 kr/år
+  - Fra 5 kW: 4800 kr/år
   - Fra 10 kW: 7200 kr/år
   - Fra 15 kW: 10800 kr/år
   - Fra 20 kW: 14400 kr/år
-  - Fra 25 kW: 20112 kr/år
-  - Fra 50 kW: 30180 kr/år
-  - Fra 75 kW: 37440 kr/år
-  - Fra 100 kW: 43200 kr/år
-Energiledd grunnpris: 26 øre/kWh (eks. avgifter)
+  - Fra 25 kW: 21600 kr/år
+  - Fra 50 kW: 33600 kr/år
+  - Fra 75 kW: 42000 kr/år
+  - Fra 100 kW: 60000 kr/år
+Energiledd grunnpris: 31 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 31 øre/kWh | timer 6-21 | dager: alle
+  - Høylast: 36 øre/kWh | timer 6-21 | dager: alle
+
+Kundegrupper: fritid
+Gyldig fra: 2027-01-01
+Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
+Fastledd terskler (kr/år):
+  - Fra 0 kW: 3600 kr/år
+  - Fra 5 kW: 5760 kr/år
+  - Fra 10 kW: 8640 kr/år
+  - Fra 15 kW: 12960 kr/år
+  - Fra 20 kW: 17280 kr/år
+  - Fra 25 kW: 25920 kr/år
+  - Fra 50 kW: 40320 kr/år
+  - Fra 75 kW: 50400 kr/år
+  - Fra 100 kW: 72000 kr/år
+Energiledd grunnpris: 31 øre/kWh (eks. avgifter)
+Energiledd unntak:
+  - Høylast: 36 øre/kWh | timer 6-21 | dager: alle
 
 
 ---
@@ -1294,13 +1256,13 @@ Energiledd grunnpris: 39 øre/kWh (eks. avgifter)
 ## Netera AS
 GLN: 7080010003218 | Sist oppdatert: 2026-12-26
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: OV_TREFASE | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1600 kr/år
-  - Fra 10 kW: 3200 kr/år
-  - Fra 63 kW: 6400 kr/år
-Energiledd grunnpris: 20 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2200 kr/år
+  - Fra 10 kW: 4400 kr/år
+  - Fra 63 kW: 8800 kr/år
+Energiledd grunnpris: 24.1 øre/kWh (eks. avgifter)
 
 
 ---
@@ -1308,29 +1270,29 @@ Energiledd grunnpris: 20 øre/kWh (eks. avgifter)
 ## Nettselskapet AS
 GLN: 7080004064553 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1560 kr/år
-  - Fra 2 kW: 2880 kr/år
-  - Fra 5 kW: 4920 kr/år
-  - Fra 10 kW: 7320 kr/år
-  - Fra 15 kW: 9480 kr/år
-  - Fra 20 kW: 11880 kr/år
-  - Fra 25 kW: 20400 kr/år
-  - Fra 50 kW: 31920 kr/år
-  - Fra 75 kW: 43560 kr/år
-  - Fra 100 kW: 62880 kr/år
-  - Fra 150 kW: 86160 kr/år
-  - Fra 200 kW: 124800 kr/år
-  - Fra 300 kW: 171240 kr/år
-  - Fra 400 kW: 217680 kr/år
-  - Fra 500 kW: 264120 kr/år
-Energiledd grunnpris: 1.6 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2040 kr/år
+  - Fra 2 kW: 3600 kr/år
+  - Fra 5 kW: 6120 kr/år
+  - Fra 10 kW: 9000 kr/år
+  - Fra 15 kW: 11760 kr/år
+  - Fra 20 kW: 14880 kr/år
+  - Fra 25 kW: 25320 kr/år
+  - Fra 50 kW: 39840 kr/år
+  - Fra 75 kW: 54240 kr/år
+  - Fra 100 kW: 78360 kr/år
+  - Fra 150 kW: 107280 kr/år
+  - Fra 200 kW: 155400 kr/år
+  - Fra 300 kW: 213120 kr/år
+  - Fra 400 kW: 270960 kr/år
+  - Fra 500 kW: 328680 kr/år
+Energiledd grunnpris: 2 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast sommer: 11.6 øre/kWh | timer 6-21 | måneder: mai, juni, juli, august, september, oktober
-  - Høylast vinter: 12.7 øre/kWh | timer 6-21 | måneder: januar, februar, mars, april, november, desember
-  - Lavlast vinter: 2.7 øre/kWh | timer 22-5 | måneder: januar, februar, mars, april, november, desember
+  - Høylast sommer: 12 øre/kWh | timer 6-21 | måneder: mai, juni, juli, august, september, oktober
+  - Høylast vinter: 14.5 øre/kWh | timer 6-21 | måneder: januar, februar, mars, april, november, desember
+  - Lavlast vinter: 4.5 øre/kWh | timer 22-5 | måneder: januar, februar, mars, april, november, desember
 
 
 ---
@@ -1369,29 +1331,29 @@ Energiledd grunnpris: 16.4 øre/kWh (eks. avgifter)
 ## Noranett Hadsel AS
 GLN: 7080003857989 | Sist oppdatert: 2026-12-14
 Kundegrupper: liten_næring, husholdning, fritid
-Gyldig fra: 2026-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3240 kr/år
-  - Fra 2 kW: 4200 kr/år
-  - Fra 4 kW: 5040 kr/år
-  - Fra 6 kW: 5880 kr/år
-  - Fra 8 kW: 6720 kr/år
-  - Fra 10 kW: 7800 kr/år
-  - Fra 15 kW: 9840 kr/år
-  - Fra 20 kW: 11760 kr/år
-  - Fra 25 kW: 14040 kr/år
-  - Fra 30 kW: 15960 kr/år
-  - Fra 35 kW: 17880 kr/år
-  - Fra 40 kW: 19800 kr/år
-  - Fra 45 kW: 21840 kr/år
-  - Fra 50 kW: 27360 kr/år
-  - Fra 75 kW: 37080 kr/år
-  - Fra 100 kW: 47280 kr/år
-  - Fra 125 kW: 57720 kr/år
-  - Fra 150 kW: 68280 kr/år
-  - Fra 175 kW: 78720 kr/år
-  - Fra 200 kW: 89160 kr/år
+  - Fra 0 kW: 3480 kr/år
+  - Fra 2 kW: 4440 kr/år
+  - Fra 4 kW: 5400 kr/år
+  - Fra 6 kW: 6360 kr/år
+  - Fra 8 kW: 7200 kr/år
+  - Fra 10 kW: 8400 kr/år
+  - Fra 15 kW: 10560 kr/år
+  - Fra 20 kW: 12600 kr/år
+  - Fra 25 kW: 15000 kr/år
+  - Fra 30 kW: 17160 kr/år
+  - Fra 35 kW: 19200 kr/år
+  - Fra 40 kW: 21240 kr/år
+  - Fra 45 kW: 23400 kr/år
+  - Fra 50 kW: 29400 kr/år
+  - Fra 75 kW: 39840 kr/år
+  - Fra 100 kW: 50760 kr/år
+  - Fra 125 kW: 62040 kr/år
+  - Fra 150 kW: 73200 kr/år
+  - Fra 175 kW: 84480 kr/år
+  - Fra 200 kW: 95760 kr/år
 Energiledd grunnpris: 9 øre/kWh (eks. avgifter)
 Energiledd unntak:
   - Dag: 14 øre/kWh | timer 6-21
@@ -1456,22 +1418,22 @@ Energiledd unntak:
 ## Norefjell Nett AS
 GLN: 7080010003911 | Sist oppdatert: 2026-12-26
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-08-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2556 kr/år
   - Fra 2 kW: 3324 kr/år
-  - Fra 5 kW: 4596 kr/år
-  - Fra 10 kW: 6900 kr/år
-  - Fra 15 kW: 8940 kr/år
-  - Fra 20 kW: 10980 kr/år
-  - Fra 25 kW: 17880 kr/år
-  - Fra 50 kW: 26820 kr/år
-  - Fra 75 kW: 35760 kr/år
-  - Fra 100 kW: 51084 kr/år
-Energiledd grunnpris: 18.58 øre/kWh (eks. avgifter)
+  - Fra 5 kW: 5280 kr/år
+  - Fra 10 kW: 8280 kr/år
+  - Fra 15 kW: 11616 kr/år
+  - Fra 20 kW: 14280 kr/år
+  - Fra 25 kW: 23244 kr/år
+  - Fra 50 kW: 34860 kr/år
+  - Fra 75 kW: 46488 kr/år
+  - Fra 100 kW: 66408 kr/år
+Energiledd grunnpris: 26 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 23.53 øre/kWh | timer 6-21 | dager: alle
+  - Dag: 33 øre/kWh | timer 6-21 | dager: alle
 
 
 ---
@@ -1546,25 +1508,25 @@ Energiledd unntak:
 
 ## S-NETT AS
 GLN: 7080010002464 | Sist oppdatert: 2026-12-16
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-01-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2520 kr/år
-  - Fra 2 kW: 3492 kr/år
-  - Fra 5 kW: 5052 kr/år
-  - Fra 10 kW: 6984 kr/år
-  - Fra 15 kW: 8928 kr/år
-  - Fra 20 kW: 10872 kr/år
-  - Fra 25 kW: 16704 kr/år
-  - Fra 50 kW: 26412 kr/år
-  - Fra 75 kW: 36120 kr/år
-  - Fra 100 kW: 50700 kr/år
-  - Fra 150 kW: 70116 kr/år
-  - Fra 200 kW: 99264 kr/år
-Energiledd grunnpris: 21.41 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2868 kr/år
+  - Fra 2 kW: 3984 kr/år
+  - Fra 5 kW: 5748 kr/år
+  - Fra 10 kW: 7956 kr/år
+  - Fra 15 kW: 10176 kr/år
+  - Fra 20 kW: 12396 kr/år
+  - Fra 25 kW: 19044 kr/år
+  - Fra 50 kW: 30108 kr/år
+  - Fra 75 kW: 41172 kr/år
+  - Fra 100 kW: 57804 kr/år
+  - Fra 150 kW: 79932 kr/år
+  - Fra 200 kW: 113160 kr/år
+Energiledd grunnpris: 25.1 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 26.4 øre/kWh | timer 6-21 | dager: alle
+  - Dag: 30.1 øre/kWh | timer 6-21 | dager: alle
 
 
 ---
@@ -1572,18 +1534,18 @@ Energiledd unntak:
 ## Sør Aurdal Energi AS Nett
 GLN: 7080005046459 | Sist oppdatert: 2026-12-20
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-09-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: MND_MAX | Terskel inkludert: False
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 5400 kr/år
-  - Fra 5 kW: 6240 kr/år
-  - Fra 8 kW: 7440 kr/år
-  - Fra 15 kW: 8640 kr/år
-  - Fra 30 kW: 9720 kr/år
-  - Fra 50 kW: 13200 kr/år
-Energiledd grunnpris: 25.52 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 8400 kr/år
+  - Fra 5 kW: 9240 kr/år
+  - Fra 8 kW: 10440 kr/år
+  - Fra 15 kW: 11640 kr/år
+  - Fra 30 kW: 12720 kr/år
+  - Fra 50 kW: 16200 kr/år
+Energiledd grunnpris: 29.52 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Vinter: 29.52 øre/kWh | måneder: januar, februar, mars, oktober, november, desember
+  - Vinter: 33.52 øre/kWh | måneder: januar, februar, mars, oktober, november, desember
 
 
 ---
@@ -1636,17 +1598,17 @@ Energiledd unntak:
 
 ## Straumen Nett AS
 GLN: 7080010003720 | Sist oppdatert: 2026-12-21
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-01-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2784 kr/år
-  - Fra 5 kW: 3206.4 kr/år
-  - Fra 10 kW: 4752 kr/år
-  - Fra 15 kW: 5587.2 kr/år
-  - Fra 20 kW: 8380.8 kr/år
-  - Fra 25 kW: 11164.8 kr/år
-Energiledd grunnpris: 18.304 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 3588 kr/år
+  - Fra 5 kW: 4128 kr/år
+  - Fra 10 kW: 6096 kr/år
+  - Fra 15 kW: 7170 kr/år
+  - Fra 20 kW: 9864 kr/år
+  - Fra 25 kW: 12732 kr/år
+Energiledd grunnpris: 25.81 øre/kWh (eks. avgifter)
 
 
 ---
@@ -1654,19 +1616,19 @@ Energiledd grunnpris: 18.304 øre/kWh (eks. avgifter)
 ## Straumnett AS
 GLN: 7080004053632 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 4200 kr/år
-  - Fra 2 kW: 5052 kr/år
-  - Fra 5 kW: 5472 kr/år
-  - Fra 10 kW: 5892 kr/år
-  - Fra 15 kW: 6312 kr/år
-  - Fra 20 kW: 7356 kr/år
-  - Fra 25 kW: 7992 kr/år
-  - Fra 50 kW: 8832 kr/år
-  - Fra 75 kW: 9672 kr/år
-  - Fra 100 kW: 10512 kr/år
+  - Fra 0 kW: 4296 kr/år
+  - Fra 2 kW: 5160 kr/år
+  - Fra 5 kW: 5592 kr/år
+  - Fra 10 kW: 6024 kr/år
+  - Fra 15 kW: 6444 kr/år
+  - Fra 20 kW: 7524 kr/år
+  - Fra 25 kW: 8172 kr/år
+  - Fra 50 kW: 9024 kr/år
+  - Fra 75 kW: 9888 kr/år
+  - Fra 100 kW: 10752 kr/år
 Energiledd grunnpris: 15.96 øre/kWh (eks. avgifter)
 Energiledd unntak:
   - Høylast: 20.96 øre/kWh | timer 6-21 | dager: alle
@@ -1705,22 +1667,22 @@ Energiledd grunnpris: 22.05 øre/kWh (eks. avgifter)
 ## Tendranett AS
 GLN: 7080003897855 | Sist oppdatert: 2026-12-15
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-01-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2208 kr/år
-  - Fra 2 kW: 2870.4 kr/år
-  - Fra 5 kW: 3532.8 kr/år
-  - Fra 10 kW: 4857.6 kr/år
-  - Fra 15 kW: 6182.4 kr/år
-  - Fra 20 kW: 7507.2 kr/år
-  - Fra 25 kW: 9273.6 kr/år
-  - Fra 50 kW: 11049.6 kr/år
-  - Fra 75 kW: 12816 kr/år
-  - Fra 100 kW: 13257.6 kr/år
-Energiledd grunnpris: 20.35 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2540.8 kr/år
+  - Fra 2 kW: 3302.4 kr/år
+  - Fra 5 kW: 4064.8 kr/år
+  - Fra 10 kW: 5588.8 kr/år
+  - Fra 15 kW: 7112.8 kr/år
+  - Fra 20 kW: 8637.6 kr/år
+  - Fra 25 kW: 10669.6 kr/år
+  - Fra 50 kW: 12702.4 kr/år
+  - Fra 75 kW: 14734.4 kr/år
+  - Fra 100 kW: 15242.4 kr/år
+Energiledd grunnpris: 23.5 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 25.87 øre/kWh | timer 6-21
+  - Dag: 29.8 øre/kWh | timer 6-21
 
 
 ---
@@ -1728,27 +1690,27 @@ Energiledd unntak:
 ## Tensio TN AS
 GLN: 7080005052627 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1353.6 kr/år
-  - Fra 2 kW: 2726.4 kr/år
-  - Fra 5 kW: 4915.2 kr/år
-  - Fra 10 kW: 7449.6 kr/år
-  - Fra 15 kW: 9993.6 kr/år
-  - Fra 20 kW: 12528.0 kr/år
-  - Fra 25 kW: 21830.4 kr/år
-  - Fra 50 kW: 34540.8 kr/år
-  - Fra 75 kW: 47241.6 kr/år
-  - Fra 100 kW: 68380.8 kr/år
-  - Fra 150 kW: 93792.0 kr/år
-  - Fra 200 kW: 136080.0 kr/år
-  - Fra 300 kW: 186883.2 kr/år
-  - Fra 400 kW: 237686.4 kr/år
-  - Fra 500 kW: 288441.6 kr/år
-Energiledd grunnpris: 13.702 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 1622.4 kr/år
+  - Fra 2 kW: 3273.6 kr/år
+  - Fra 5 kW: 5894.4 kr/år
+  - Fra 10 kW: 8937.6 kr/år
+  - Fra 15 kW: 11990.4 kr/år
+  - Fra 20 kW: 15033.6 kr/år
+  - Fra 25 kW: 26198.4 kr/år
+  - Fra 50 kW: 41452.8 kr/år
+  - Fra 75 kW: 56688.0 kr/år
+  - Fra 100 kW: 82060.8 kr/år
+  - Fra 150 kW: 112550.4 kr/år
+  - Fra 200 kW: 163296.0 kr/år
+  - Fra 300 kW: 224256.0 kr/år
+  - Fra 400 kW: 285225.6 kr/år
+  - Fra 500 kW: 346128.0 kr/år
+Energiledd grunnpris: 15.9 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 27.198 øre/kWh | timer 6-21 | dager: alle
+  - Dag: 31.6 øre/kWh | timer 6-21 | dager: alle
 
 
 ---
@@ -1756,27 +1718,27 @@ Energiledd unntak:
 ## Tensio TS AS
 GLN: 7080005051880 | Sist oppdatert: 2026-12-14
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-07-01 til 2027-01-01
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 1257.6 kr/år
-  - Fra 2 kW: 2236.8 kr/år
-  - Fra 5 kW: 3811.2 kr/år
-  - Fra 10 kW: 5616.0 kr/år
-  - Fra 15 kW: 7440.0 kr/år
-  - Fra 20 kW: 9254.4 kr/år
-  - Fra 25 kW: 15888.0 kr/år
-  - Fra 50 kW: 24950.4 kr/år
-  - Fra 75 kW: 34022.4 kr/år
-  - Fra 100 kW: 49123.2 kr/år
-  - Fra 150 kW: 67228.8 kr/år
-  - Fra 200 kW: 97411.2 kr/år
-  - Fra 300 kW: 133680.0 kr/år
-  - Fra 400 kW: 169891.2 kr/år
-  - Fra 500 kW: 206140.8 kr/år
-Energiledd grunnpris: 10.902 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 1555.2 kr/år
+  - Fra 2 kW: 2774.4 kr/år
+  - Fra 5 kW: 4723.2 kr/år
+  - Fra 10 kW: 6960.0 kr/år
+  - Fra 15 kW: 9225.6 kr/år
+  - Fra 20 kW: 11472.0 kr/år
+  - Fra 25 kW: 19699.2 kr/år
+  - Fra 50 kW: 30940.8 kr/år
+  - Fra 75 kW: 42192.0 kr/år
+  - Fra 100 kW: 60912.0 kr/år
+  - Fra 150 kW: 83366.4 kr/år
+  - Fra 200 kW: 120787.2 kr/år
+  - Fra 300 kW: 165763.2 kr/år
+  - Fra 400 kW: 210662.4 kr/år
+  - Fra 500 kW: 255619.2 kr/år
+Energiledd grunnpris: 13.1 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 22.102 øre/kWh | timer 6-21
+  - Dag: 26.5 øre/kWh | timer 6-21
 
 
 ---
@@ -1820,63 +1782,63 @@ Energiledd grunnpris: 28 øre/kWh (eks. avgifter)
 
 ## Uvdal Kraftforsyning
 GLN: 7080005050500 | Sist oppdatert: 2026-12-20
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-01-01 til 2027-01-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
+Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: False
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3331.2 kr/år
-  - Fra 5 kW: 5001.6 kr/år
-  - Fra 10 kW: 7334.4 kr/år
-  - Fra 15 kW: 13996.8 kr/år
-  - Fra 20 kW: 20668.8 kr/år
-  - Fra 25 kW: 30662.4 kr/år
-  - Fra 50 kW: 47328 kr/år
-  - Fra 75 kW: 67334.4 kr/år
-  - Fra 100 kW: 93993.6 kr/år
-Energiledd grunnpris: 15.12 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 3436.8 kr/år
+  - Fra 5 kW: 5155.2 kr/år
+  - Fra 10 kW: 7564.8 kr/år
+  - Fra 15 kW: 14438.4 kr/år
+  - Fra 20 kW: 21312 kr/år
+  - Fra 25 kW: 31622.4 kr/år
+  - Fra 50 kW: 48806.4 kr/år
+  - Fra 75 kW: 69427.2 kr/år
+  - Fra 100 kW: 96931.2 kr/år
+Energiledd grunnpris: 16.69 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 23.12 øre/kWh | timer 6-21
+  - Dag: 24.69 øre/kWh | timer 6-21
 
 
 ---
 
 ## Vang Energiverk AS
 GLN: 7080010002297 | Sist oppdatert: 2026-12-16
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-01-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 5400 kr/år
-  - Fra 2 kW: 6600 kr/år
-  - Fra 5 kW: 7860 kr/år
-  - Fra 8 kW: 9120 kr/år
-  - Fra 12 kW: 10620 kr/år
-  - Fra 18 kW: 12180 kr/år
-  - Fra 25 kW: 13980 kr/år
-Energiledd grunnpris: 13 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 6000 kr/år
+  - Fra 2 kW: 7320 kr/år
+  - Fra 5 kW: 8712 kr/år
+  - Fra 8 kW: 10092 kr/år
+  - Fra 12 kW: 11748 kr/år
+  - Fra 18 kW: 13464 kr/år
+  - Fra 25 kW: 15444 kr/år
+Energiledd grunnpris: 16 øre/kWh (eks. avgifter)
 
 
 ---
 
 ## Vestall AS
 GLN: 7080005051897 | Sist oppdatert: 2026-12-19
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2026-01-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3672 kr/år
-  - Fra 2 kW: 5484 kr/år
-  - Fra 5 kW: 9156 kr/år
-  - Fra 10 kW: 12936 kr/år
-  - Fra 15 kW: 16728 kr/år
-  - Fra 20 kW: 20352 kr/år
-  - Fra 25 kW: 31560 kr/år
-  - Fra 50 kW: 35640 kr/år
-  - Fra 75 kW: 48744 kr/år
-  - Fra 100 kW: 70548 kr/år
-Energiledd grunnpris: 3 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 4260 kr/år
+  - Fra 2 kW: 6360 kr/år
+  - Fra 5 kW: 10632 kr/år
+  - Fra 10 kW: 15012 kr/år
+  - Fra 15 kW: 19416 kr/år
+  - Fra 20 kW: 23616 kr/år
+  - Fra 25 kW: 36624 kr/år
+  - Fra 50 kW: 41364 kr/år
+  - Fra 75 kW: 56580 kr/år
+  - Fra 100 kW: 81840 kr/år
+Energiledd grunnpris: 3.5 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 6 øre/kWh | timer 6-21
+  - Dag: 7 øre/kWh | timer 6-21
 
 
 ---
@@ -1906,29 +1868,29 @@ Energiledd grunnpris: 17.1 øre/kWh (eks. avgifter)
 ## Vevig AS
 GLN: 7080003807946 | Sist oppdatert: 2026-12-16
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2025-07-01 til 2027-01-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
+Gyldig fra: 2027-01-01
+Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: False
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 2412 kr/år
-  - Fra 2 kW: 3132 kr/år
-  - Fra 5 kW: 4356 kr/år
-  - Fra 10 kW: 5580 kr/år
-  - Fra 15 kW: 6816 kr/år
-  - Fra 20 kW: 8016 kr/år
-  - Fra 25 kW: 9240 kr/år
-  - Fra 30 kW: 11688 kr/år
-  - Fra 40 kW: 14940 kr/år
-  - Fra 50 kW: 20196 kr/år
-  - Fra 75 kW: 26292 kr/år
-  - Fra 100 kW: 32364 kr/år
-  - Fra 125 kW: 38472 kr/år
-  - Fra 150 kW: 50640 kr/år
-  - Fra 200 kW: 70092 kr/år
-  - Fra 300 kW: 97980 kr/år
-  - Fra 400 kW: 196680 kr/år
-Energiledd grunnpris: 15.81 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 2796 kr/år
+  - Fra 2 kW: 3636 kr/år
+  - Fra 5 kW: 5052 kr/år
+  - Fra 10 kW: 6468 kr/år
+  - Fra 15 kW: 7908 kr/år
+  - Fra 20 kW: 9300 kr/år
+  - Fra 25 kW: 10716 kr/år
+  - Fra 30 kW: 13560 kr/år
+  - Fra 40 kW: 17328 kr/år
+  - Fra 50 kW: 23424 kr/år
+  - Fra 75 kW: 30504 kr/år
+  - Fra 100 kW: 37548 kr/år
+  - Fra 125 kW: 44628 kr/år
+  - Fra 150 kW: 58740 kr/år
+  - Fra 200 kW: 81312 kr/år
+  - Fra 300 kW: 113652 kr/år
+  - Fra 400 kW: 228144 kr/år
+Energiledd grunnpris: 18.3 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Høylast: 25.21 øre/kWh | timer 6-21 | dager: alle
+  - Dag: 29.2 øre/kWh | timer 6-21 | dager: alle
 
 
 ---
@@ -1957,24 +1919,24 @@ Energiledd unntak:
 
 ## Vissi AS
 GLN: 7080004045743 | Sist oppdatert: 2026-12-15
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2025-01-01 til 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2027-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3360 kr/år
-  - Fra 5 kW: 5760 kr/år
-  - Fra 10 kW: 7800 kr/år
-  - Fra 15 kW: 9840 kr/år
-  - Fra 20 kW: 11880 kr/år
-  - Fra 25 kW: 18600 kr/år
-  - Fra 50 kW: 24900 kr/år
-  - Fra 75 kW: 30600 kr/år
-  - Fra 100 kW: 36600 kr/år
-  - Fra 150 kW: 41400 kr/år
-  - Fra 200 kW: 47400 kr/år
-Energiledd grunnpris: 13 øre/kWh (eks. avgifter)
+  - Fra 0 kW: 3600 kr/år
+  - Fra 5 kW: 6000 kr/år
+  - Fra 10 kW: 8400 kr/år
+  - Fra 15 kW: 10800 kr/år
+  - Fra 20 kW: 13200 kr/år
+  - Fra 25 kW: 19200 kr/år
+  - Fra 50 kW: 25200 kr/år
+  - Fra 75 kW: 31200 kr/år
+  - Fra 100 kW: 37200 kr/år
+  - Fra 150 kW: 43200 kr/år
+  - Fra 200 kW: 49200 kr/år
+Energiledd grunnpris: 15 øre/kWh (eks. avgifter)
 Energiledd unntak:
-  - Dag: 29 øre/kWh | timer 6-21
+  - Dag: 31 øre/kWh | timer 6-21
 
 
 ---
