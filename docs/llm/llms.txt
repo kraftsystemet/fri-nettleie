@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2027-01-02T09:00:35 | Gyldige tariffer per: 2027-01-02
+> Generert: 2027-01-02T09:01:32 | Gyldige tariffer per: 2027-01-02
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -1484,7 +1484,7 @@ Energiledd unntak:
 ---
 
 ## Romsdalsnett AS
-GLN: 7080010005427 | Sist oppdatert: 2026-10-08
+GLN: 7080010005427 | Sist oppdatert: 2026-12-29
 Kundegrupper: husholdning, fritid, liten_næring
 Gyldig fra: 2026-11-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
@@ -1637,8 +1637,8 @@ Energiledd unntak:
 ---
 
 ## Sygnir AS
-GLN: 7080010009654 | Sist oppdatert: 2026-10-08
-Kundegrupper: husholdning, fritid
+GLN: 7080010009654 | Sist oppdatert: 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
 Gyldig fra: 2026-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
@@ -1659,6 +1659,23 @@ Fastledd terskler (kr/år):
   - Fra 18 kW: 14580 kr/år
   - Fra 20 kW: 26040 kr/år
   - Fra 40 kW: 37560 kr/år
+  - Fra 60 kW: 49080 kr/år
+  - Fra 80 kW: 60600 kr/år
+  - Fra 100 kW: 106680 kr/år
+  - Fra 200 kW: 152580 kr/år
+  - Fra 300 kW: 198600 kr/år
+  - Fra 400 kW: 244620 kr/år
+  - Fra 500 kW: 290640 kr/år
+  - Fra 600 kW: 336660 kr/år
+  - Fra 700 kW: 382680 kr/år
+  - Fra 800 kW: 428700 kr/år
+  - Fra 900 kW: 474720 kr/år
+  - Fra 1000 kW: 520800 kr/år
+  - Fra 1100 kW: 566760 kr/år
+  - Fra 1200 kW: 612840 kr/år
+  - Fra 1300 kW: 658800 kr/år
+  - Fra 1400 kW: 704880 kr/år
+  - Fra 1500 kW: 750840 kr/år
 Energiledd grunnpris: 22.05 øre/kWh (eks. avgifter)
 
 
