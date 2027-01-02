@@ -10,7 +10,7 @@ En _dugnad_ for å samle nettleie-tariffer i det norske kraftsystemet.
 - [Ta kontakt! 👋🏻](#ta-kontakt-%F0%9F%91%8B%F0%9F%8F%BB)
 - [Dataene](#dataene)
   * [Prissignal](#prissignal)
-  * [Bruk dataene med LLM-er](#bruk-dataene-med-llm-er)
+  * [Språkmodeller og agenter](#språkmodeller-og-agenter)
 - [Mål](#mal)
 - [Anti-mål](#anti-mal)
 - [Innsamling](#innsamling)
@@ -114,9 +114,14 @@ Et annet eksempel finnes på
 [visningssidene for tariffene på kraftsystemet.no](https://kraftsystemet.no/fri-nettleie/tariffer/).
 Der viser vi også en forenklet bereging av avgifter.
 
-### Bruk dataene med LLM-er
+### Språkmodeller og agenter
 
-For å stille spørsmål om nettleietariffer til AI-assistenter som Claude eller ChatGPT, se [LLM-bruk](./docs/llm/) for instruksjoner og en strukturert kontekstfil.
+Vi tilbyr en strukturert kontekstfil ([`llms.txt`](https://kraftsystemet.no/fri-nettleie/llm/llms.txt))
+for språkmodeller og AI-assistenter, samt en Agent Skill for innsamling og
+oppdatering av nettleietariffer.
+
+Se [språkmodeller og agenter](https://kraftsystemet.no/fri-nettleie/llm/)
+for eksempler og veiledning.
 
 ## Mål
 
@@ -160,7 +165,9 @@ lignende dersom det ikke eksplisitt er angitt som public domain.
 Vi har også et verktøy som kan brukes ved innsamling som finnes på på
 [kraftsystemet.no/fri-nettleie/innsamler/](http://kraftsystemet.no/fri-nettleie/innsamler/).
 
-Du kan også bruke en LLM til å konvertere rådata til YAML-format. Se [llm-siden](https://kraftsystemet.no/fri-nettleie/llm/) for prompt og instruksjoner.
+Du kan også bruke en AI-agent med
+[`samle-tariff`](./.agents/skills/samle-tariff/) for å samle inn,
+oppdatere og kvalitetssikre nettleietariffer.
 
 ## Hvordan gjør vi det
 

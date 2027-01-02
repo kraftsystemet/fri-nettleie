@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="nb" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -7,7 +7,7 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
     />
-    <title>LLM-bruk - Fri Nettleie</title>
+    <title>Språkmodeller og agenter - Fri Nettleie</title>
     <style>
       .breadcrumbs a {
         margin-right: 0.5em;
@@ -16,64 +16,92 @@
   </head>
   <body>
     <main class="container">
-      <h1>Bruk av LLM-er med Fri Nettleie</h1>
+      <h1>Språkmodeller og agenter</h1>
       <p class="breadcrumbs">
         <a href="../index.html">Fri Nettleie</a>&rarr;
-        <span>LLM-bruk</span>
+        <span>Språkmodeller og agenter</span>
       </p>
 
       <article>
         <h2>Spør om nettleietariffer</h2>
-        <p>llms.txt inneholder strukturert kontekst om Fri Nettleie som gjør det enklere for AI-assistenter å svare på spørsmål om nettleietariffer.</p>
-
-        <h3>Slik bruker du det — enklest mulig</h3>
-        <p>Lim inn denne lenken direkte i chatten til Claude, ChatGPT, Gemini eller en annen LLM med internettilgang:</p>
-        <p><strong>https://kraftsystemet.no/fri-nettleie/llm/llms.txt</strong></p>
-        <p>Legg til spørsmålet ditt, f.eks.: "Hva er tariffen for Elvia på en fredag kveld?"</p>
-
-        <h3>For avanserte brukere</h3>
-        <p><a href="llms.txt">Last ned llms.txt</a> for å bruke som systemkontekst, vedlegg eller i egne integrasjoner.</p>
+        <p>
+          Filen <a href="llms.txt"><code>llms.txt</code></a> inneholder nettleietariffer,
+          informasjon om avgifter og regler for hvordan du tolker dataene. Du kan
+          bruke filen som kontekst for AI-assistenter, agenter og egne integrasjoner.
+        </p>
+        <p>
+          Filen genereres automatisk når tariffdataene endres og ved hvert
+          månedsskifte. Den viser tariffene som var gyldige da filen ble generert.
+          Øverst i filen ser du når den sist ble oppdatert.
+        </p>
+        <h3>Eksempler på spørsmål</h3>
+        <ul>
+          <li>Hva er energileddet hos Elvia en fredag kveld i januar?</li>
+          <li>Hvilke netteiere har lavere energiledd i helgene?</li>
+          <li>Hvordan beregnes fastleddet hos ulike netteiere?</li>
+        </ul>
       </article>
 
       <article>
-        <h2>Hjelp oss å holde dataene oppdatert</h2>
+        <h2>Bidra med oppdaterte tariffer</h2>
         <p>
-          Har du sett at en netteier har endret sine tariffer? Du kan bruke en LLM
-          til å konvertere rådata fra netteierens nettside til vårt YAML-format og
-          bidra med en pull request.
+          Fri Nettleie har en egen Agent Skill,
+          <a href="https://github.com/kraftsystemet/fri-nettleie/tree/main/.agents/skills/samle-tariff"><code>samle-tariff</code></a>,
+          som hjelper agenter med å samle inn og oppdatere nettleietariffer.
+          Agenten bruker skript til å:
         </p>
+        <ul>
+          <li>kontrollere prisene mot utdrag fra netteierens egne kilder</li>
+          <li>beregne priser uten merverdiavgift og andre avgifter</li>
+          <li>validere formatet og innholdet i YAML-filen</li>
+          <li>sammenligne prisene med forrige tariffperiode</li>
+        </ul>
 
-        <h3>Slik gjør du det</h3>
+        <h3>Kom i gang</h3>
         <ol>
-          <li>Finn netteierens priser (nettside, PDF eller lignende)</li>
           <li>
-            Finn eksisterende YAML-fil for netteieren i
-            <a href="https://github.com/kraftsystemet/fri-nettleie/tree/main/tariffer">tariffer/</a>
-            på GitHub og kopier innholdet
+            Klon <a href="https://github.com/kraftsystemet/fri-nettleie">fri-nettleie</a> lokalt.
           </li>
           <li>
-            Lim inn <a href="innsamling-prompt.txt">innsamlingsprompten</a> i Claude,
-            ChatGPT eller lignende, etterfulgt av rådata fra netteieren og den
-            eksisterende YAML-filen
+            Kjør <code>make venv</code> fra prosjektets rot og sørg for at
+            <a href="https://cuelang.org/">CUE</a> er installert.
           </li>
-          <li>Verifiser forslaget fra LLM-en nøye</li>
+          <li>Åpne prosjektet i en AI-agent som støtter Agent Skills.</li>
           <li>
-            Åpne en
-            <a href="https://github.com/kraftsystemet/fri-nettleie/pulls">pull request</a>
-            med oppdatert fil
+            Be agenten bruke <code>samle-tariff</code>. Oppgi netteier, datoen
+            prisene gjelder fra, lenke til netteierens prisside og eventuelt issue-nummer.
+          </li>
+          <li>
+            Gå gjennom endringene og sjekk kontrolltabellen, datoene og
+            effekttrinnene mot kilden før du oppretter en pull request.
           </li>
         </ol>
-
         <p>
-          Alle bidrag teller — også om du bare åpner et
-          <a href="https://github.com/kraftsystemet/fri-nettleie/issues">issue</a>
-          for å si ifra om at noe har endret seg.
+          Hvis agenten ikke finner <code>samle-tariff</code> automatisk, kan du be
+          den følge <code>.agents/skills/samle-tariff/SKILL.md</code>.
+        </p>
+
+        <h3>Kvalitetssikring</h3>
+        <p>Agenten skal aldri gjette priser. Innsamlingen har to mulige utfall:</p>
+        <ul>
+          <li><strong>KOMPLETT</strong> – Tariffen er klar for gjennomgang.</li>
+          <li><strong>STOPPET</strong> – Agenten oppgir hva som mangler eller må avklares før den kan fortsette.</li>
+        </ul>
+        <p>
+          Agenten arbeider lokalt som standard. Den pusher endringer eller
+          oppretter en pull request bare når du ber om det.
+        </p>
+        <p>
+          <a href="https://github.com/kraftsystemet/fri-nettleie/blob/main/.agents/skills/samle-tariff/README.md">Les dokumentasjonen for <code>samle-tariff</code></a>
         </p>
       </article>
 
       <article>
-        <h2>Har du spørsmål eller fant feil?</h2>
-        <p>Åpne et issue på <a href="https://github.com/kraftsystemet/fri-nettleie/issues">GitHub</a> for å rapportere problemer eller komme med forslag.</p>
+        <h2>Har du oppdaget feil eller endringer?</h2>
+        <p>
+          Du kan også <a href="https://github.com/kraftsystemet/fri-nettleie/issues">opprette et issue på GitHub</a>
+          for å melde fra om feil eller nye tariffer. Alle bidrag teller!
+        </p>
         <p><a href="../index.html">Tilbake til forsiden</a></p>
       </article>
     </main>
