@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2027-01-01T05:13:09 | Gyldige tariffer per: 2027-01-01
+> Generert: 2027-01-02T09:00:02 | Gyldige tariffer per: 2027-01-02
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -1574,10 +1574,10 @@ Energiledd unntak:
 ---
 
 ## Stram AS
-GLN: 7080003822901 | Sist oppdatert: 2024-12-10
-Kundegrupper: husholdning, fritid
-Gyldig fra: 2024-10-01
-Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: False
+GLN: 7080003822901 | Sist oppdatert: 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
+Gyldig fra: 2024-11-01
+Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 1320 kr/år
   - Fra 2 kW: 3960 kr/år
