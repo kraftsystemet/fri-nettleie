@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2027-01-02T09:00:02 | Gyldige tariffer per: 2027-01-02
+> Generert: 2027-01-02T09:00:35 | Gyldige tariffer per: 2027-01-02
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -1844,16 +1844,16 @@ Energiledd unntak:
 ---
 
 ## Vestmar Nett AS
-GLN: 7080005054928 | Sist oppdatert: 2025-12-20
-Kundegrupper: husholdning, fritid
+GLN: 7080005054928 | Sist oppdatert: 2027-01-01
+Kundegrupper: husholdning, fritid, liten_næring
 Gyldig fra: 2026-01-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
-  - Fra 0 kW: 3490.848 kr/år
+  - Fra 0 kW: 3490.8 kr/år
   - Fra 5 kW: 6175.2 kr/år
   - Fra 10 kW: 8940 kr/år
   - Fra 15 kW: 11640 kr/år
-  - Fra 20 kW: 14349.6 kr/år
+  - Fra 20 kW: 14340 kr/år
   - Fra 25 kW: 22440 kr/år
   - Fra 50 kW: 36000 kr/år
   - Fra 75 kW: 49200 kr/år
