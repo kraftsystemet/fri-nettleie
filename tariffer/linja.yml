@@ -3,8 +3,9 @@ gln:
   - '7080001319830'
 kilder:
   - 'https://www.linja.no/nettleige'
+  - 'https://cdn.sanity.io/files/zg947p2r/production/aff53994bea7482c7bc3cb0f79b22b188396e26b.pdf'
 netteier: 'Linja AS'
-sist_oppdatert: '2026-12-15'
+sist_oppdatert: '2027-01-01'
 tariffer:
   - kundegrupper:
       - liten_næring
@@ -84,31 +85,31 @@ tariffer:
       terskel_inkludert: true
       terskler:
         - terskel: 0
-          pris: 3672
+          pris: 2872
         - terskel: 2
-          pris: 4380
+          pris: 3580
         - terskel: 5
-          pris: 5100
+          pris: 4300
         - terskel: 10
-          pris: 7956
+          pris: 7156
         - terskel: 15
-          pris: 9396
+          pris: 8596
         - terskel: 20
-          pris: 10824
+          pris: 10024
         - terskel: 25
-          pris: 15120
+          pris: 14320
         - terskel: 50
-          pris: 16548
+          pris: 15748
         - terskel: 75
-          pris: 17988
+          pris: 17188
         - terskel: 100
-          pris: 22272
+          pris: 21472
     energiledd:
-      grunnpris: 13.81
+      grunnpris: 14.81
       unntak:
         - navn: Høylast
           timer: 6-21
-          pris: 21.81
+          pris: 22.81
     gyldig_fra: '2026-07-01'
     gyldig_til: '2027-01-01'
   - kundegrupper:
