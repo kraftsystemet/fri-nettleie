@@ -3,8 +3,10 @@ gln:
   - '7080005052900'
 kilder:
   - 'https://www.griug.no/om-nettleie-og-priser/priser/nettleiepriser-2025/'
+  - 'https://www.griug.no/nettleie/priser-nettleie/nettleiepriser-2027/nettleie-for-husholdning-og-fritidsbolig/'
+  - 'https://www.griug.no/nettleie/priser-nettleie/nettleiepriser-2027/naeringskunder-100000-kwh-pr-aar/'
 netteier: 'Griug AS'
-sist_oppdatert: '2025-12-25'
+sist_oppdatert: '2026-12-23'
 tariffer:
   - energiledd:
       grunnpris: 9.8
@@ -112,3 +114,35 @@ tariffer:
     energiledd:
       grunnpris: 12.32
     gyldig_fra: '2025-04-01'
+    gyldig_til: '2027-01-01'
+  - kundegrupper:
+      - husholdning
+      - fritid
+      - liten_næring
+    fastledd:
+      metode: TRE_DØGNMAX_MND
+      terskel_inkludert: true
+      terskler:
+        - terskel: 0
+          pris: 3220
+        - terskel: 2
+          pris: 4900
+        - terskel: 5
+          pris: 7340
+        - terskel: 10
+          pris: 10220
+        - terskel: 15
+          pris: 13060
+        - terskel: 20
+          pris: 15600
+        - terskel: 25
+          pris: 24620
+        - terskel: 50
+          pris: 39360
+        - terskel: 75
+          pris: 52850
+        - terskel: 100
+          pris: 104780
+    energiledd:
+      grunnpris: 16.5
+    gyldig_fra: '2027-01-01'
