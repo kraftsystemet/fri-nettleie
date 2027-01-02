@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2027-01-02T09:01:32 | Gyldige tariffer per: 2027-01-02
+> Generert: 2027-01-02T09:01:47 | Gyldige tariffer per: 2027-01-02
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
@@ -560,9 +560,9 @@ Energiledd unntak:
 ---
 
 ## Enida AS
-GLN: 7080003871534 | Sist oppdatert: 2026-12-23
+GLN: 7080003871534 | Sist oppdatert: 2027-01-01
 Kundegrupper: husholdning, fritid, liten_næring
-Gyldig fra: 2026-11-11
+Gyldig fra: 2026-11-11 til 2027-02-01
 Fastledd metode: TRE_DØGNMAX_MND | Terskel inkludert: True
 Fastledd terskler (kr/år):
   - Fra 0 kW: 2784 kr/år
